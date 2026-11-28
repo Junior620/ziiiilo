@@ -18,7 +18,7 @@ const CatalogueContext = createContext<Ctx>({
 });
 
 /**
- * Catalogue des produits ZIIIILO — Figma 14:2254 (mobile 24:1962). Filtres « Tous les produits /
+ * Catalogue des produits ZIIIILO : Figma 14:2254 (mobile 24:1962). Filtres « Tous les produits /
  * Commercialisés / En développement » (`aria-pressed`), légende des statuts, nombre de produits
  * annoncé aux lecteurs d'écran, message si un filtre ne donne rien.
  * `counts` = nombre de produits par groupe (données de realisations.ts).

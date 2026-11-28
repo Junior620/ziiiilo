@@ -62,7 +62,7 @@ function useClock(run: boolean, end: number) {
 
 const GLYPHS = "01<>/{}[]#%+=*ABCDEFXZ";
 
-/* ——— DecodeText (52:92) : front cyan qui décode le H1 du hero ——— */
+/* --- DecodeText (52:92) : front cyan qui décode le H1 du hero --- */
 export function DecodeText({
   text,
   as: Tag = "h1",
@@ -140,7 +140,7 @@ export function DecodeText({
   );
 }
 
-/* ——— TypeLine (52:121) : surtitre tapé, curseur bloc qui suit la frappe ——— */
+/* --- TypeLine (52:121) : surtitre tapé, curseur bloc qui suit la frappe --- */
 export function TypeLine({
   text,
   duration = 500,
@@ -181,7 +181,7 @@ export function TypeLine({
   );
 }
 
-/* ——— RevealLines (52:121 / 52:146) : mots ou lignes qui montent du flou ——— */
+/* --- RevealLines (52:121 / 52:146) : mots ou lignes qui montent du flou --- */
 export type RevealPreset = "h2" | "cta" | "hero-sub" | "description";
 const PRESETS: Record<
   RevealPreset,
@@ -274,7 +274,7 @@ export function RevealLines({
   );
 }
 
-/* ——— ScanText (52:156) : balayage lumineux unique sur les titres sombres ——— */
+/* --- ScanText (52:156) : balayage lumineux unique sur les titres sombres --- */
 export function ScanText({
   children,
   delay = 400,
@@ -293,7 +293,7 @@ export function ScanText({
   );
 }
 
-/* ——— CircuitUnderline (52:174) : soulignement « circuit » sous Méthode / Démarche ——— */
+/* --- CircuitUnderline (52:174) : soulignement « circuit » sous Méthode / Démarche --- */
 export function CircuitUnderline({ delay = 1000, className }: { delay?: number; className?: string }) {
   const reduce = useReducedMotion();
   const ref = useRef<SVGSVGElement>(null);
@@ -353,7 +353,7 @@ export function CircuitUnderline({ delay = 1000, className }: { delay?: number; 
   );
 }
 
-/* ——— Reveal : apparition générique (fondu + montée) pour blocs, cartes, boutons ——— */
+/* --- Reveal : apparition générique (fondu + montée) pour blocs, cartes, boutons --- */
 export function Reveal({
   children,
   as = "div",

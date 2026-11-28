@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /**
- * Services — Figma 13:861 (desktop), 23:760 (mobile), 378:2099 (tablette) : en-tête, accès rapide,
+ * Services : Figma 13:861 (desktop), 23:760 (mobile), 378:2099 (tablette) : en-tête, accès rapide,
  * 10 services (blocs alternés en desktop, accordéons en mobile) avec leurs exemples, CTA.
  */
 export default async function ServicesPage() {

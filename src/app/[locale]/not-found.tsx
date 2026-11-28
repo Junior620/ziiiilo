@@ -20,7 +20,7 @@ const LINKS = [
 ] as const;
 
 /**
- * Page 404 — Figma 75:9346 (desktop), 75:16308 (mobile), 380:6007 (tablette).
+ * Page 404 : Figma 75:9346 (desktop), 75:16308 (mobile), 380:6007 (tablette).
  * « 404 » en JetBrains Mono, caractère par caractère + curseur (planche 12), anneau qui pivote
  * puis flotte ; deux actions (accueil, contact) et quatre pages utiles.
  */
@@ -104,7 +104,7 @@ export default async function NotFound() {
                       className="mt-auto inline-flex w-fit items-center gap-8 pt-4 text-text-link text-label-m after:absolute after:inset-0 after:content-['']"
                     >
                       {t("access")}
-                      <span className="sr-only"> — {t(`links.${link.key}.title`)}</span>
+                      <span className="sr-only">, {t(`links.${link.key}.title`)}</span>
                       <ArrowRight
                         aria-hidden
                         size={16}

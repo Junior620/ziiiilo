@@ -105,7 +105,7 @@ test.describe("règles de contenu du §7", () => {
     await expect(main.getByText("10 modules")).toBeVisible();
     await expect(main.getByText("3 modules")).toBeVisible();
     await expect(main.getByText("2 modules")).toBeVisible();
-    await expect(main.getByText("À venir — non livré")).toBeVisible();
+    await expect(main.getByText("À venir : non livré")).toBeVisible();
     await expect(main.getByText("Données personnelles et protection de l’enfant")).toBeVisible();
     // Écrans conceptuels légendés comme tels : étiquette du hero (desktop) ou texte alternatif.
     const legend = main
@@ -158,7 +158,7 @@ test.describe("règles de contenu du §7", () => {
         .first(),
     ).toBeVisible();
     await expect(
-      main.getByText(/Capture réelle du 22\/11\/2026 — cours affichés à cette date/),
+      main.getByText(/Capture réelle du 22\/11\/2026 : cours affichés à cette date/),
     ).toBeVisible();
     await expect(
       main

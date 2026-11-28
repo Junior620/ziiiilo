@@ -17,11 +17,11 @@ export async function generateMetadata(): Promise<Metadata> {
     description: t("defaultDescription"),
     href: "/",
     // Titre fort des aperçus de partage : le titre du hero (Figma 11:2).
-    shareTitle: `${hero("title").replace(/\.$/, "")} — ${t("siteName")}`,
+    shareTitle: `${hero("title").replace(/\.$/, "")} | ${t("siteName")}`,
   });
 }
 
-/** Accueil — Figma 11:2 (desktop), 22:2 (mobile), 77:7513 (tablette). Ordre des sections §7. */
+/** Accueil : Figma 11:2 (desktop), 22:2 (mobile), 77:7513 (tablette). Ordre des sections §7. */
 export default function HomePage() {
   return (
     <>

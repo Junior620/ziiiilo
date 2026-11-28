@@ -1,13 +1,13 @@
 {
   "meta": {
     "siteName": "ZIIIILO",
-    "titleTemplate": "%s — ZIIIILO",
-    "defaultTitle": "ZIIIILO — Tech studio in Douala",
+    "titleTemplate": "%s | ZIIIILO",
+    "defaultTitle": "ZIIIILO | Tech studio in Douala",
     "defaultDescription": "ZIIIILO, a tech studio in Douala: web and mobile app development, SaaS solutions, artificial intelligence and digital transformation for businesses."
   },
   "og": {
     "tagline": "Apps · SaaS · AI · Digital transformation",
-    "alt": "{title} — ZIIIILO"
+    "alt": "{title} | ZIIIILO"
   },
   "a11y": {
     "skipToContent": "Skip to content",
@@ -72,7 +72,7 @@
     }
   },
   "dev": {
-    "placeholderTitle": "Step 1 — foundations in place",
+    "placeholderTitle": "Step 1: foundations in place",
     "placeholderText": "Components and pages come in the next steps."
   }
 }

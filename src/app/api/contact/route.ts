@@ -4,7 +4,7 @@ import { contactSchema, type ContactData } from "@/lib/contact";
 import fr from "@/content/fr.json";
 
 /**
- * POST /api/contact — envoi du formulaire de contact (docs/DESIGN.md §9).
+ * POST /api/contact : envoi du formulaire de contact (docs/DESIGN.md §9).
  * Validation zod (même schéma que le formulaire), champ piège, limite de débit (Upstash Redis
  * si configuré, sinon mémoire du serveur), envoi via Resend (RESEND_API_KEY, CONTACT_TO_EMAIL,
  * CONTACT_FROM_EMAIL). Réponses : 200 { ok } · 400 { error: "invalid", fields } · 429 · 503 · 502.
@@ -65,7 +65,7 @@ function render(data: ContactData) {
   const html = `<table cellpadding="6">${filled
     .map(([k, v]) => `<tr><th align="left">${escape(k)}</th><td>${escape(v)}</td></tr>`)
     .join("")}</table><p style="white-space:pre-wrap">${escape(data.message)}</p>`;
-  return { text, html, subject: `Nouvelle demande de projet — ${data.name}` };
+  return { text, html, subject: `Nouvelle demande de projet : ${data.name}` };
 }
 
 export async function POST(request: Request) {

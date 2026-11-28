@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 /**
- * Détail service — gabarit Figma 13:2161 (Applications mobiles) décliné pour les 8 services
+ * Détail service, gabarit Figma 13:2161 (Applications mobiles) décliné pour les 8 services
  * (68:6024 … 70:8772), mobile 23:1975. En-tête + visuel → situations → réalisations (fond sombre)
  * → bénéfices → démarche en 5 étapes → questions fréquentes → CTA.
  */

@@ -1,17 +1,10 @@
 import { cn } from "@/lib/cn";
 
 /**
- * Badge de statut — Figma 4:565 (Disponible / En développement / Prévu / Produit ZIIIILO /
+ * Badge de statut : Figma 4:565 (Disponible / En développement / Prévu / Produit ZIIIILO /
  * Neutre / Sur fond sombre). La pastille pulse pour les statuts actifs (§8 n° 16).
  */
-export type BadgeTone =
-  | "available"
-  | "development"
-  | "planned"
-  | "product"
-  | "neutral"
-  | "teal"
-  | "dark";
+export type BadgeTone = "available" | "development" | "planned" | "product" | "neutral" | "teal" | "dark";
 
 const tones: Record<BadgeTone, string> = {
   available: "bg-success-subtle text-success-default",

@@ -3,7 +3,7 @@ import { cn } from "@/lib/cn";
 
 /**
  * Logo ZIIIILO (§11) : SVG fournis dans public/brand, jamais redessinés ni recolorés.
- * Ratio 2:1 — header desktop 112 × 56, mobile 96 × 48, minimum 96 px de large.
+ * Ratio 2:1 : header desktop 112 × 56, mobile 96 × 48, minimum 96 px de large.
  * Sur fond sombre : version monochrome blanche (footer, validée en v3.1).
  */
 export function Logo({
@@ -30,4 +30,3 @@ export function Logo({
     />
   );
 }
-

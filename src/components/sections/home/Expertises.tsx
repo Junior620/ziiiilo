@@ -14,7 +14,7 @@ const EXPERTISES: readonly { slug: string; icon: LucideIcon }[] = [
   { slug: "automatisation-integration", icon: Workflow },
 ];
 
-/** Section — Nos expertises (Figma 11:287 desktop : grille 3 × 2 ; 22:185 mobile : liste). */
+/** Section : Nos expertises (Figma 11:287 desktop : grille 3 × 2 ; 22:185 mobile : liste). */
 export async function HomeExpertises() {
   const t = await getTranslations("home.expertises");
   return (

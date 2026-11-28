@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
 /**
- * Effets de la page Figma « 08 — Animations et micro-interactions » (396:87).
+ * Effets de la page Figma « 08 : Animations et micro-interactions » (396:87).
  * Les boucles sont en CSS pur et mises en pause hors écran et onglet masqué (§8 v3.0).
  */
 
@@ -31,7 +31,7 @@ export function useLoopPause<T extends HTMLElement>() {
   return ref;
 }
 
-/* ——— 18 · Bandeau des technologies (407:699) : 40 s par tour, pause au survol ——— */
+/* --- 18 · Bandeau des technologies (407:699) : 40 s par tour, pause au survol --- */
 export function TechMarquee({ items, label }: { items: readonly string[]; label: string }) {
   const ref = useLoopPause<HTMLDivElement>();
   const row = (hidden: boolean) => (
@@ -56,7 +56,7 @@ export function TechMarquee({ items, label }: { items: readonly string[]; label:
   );
 }
 
-/* ——— 05 · Capture inclinée (397:96) : survol d'une carte, pointeur fin ——— */
+/* --- 05 · Capture inclinée (397:96) : survol d'une carte, pointeur fin --- */
 export function TiltCapture({ children, className }: { children: ReactNode; className?: string }) {
   return (
     <div className={cn("group/tilt [perspective:1000px]", className)}>
@@ -73,7 +73,7 @@ export function TiltCapture({ children, className }: { children: ReactNode; clas
   );
 }
 
-/* ——— 07 · Défilement automatique (397:279) : 12 s aller-retour, pause au survol ——— */
+/* --- 07 · Défilement automatique (397:279) : 12 s aller-retour, pause au survol --- */
 export function AutoScroll({
   children,
   className,

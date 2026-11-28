@@ -13,7 +13,7 @@ import { cn } from "@/lib/cn";
 type Href = ComponentProps<typeof Link>["href"];
 
 /**
- * Section CTA — Figma 6:265 (Desktop 6:221 / Mobile 6:243). Fond `--gradient-cta`, anneau,
+ * Section CTA : Figma 6:265 (Desktop 6:221 / Mobile 6:243). Fond `--gradient-cta`, anneau,
  * halo qui dérive (§8 n° 20). Animations : titre mot par mot dès 0,2 s, description 0,95 s,
  * boutons 1,2 → 1,6 s, balayage 1,9 s.
  */

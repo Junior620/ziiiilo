@@ -25,7 +25,7 @@ function Short({ full, short }: { full: string; short?: string }) {
 }
 
 /**
- * Produit à la une / Solution métier — Figma 87:18054 (FleetRent 14:2274, DocCloud 89:10392,
+ * Produit à la une / Solution métier : Figma 87:18054 (FleetRent 14:2274, DocCloud 89:10392,
  * SCPB Commercial 117:14029, StafTrack 135:19909, Prévisions 167:20378, Survey 207:50200),
  * mobile 24:1972. Carte blanche rayon 32, visuel 620 px exporté de Figma (gauche ou droite),
  * contenu 56 px : badges, titre, proposition de valeur, « Pour qui ? », fonctionnalités, actions.
@@ -109,12 +109,12 @@ export function SolutionBlock({
         <h3 id={id ? `${id}-title` : undefined} className="text-h1 text-text-primary">
           {title}
         </h3>
-        <p className="text-text-secondary text-body-l">
+        <p className="text-body-l text-text-secondary">
           <Short full={description} short={descriptionShort} />
         </p>
 
         <div className="flex flex-col gap-10">
-          <p className="hidden text-label-m text-text-primary tablet:block">{targetsLabel}</p>
+          <p className="hidden text-text-primary text-label-m tablet:block">{targetsLabel}</p>
           <ul aria-label={targetsLabel} className="flex flex-wrap gap-6 tablet:gap-8">
             {targets.map((target) => (
               <li
@@ -128,7 +128,7 @@ export function SolutionBlock({
         </div>
 
         <div className="flex flex-col gap-10">
-          <p className="hidden text-label-m text-text-primary tablet:block">{featuresLabel}</p>
+          <p className="hidden text-text-primary text-label-m tablet:block">{featuresLabel}</p>
           <ul aria-label={featuresLabel} className="flex flex-col gap-12 tablet:gap-10">
             {features.map((feature) => (
               <li key={feature.label} className="flex items-center justify-between gap-12">
@@ -143,9 +143,7 @@ export function SolutionBlock({
                     <Short full={feature.label} short={feature.short} />
                   </span>
                 </span>
-                {feature.badge && (
-                  <StatusBadge tone={feature.badge.tone}>{feature.badge.label}</StatusBadge>
-                )}
+                {feature.badge && <StatusBadge tone={feature.badge.tone}>{feature.badge.label}</StatusBadge>}
               </li>
             ))}
           </ul>

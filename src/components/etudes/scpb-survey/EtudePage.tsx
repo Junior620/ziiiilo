@@ -38,7 +38,7 @@ import { EtudeHero, EtudeSection, HeroActions, InfoAlert, MentionsBand, Note, Vi
 import { PlainFeatures, StepChain, type Item } from "../_b3/parts";
 
 /**
- * SCPB Survey — Figma desktop 200:23564, mobile 204:16328 (§7 v2.0). Application Android de
+ * SCPB Survey : Figma desktop 200:23564, mobile 204:16328 (§7 v2.0). Application Android de
  * collecte terrain réalisée pour SCPB : statut « Pilote en préparation », statut propre à chaque
  * module (10 disponibles, 3 en finalisation, 2 maquettes), écrans conceptuels à données fictives,
  * aucune photo de personne, aucun lien externe. Tablette : grilles en 2 colonnes.
@@ -111,7 +111,7 @@ export default async function EtudePage() {
     <>
       <ReadingProgress />
 
-      {/* 01 — Hero */}
+      {/* 01 : Hero */}
       <EtudeHero
         crumb={hero.crumb}
         identity={
@@ -162,7 +162,7 @@ export default async function EtudePage() {
         }
       />
 
-      {/* 02 — Contexte et objectifs */}
+      {/* 02 : Contexte et objectifs */}
       <EtudeSection id="contexte" theme="subtle" {...head(contexte)}>
         <div className="flex flex-col gap-40 desktop:gap-56">
           <PlainFeatures items={contexte.items} icons={CONTEXT_ICONS} />
@@ -170,7 +170,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 03 — Utilisateurs et rôles */}
+      {/* 03 : Utilisateurs et rôles */}
       <EtudeSection id="roles" {...head(roles)}>
         <div className="flex flex-col gap-32">
           <Reveal className="overflow-hidden rounded-xl border border-border-default bg-surface-default">
@@ -228,7 +228,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 04 — Fonctionnalités : statut par module */}
+      {/* 04 : Fonctionnalités : statut par module */}
       <EtudeSection id="fonctionnalites" {...head(fn)}>
         <div className="grid gap-16 tablet:grid-cols-2 desktop:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)] desktop:gap-20">
           <ModuleColumn
@@ -298,7 +298,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 05 — Parcours terrain (Étape/Workflow 101:2082, étape 03 mise en avant) */}
+      {/* 05 : Parcours terrain (Étape/Workflow 101:2082, étape 03 mise en avant) */}
       <EtudeSection id="parcours" theme="subtle" {...head(parcours)}>
         <StepChain
           steps={parcours.steps}
@@ -310,7 +310,7 @@ export default async function EtudePage() {
         />
       </EtudeSection>
 
-      {/* 06 — Aperçu de l'application : six écrans conceptuels */}
+      {/* 06 : Aperçu de l'application : six écrans conceptuels */}
       <EtudeSection id="apercu" {...head(apercu)}>
         <div className="flex flex-col gap-12">
           {/* Bande défilante en mobile : focusable pour défiler au clavier. */}
@@ -352,7 +352,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 07 — Hors ligne et synchronisation (schéma en HTML) */}
+      {/* 07 : Hors ligne et synchronisation (schéma en HTML) */}
       <EtudeSection id="hors-ligne" theme="dark" {...head(hl)}>
         <div className="flex flex-col gap-32 desktop:gap-48">
           <Reveal as="div" distance={24}>
@@ -430,7 +430,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 08 — Sécurité et protection des données */}
+      {/* 08 : Sécurité et protection des données */}
       <EtudeSection id="securite" {...head(secu)}>
         <div className="flex flex-col gap-40">
           <PlainFeatures items={secu.items} icons={SECURITY_ICONS} />
@@ -438,7 +438,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 09 — Architecture technique */}
+      {/* 09 : Architecture technique */}
       <EtudeSection id="architecture" theme="subtle" {...head(archi)}>
         <div className="flex flex-col gap-32">
           <ul className="grid gap-16 tablet:grid-cols-2 desktop:grid-cols-4 desktop:gap-20">
@@ -471,7 +471,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 10 — État d'avancement */}
+      {/* 10 : État d'avancement */}
       <EtudeSection id="avancement" {...head(av)}>
         <div className="grid gap-16 desktop:grid-cols-2 desktop:gap-20">
           <Reveal className="flex flex-col gap-20 rounded-xl border border-border-default bg-background-subtle p-24 tablet:p-32">

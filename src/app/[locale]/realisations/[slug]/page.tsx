@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
-/** Étude de réalisation — une page par slug (registre `components/etudes`), 404 sinon. */
+/** Étude de réalisation : une page par slug (registre `components/etudes`), 404 sinon. */
 export default async function EtudeRoute({ params }: Props) {
   const { slug } = await params;
   if (!isEtude(slug)) notFound();

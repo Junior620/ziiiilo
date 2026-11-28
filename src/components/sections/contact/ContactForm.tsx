@@ -58,7 +58,7 @@ const EMPTY: ContactInput = {
 };
 
 /**
- * Formulaire de contact — Figma 19:4221 (états : erreurs 21:4498, rempli 21:4759, envoi 76:17467,
+ * Formulaire de contact : Figma 19:4221 (états : erreurs 21:4498, rempli 21:4759, envoi 76:17467,
  * confirmation 21:5009 ; mobile 25:3462). react-hook-form + zod (`mode: "onTouched"`), alerte
  * `role="alert"` et focus sur le premier champ en erreur, bouton en chargement pendant l'envoi,
  * saisie conservée en cas d'échec, modale de confirmation puis formulaire réinitialisé.

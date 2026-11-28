@@ -7,7 +7,7 @@ import { cn } from "@/lib/cn";
 type Href = ComponentProps<typeof Link>["href"];
 
 /**
- * Carte/Service — Figma 6:296. Fond blanc, bordure, rayon 24, padding 32 (24 en mobile).
+ * Carte/Service : Figma 6:296. Fond blanc, bordure, rayon 24, padding 32 (24 en mobile).
  * Toute la carte est cliquable (lien étiré) ; survol : bordure cyan, ombre, montée de 4 px (240 ms).
  */
 export function ServiceCard({
@@ -49,7 +49,7 @@ export function ServiceCard({
         className="mt-auto inline-flex w-fit items-center gap-8 text-text-link text-label-m after:absolute after:inset-0 after:rounded-xl after:content-['']"
       >
         {linkLabel}
-        <span className="sr-only"> — {title}</span>
+        <span className="sr-only">, {title}</span>
         <ArrowRight
           aria-hidden
           size={16}

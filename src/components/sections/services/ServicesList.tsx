@@ -81,7 +81,7 @@ function ServiceSection({ service, index, t }: { service: Service; index: number
                 {service.hasDetail && (
                   <Button href={detailHref} size="M" variant="ghost">
                     {t("labels.detail")}
-                    <span className="sr-only"> — {title}</span>
+                    <span className="sr-only">, {title}</span>
                   </Button>
                 )}
               </div>
@@ -112,7 +112,7 @@ function ServiceSection({ service, index, t }: { service: Service; index: number
             {service.hasDetail && (
               <Button href={detailHref} size="M" block>
                 {t("labels.detail")}
-                <span className="sr-only"> — {title}</span>
+                <span className="sr-only">, {title}</span>
               </Button>
             )}
             <Button href={quoteHref} size="M" block variant={service.hasDetail ? "ghost" : "primary"}>
@@ -251,7 +251,7 @@ function ServiceExample({
         </ul>
         <Button href={realisation.route} size="M" variant="ghost" className="w-fit">
           {t("labels.seeRealisation")}
-          <span className="sr-only"> — {title}</span>
+          <span className="sr-only">, {title}</span>
         </Button>
       </div>
     </Reveal>

@@ -57,7 +57,7 @@ import {
 } from "../scpb-commercial/kit";
 
 /**
- * StafTrack — Figma desktop 126:14817, mobile 131:14099 (identités 122:3043, résultat de
+ * StafTrack : Figma desktop 126:14817, mobile 131:14099 (identités 122:3043, résultat de
  * pointage 124:3386). Tablette : version mobile élargie, grilles en 2 colonnes. Solution réalisée
  * pour SCPB, statut Disponible ; seuls chiffres repris de la documentation (lien 15 minutes,
  * rappel 7 jours, vidéo 75 secondes) ; maquettes conceptuelles à données fictives.
@@ -152,7 +152,7 @@ export default async function EtudePage() {
     <>
       <ReadingProgress />
 
-      {/* 01 — Hero */}
+      {/* 01 : Hero */}
       <EtudeHero
         crumb={hero.crumb}
         identity={
@@ -204,7 +204,7 @@ export default async function EtudePage() {
         }
       />
 
-      {/* 02 — Le problème réglé */}
+      {/* 02 : Le problème réglé */}
       <EtudeSection
         id="probleme"
         theme="subtle"
@@ -218,7 +218,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 03 — Comment ça marche */}
+      {/* 03 : Comment ça marche */}
       <EtudeSection
         id="fonctionnement"
         theme="subtle"
@@ -315,7 +315,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 04 — Fonctionnalités */}
+      {/* 04 : Fonctionnalités */}
       <EtudeSection
         id="fonctionnalites"
         eyebrow={feat.eyebrow}
@@ -428,7 +428,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 05 — Aperçu de la plateforme */}
+      {/* 05 : Aperçu de la plateforme */}
       <EtudeSection
         id="apercu"
         theme="dark"
@@ -502,7 +502,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 06 — Sécurité et anti-fraude */}
+      {/* 06 : Sécurité et anti-fraude */}
       <EtudeSection id="securite" eyebrow={secu.eyebrow} title={secu.title} description={secu.description}>
         <div className="flex flex-col gap-32 desktop:gap-48">
           <ul className="grid gap-24 tablet:grid-cols-2 tablet:gap-20 desktop:grid-cols-4 desktop:gap-24">
@@ -528,7 +528,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 07 — Votre espace */}
+      {/* 07 : Votre espace */}
       <section
         id="espace"
         aria-labelledby="espace-title"
@@ -588,7 +588,7 @@ export default async function EtudePage() {
         </div>
       </section>
 
-      {/* 08 — Technologie et hébergement */}
+      {/* 08 : Technologie et hébergement */}
       <EtudeSection
         id="technologies"
         theme="subtle"
@@ -615,7 +615,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 09 — Mise en place */}
+      {/* 09 : Mise en place */}
       <EtudeSection id="mise-en-place" theme="subtle" eyebrow={setup.eyebrow} title={setup.title}>
         <div className="flex flex-col gap-24 desktop:gap-48">
           <ol className="grid gap-16 tablet:grid-cols-3 desktop:grid-cols-5">
@@ -667,7 +667,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 10 — Ce que vous y gagnez */}
+      {/* 10 : Ce que vous y gagnez */}
       <EtudeSection
         id="benefices"
         theme="subtle"
@@ -691,7 +691,7 @@ export default async function EtudePage() {
         action={t("mentions.action")}
       />
 
-      {/* 11 — Prochaine étape */}
+      {/* 11 : Prochaine étape */}
       <CtaSection
         title={cta.title}
         description={cta.description}

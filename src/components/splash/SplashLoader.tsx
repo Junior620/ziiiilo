@@ -8,7 +8,7 @@ import { site } from "@/config/site";
 import { SPLASH_KEY } from "./boot";
 
 /**
- * Splash d'ouverture — Figma 394:299 → 394:1115 (desktop), 394:1346 → 394:1994 (mobile), §8 v2.8.
+ * Splash d'ouverture : Figma 394:299 → 394:1115 (desktop), 394:1346 → 394:1994 (mobile), §8 v2.8.
  * Couche posée sur la page déjà rendue (SSR) : elle ne bloque ni le référencement ni le LCP.
  * Le compteur suit le chargement réel (polices, image du hero, hydratation) sans jamais le dépasser,
  * par paliers de 10 % ; pause à 100 %, ouverture en deux temps, fondu final. Pas de bouton « Passer » (retiré à la demande de ZIIIILO).

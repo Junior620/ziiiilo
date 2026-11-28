@@ -56,4 +56,4 @@ if (errors) {
   console.error(`\n${errors} valeur(s) codée(s) en dur. Utiliser les tokens de src/styles/tokens.css.`);
   process.exit(1);
 }
-console.log("check:tokens — aucune valeur codée en dur.");
+console.log("check:tokens : aucune valeur codée en dur.");

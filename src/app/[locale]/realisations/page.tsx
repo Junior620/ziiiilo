@@ -26,7 +26,7 @@ const VISIT = new Set(["ste-scpb", "ninety-one-foot-academy", "golden-beans", "a
 type Sheet = { label: string; value: string }[];
 
 /**
- * Réalisations — Figma 17:3849 (desktop), 24:3083 (mobile), 380:3382 (tablette).
+ * Réalisations : Figma 17:3849 (desktop), 24:3083 (mobile), 380:3382 (tablette).
  * Filtres `?categorie=` → 4 projets à la une + grille « Autres réalisations » (desktop) ;
  * en mobile et tablette, les 11 projets en cartes empilées → CTA.
  */

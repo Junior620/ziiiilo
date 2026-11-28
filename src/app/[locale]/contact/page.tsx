@@ -47,7 +47,7 @@ function DirectRow({
         className="group inline-flex items-center gap-6 rounded-sm text-text-link text-label-m focus-visible:shadow-focus"
       >
         {action}
-        <span className="sr-only"> — {value}</span>
+        <span className="sr-only">, {value}</span>
         <ArrowRight
           aria-hidden
           size={16}
@@ -60,7 +60,7 @@ function DirectRow({
 }
 
 /**
- * Contact — Figma 19:4130 (desktop), 25:3462 (mobile), 77:9388 (tablette).
+ * Contact : Figma 19:4130 (desktop), 25:3462 (mobile), 77:9388 (tablette).
  * Desktop : colonne d'introduction (contact direct, étapes) + carte formulaire.
  * Mobile : en-tête, boutons e-mail / téléphone (WhatsApp seulement si configuré), formulaire
  * pleine largeur sur fond blanc.

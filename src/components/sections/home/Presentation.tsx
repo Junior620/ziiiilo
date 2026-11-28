@@ -14,7 +14,7 @@ function Responsive({ desktop, mobile }: { desktop: string; mobile: string }) {
   );
 }
 
-/** Section — Présentation (Figma 11:222 desktop, 22:131 mobile). */
+/** Section : Présentation (Figma 11:222 desktop, 22:131 mobile). */
 export async function HomePresentation() {
   const t = await getTranslations("home.presentation");
   return (

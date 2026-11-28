@@ -46,14 +46,14 @@ function VisitButton({
       {visit.label}
       <span className="sr-only">
         {" "}
-        — {name} ({visit.newTabLabel})
+        , {name} ({visit.newTabLabel})
       </span>
     </Button>
   );
 }
 
 /**
- * Projet à la une — Figma 17:3911 (FleetRent), 374:243 (CocoaTrack), 246:87 (STE-SCPB),
+ * Projet à la une : Figma 17:3911 (FleetRent), 374:243 (CocoaTrack), 246:87 (STE-SCPB),
  * 374:656 (Ninety One Foot Academy). Couverture 680 px exportée de Figma (mentions « données
  * fictives » / « captures réelles » incluses), contenu 48 px : badges, titre H2, description,
  * fiche projet, actions. Desktop uniquement (mobile : ProjectMobileCard).
@@ -106,17 +106,17 @@ export function ProjectFeature({
         <Badges badges={badges} />
         {/* h2 : les projets à la une suivent directement le H1 de la page Réalisations. */}
         <h2 className="text-h2 text-text-primary">{title}</h2>
-        <p className="text-text-secondary text-body-l">{text}</p>
+        <p className="text-body-l text-text-secondary">{text}</p>
         <dl className="flex flex-col gap-12 rounded-lg bg-background-subtle p-20">
           {sheet.map((row) => (
             <div key={row.label} className="flex gap-16">
-              <dt className="w-120 shrink-0 text-label-m text-text-primary">{row.label}</dt>
+              <dt className="w-120 shrink-0 text-text-primary text-label-m">{row.label}</dt>
               <dd className="text-text-secondary text-body-s">{row.value}</dd>
             </div>
           ))}
         </dl>
         <div className="flex flex-wrap gap-12">
-          <Button href={href} aria-label={`${cta} — ${name}`}>
+          <Button href={href} aria-label={`${cta} : ${name}`}>
             {cta}
           </Button>
           {visit && <VisitButton visit={visit} name={name} />}
@@ -127,7 +127,7 @@ export function ProjectFeature({
 }
 
 /**
- * Carte/Projet — Figma 6:383 (grille « Autres réalisations » 17:4188). Couverture 232 px,
+ * Carte/Projet : Figma 6:383 (grille « Autres réalisations » 17:4188). Couverture 232 px,
  * badge, titre H4, description, lien ; toute la carte est cliquable. Desktop uniquement.
  */
 export function ProjectCard({
@@ -151,7 +151,7 @@ export function ProjectCard({
     <article
       className={cn(
         "group/project relative flex h-full flex-col overflow-hidden rounded-xl border border-border-default bg-surface-default",
-        "transition-[transform,box-shadow] duration-(--duration-card) ease-ui hover:-translate-y-4 hover:shadow-md focus-within:shadow-md motion-reduce:hover:translate-y-0",
+        "transition-[transform,box-shadow] duration-(--duration-card) ease-ui focus-within:shadow-md hover:-translate-y-4 hover:shadow-md motion-reduce:hover:translate-y-0",
       )}
     >
       <div className="relative aspect-[382/232] overflow-hidden bg-background-inverse">
@@ -172,7 +172,7 @@ export function ProjectCard({
           className="mt-auto inline-flex w-fit items-center gap-8 text-text-link text-label-m after:absolute after:inset-0 after:content-['']"
         >
           {cta}
-          <span className="sr-only"> — {name}</span>
+          <span className="sr-only">, {name}</span>
           <ArrowRight
             aria-hidden
             size={16}
@@ -186,7 +186,7 @@ export function ProjectCard({
 }
 
 /**
- * Projet (mobile et tablette) — Figma 24:3121 … 302:10404. Visuel 300 × 200, badges, titre,
+ * Projet (mobile et tablette) : Figma 24:3121 … 302:10404. Visuel 300 × 200, badges, titre,
  * description, bouton principal pleine largeur et « Visiter le site » si l'URL est fournie.
  */
 export function ProjectMobileCard({
@@ -222,10 +222,10 @@ export function ProjectMobileCard({
         />
       </div>
       <Badges badges={badges} />
-      <h3 className="text-h3 text-text-primary">{title}</h3>
+      <h3 className="text-text-primary text-h3">{title}</h3>
       <p className="text-text-secondary text-body-s">{text}</p>
       <div className="mt-auto flex flex-col gap-12 pt-4">
-        <Button href={href} size="M" block aria-label={`${cta} — ${name}`}>
+        <Button href={href} size="M" block aria-label={`${cta} : ${name}`}>
           {cta}
         </Button>
         {visit && <VisitButton visit={visit} name={name} size="M" className="w-full" />}

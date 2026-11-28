@@ -5,7 +5,7 @@ import "./globals.css";
 
 /** 404 des adresses qui ne passent pas par [locale] (ex. /fichier-inexistant.pdf). */
 export const metadata: Metadata = {
-  title: "Page introuvable — ZIIIILO",
+  title: "Page introuvable | ZIIIILO",
   robots: { index: false },
 };
 

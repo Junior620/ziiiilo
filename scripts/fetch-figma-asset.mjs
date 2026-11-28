@@ -26,7 +26,7 @@ const quality = opts.quality ? Number(opts.quality) : 82;
 for (let i = 0; i < pairs.length; i += 2) {
   const [url, dest] = [pairs[i], pairs[i + 1]];
   const res = await fetch(url);
-  if (!res.ok) throw new Error(`${res.status} ${res.statusText} — ${url}`);
+  if (!res.ok) throw new Error(`${res.status} ${res.statusText} : ${url}`);
   const input = Buffer.from(await res.arrayBuffer());
   await mkdir(dirname(dest), { recursive: true });
 

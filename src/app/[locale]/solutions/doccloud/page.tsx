@@ -61,7 +61,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /**
- * DocCloud — Figma desktop 90:11552, mobile 92:9403 (§7, v1.4) : hero → le problème → notre
+ * DocCloud : Figma desktop 90:11552, mobile 92:9403 (§7, v1.4) : hero → le problème → notre
  * solution (3 acteurs) → comment ça marche (4 étapes + 7 statuts) → six piliers « En conception »
  * → aperçu (maquettes, données fictives) → sécurité et confiance (aucune certification revendiquée)
  * → vision → développé par ZIIIILO → CTA. Toujours « En développement », aucun montant, aucun partenaire.
@@ -310,7 +310,7 @@ export default async function DocCloudPage() {
                   icon={FEATURE_ICONS[i]}
                   title={
                     <>
-                      <span className="max-tablet:hidden">{String(i + 1).padStart(2, "0")} — </span>
+                      <span className="max-tablet:hidden">{String(i + 1).padStart(2, "0")}. </span>
                       {item.title}
                     </>
                   }

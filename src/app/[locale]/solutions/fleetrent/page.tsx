@@ -52,7 +52,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /**
- * FleetRent — Figma desktop 15:2676, mobile 24:2440 (§7) : hero produit → présentation →
+ * FleetRent : Figma desktop 15:2676, mobile 24:2440 (§7) : hero produit → présentation →
  * problématique → trois briques → fonctionnalités (6 « En développement », 2 « Prévu »,
  * aucune « Disponible ») → aperçu (desktop seulement, données d'illustration) →
  * positionnement → développé par ZIIIILO → CTA. Le bouton vers le site officiel n'apparaît
@@ -256,7 +256,7 @@ export default async function FleetRentPage() {
         </div>
       </section>
 
-      {/* Aperçu de l'interface — desktop uniquement (§7) */}
+      {/* Aperçu de l'interface : desktop uniquement (§7) */}
       <section aria-labelledby="apercu-title" className="hidden bg-background-subtle py-120 desktop:block">
         <div className="container flex flex-col gap-48">
           <SectionHeader

@@ -3,12 +3,12 @@ import type { ComponentProps, ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
 
-/* ——— Squelette (§8, Figma 385:122) : reflet, statique en mouvement réduit ——— */
+/* --- Squelette (§8, Figma 385:122) : reflet, statique en mouvement réduit --- */
 export function Skeleton({ className }: { className?: string }) {
   return <span aria-hidden className={cn("skeleton block rounded-md", className)} />;
 }
 
-/* ——— Barre de progression (Figma 385:116) : uniquement avec un pourcentage réel ——— */
+/* --- Barre de progression (Figma 385:116) : uniquement avec un pourcentage réel --- */
 export function ProgressBar({
   value,
   label,
@@ -42,7 +42,7 @@ export function ProgressBar({
   );
 }
 
-/* ——— Lien/Animé (396:338, §8 n° 13) ——— */
+/* --- Lien/Animé (396:338, §8 n° 13) --- */
 export function AnimatedLink({ className, ...props }: ComponentProps<typeof Link>) {
   return <Link className={cn("link-animated pb-2", className)} {...props} />;
 }
@@ -50,7 +50,7 @@ export function AnimatedAnchor({ className, ...props }: ComponentProps<"a">) {
   return <a className={cn("link-animated pb-2", className)} {...props} />;
 }
 
-/* ——— Fil d'Ariane ——— */
+/* --- Fil d'Ariane --- */
 type Crumb = { label: string; href?: ComponentProps<typeof Link>["href"] };
 
 export function Breadcrumb({
@@ -91,7 +91,7 @@ export function Breadcrumb({
   );
 }
 
-/* ——— Alerte (10:442) : Succès / Avertissement / Erreur / Info ——— */
+/* --- Alerte (10:442) : Succès / Avertissement / Erreur / Info --- */
 export type AlertTone = "success" | "warning" | "error" | "info";
 
 const alertTones = {
@@ -133,7 +133,7 @@ export function Alert({
   );
 }
 
-/* ——— Surtitre avec marque tricolore (6:185) ——— */
+/* --- Surtitre avec marque tricolore (6:185) --- */
 export function Eyebrow({
   children,
   theme = "light",

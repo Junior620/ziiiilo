@@ -14,7 +14,7 @@ export const CARD_IMAGES: Record<string, string> = {
 };
 
 /**
- * Section — Nos réalisations (Figma 12:305 desktop, 22:283 mobile) : 4 réalisations mises en avant
+ * Section : Nos réalisations (Figma 12:305 desktop, 22:283 mobile) : 4 réalisations mises en avant
  * (cartes vedettes), 7 autres en cartes compactes, mention des maquettes et lien vers le portfolio.
  * Les cartes masquées (`published: false`, ex. CocoaTrack sans accord) disparaissent d'elles-mêmes.
  */

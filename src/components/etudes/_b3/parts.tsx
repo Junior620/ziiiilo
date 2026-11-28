@@ -19,7 +19,7 @@ export type Capture = { alt: string; caption: string; captionShort?: string; url
 
 const pad = (i: number) => String(i + 1).padStart(2, "0");
 
-/* ——— Atouts sans carte (Contexte, Défi, Qualité, Sécurité…) ——— */
+/* --- Atouts sans carte (Contexte, Défi, Qualité, Sécurité…) --- */
 
 export function PlainFeatures({
   items,
@@ -52,7 +52,7 @@ export function PlainFeatures({
   );
 }
 
-/* ——— Capture de navigateur légendée ——— */
+/* --- Capture de navigateur légendée --- */
 
 export function BrowserFrame({
   image,
@@ -122,7 +122,7 @@ export function BrowserFrame({
   );
 }
 
-/* ——— Palette du client (pastilles exportées : couleurs hors charte ZIIIILO) ——— */
+/* --- Palette du client (pastilles exportées : couleurs hors charte ZIIIILO) --- */
 
 export function Palette({
   title,
@@ -168,7 +168,7 @@ export function Palette({
   );
 }
 
-/* ——— Listes ——— */
+/* --- Listes --- */
 
 /** Liste cochée (« Engagements affichés par le site », fréquences…). */
 export function CheckRows({
@@ -275,7 +275,7 @@ export function ChipGroup({ label, items }: { label: string; items: string[] }) 
   );
 }
 
-/* ——— Chaîne d'étapes (Étape/Workflow 101:2082) ——— */
+/* --- Chaîne d'étapes (Étape/Workflow 101:2082) --- */
 
 /** Flèche → entre deux étapes en desktop, ↓ en mobile (liste verticale), absente en tablette. */
 function Arrow({
@@ -373,7 +373,7 @@ export function StepChain({
   );
 }
 
-/* ——— Schéma conceptuel (Sanity) ——— */
+/* --- Schéma conceptuel (Sanity) --- */
 
 export function SchemaFlow({
   label,
@@ -417,7 +417,7 @@ export function SchemaFlow({
   );
 }
 
-/* ——— Technologies : une ligne par brique ——— */
+/* --- Technologies : une ligne par brique --- */
 
 export function TechRows({
   rows,
@@ -457,7 +457,7 @@ export function TechRows({
   );
 }
 
-/* ——— Résultat (périmètre livré, lien vers le site) ——— */
+/* --- Résultat (périmètre livré, lien vers le site) --- */
 
 export function ResultBlock({
   items,
@@ -539,7 +539,7 @@ export function ExternalButton({
   );
 }
 
-/* ——— Hero « ordinateur + téléphone » (sites livrés) ——— */
+/* --- Hero « ordinateur + téléphone » (sites livrés) --- */
 
 export function DevicesVisual({
   laptop,

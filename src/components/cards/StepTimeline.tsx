@@ -8,7 +8,7 @@ import { cn } from "@/lib/cn";
 export type Step = { number: string; title: string; text: string };
 
 /**
- * Frise de la méthode — Carte/Étape (Figma 6:325) en disposition Colonne (desktop, 12:781)
+ * Frise de la méthode : Carte/Étape (Figma 6:325) en disposition Colonne (desktop, 12:781)
  * ou Ligne (mobile, 22:738). §8 n° 08 : à 30 % de visibilité, la liaison se trace (1,2 s)
  * et les étapes s'allument en décalé de 0,24 s. Une seule fois ; état final si mouvement réduit.
  */

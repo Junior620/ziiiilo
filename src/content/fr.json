@@ -1,13 +1,13 @@
 {
   "meta": {
     "siteName": "ZIIIILO",
-    "titleTemplate": "%s — ZIIIILO",
-    "defaultTitle": "ZIIIILO — Studio tech à Douala",
+    "titleTemplate": "%s | ZIIIILO",
+    "defaultTitle": "ZIIIILO | Studio tech à Douala",
     "defaultDescription": "ZIIIILO, studio tech à Douala : développement d’applications web et mobiles, solutions SaaS, intelligence artificielle et transformation digitale pour les entreprises."
   },
   "og": {
     "tagline": "Applications · SaaS · IA · Transformation digitale",
-    "alt": "{title} — ZIIIILO"
+    "alt": "{title} | ZIIIILO"
   },
   "a11y": {
     "skipToContent": "Aller au contenu",
@@ -22,7 +22,7 @@
     "backToTop": "Revenir en haut de la page",
     "call": "Appeler ZIIIILO",
     "close": "Fermer",
-    "home": "ZIIIILO — accueil",
+    "home": "ZIIIILO, accueil",
     "readingProgress": "Progression de lecture",
     "newTab": "(nouvel onglet)",
     "socialNav": "Réseaux sociaux"
@@ -95,7 +95,7 @@
     }
   },
   "dev": {
-    "placeholderTitle": "Étape 1 — fondations en place",
+    "placeholderTitle": "Étape 1 : fondations en place",
     "placeholderText": "Les composants et les pages arrivent aux étapes suivantes."
   },
   "cta": {
@@ -166,8 +166,8 @@
       "services": {
         "title": "Prestations & accompagnement numérique",
         "titleShort": "Prestations & accompagnement",
-        "text": "Nous concevons et développons vos sites, applications et logiciels — de l’idée au déploiement, puis dans la durée.",
-        "textShort": "Sites, applications et logiciels — de l’idée au déploiement.",
+        "text": "Nous concevons et développons vos sites, applications et logiciels, de l’idée au déploiement, puis dans la durée.",
+        "textShort": "Sites, applications et logiciels : de l’idée au déploiement.",
         "link": "Voir nos services"
       },
       "products": {
@@ -240,7 +240,7 @@
       "items": {
         "besoins": {
           "title": "Approche orientée besoins réels",
-          "text": "Nous partons de vos usages, de vos contraintes et de vos objectifs — pas d’une technologie à la mode."
+          "text": "Nous partons de vos usages, de vos contraintes et de vos objectifs, pas d’une technologie à la mode."
         },
         "mesure": {
           "title": "Solutions sur mesure",
@@ -563,7 +563,7 @@
     },
     "examples": {
       "ste-scpb": {
-        "title": "STE-SCPB — site web corporate international",
+        "title": "STE-SCPB : site web corporate international",
         "text": "Site corporate en français, anglais et russe pour un exportateur agricole : catalogue de produits, demande de devis export, pages EUDR et contenus gérés en autonomie.",
         "chips": [
           "Développement web avancé",
@@ -577,7 +577,7 @@
         "imageAlt": "Capture réelle de la page d’accueil du site STE-SCPB"
       },
       "ninety-one-foot-academy": {
-        "title": "Ninety One Foot Academy — écosystème web et mobile",
+        "title": "Ninety One Foot Academy : écosystème web et mobile",
         "text": "N91 MatchLab sur web et en application mobile V1 (React Native, Expo) : effectif, évaluations par poste, terrain tactique, saisie de match hors connexion et rapports PDF.",
         "chips": [
           "Applications mobiles iOS et Android",
@@ -591,7 +591,7 @@
         "imageAlt": "Capture réelle de la page d’accueil du site Ninety One Foot Academy"
       },
       "cocoatrack": {
-        "title": "CocoaTrack — plateforme de traçabilité du cacao",
+        "title": "CocoaTrack : plateforme de traçabilité du cacao",
         "text": "Solution métier interne réalisée pour STE-SCPB : registre des producteurs, cartographie des parcelles, achats avec lecture OCR, analyse satellite, module usine et passeport lot.",
         "textShort": "Solution métier interne pour STE-SCPB : producteurs, parcelles, achats et OCR, analyse satellite, module usine et passeport lot.",
         "chips": [
@@ -603,11 +603,11 @@
           "Solutions industrielles"
         ],
         "skills": "logiciels métiers, systèmes géospatiaux, automatisation documentaire, data engineering, applications terrain, solutions industrielles.",
-        "imageAlt": "Maquette conceptuelle du tableau de bord CocoaTrack — données fictives",
-        "caption": "Maquette conceptuelle — données fictives"
+        "imageAlt": "Maquette conceptuelle du tableau de bord CocoaTrack, données fictives",
+        "caption": "Maquette conceptuelle : données fictives"
       },
       "agora-film-invest": {
-        "title": "Agora Film Invest — refonte d’une vitrine cinématographique",
+        "title": "Agora Film Invest : refonte d’une vitrine cinématographique",
         "text": "Refonte d’un site one-page de production audiovisuelle : harmonisation des couleurs, titres, boutons, menu mobile, accessibilité, images optimisées, favicon et image de partage.",
         "chips": [
           "Direction artistique digitale",
@@ -621,7 +621,7 @@
         "imageAlt": "Capture réelle de la page d’accueil du site Agora Film Invest"
       },
       "golden-beans": {
-        "title": "Golden Beans SA — plateforme web B2B bilingue",
+        "title": "Golden Beans SA : plateforme web B2B bilingue",
         "text": "Veille de marché automatisée : n8n déclenche la collecte, OpenAI assiste la rédaction, des contrôles détectent les doublons, Sanity publie et Resend diffuse la newsletter.",
         "chips": [
           "Automatisation par IA",
@@ -1385,7 +1385,7 @@
       "discoverProduct": "Découvrir le produit",
       "discoverRealisation": "Découvrir la réalisation",
       "officialSite": "Site officiel FleetRent",
-      "mockup": "Maquette conceptuelle — données fictives"
+      "mockup": "Maquette conceptuelle : données fictives"
     },
     "featureStatus": {
       "en-developpement": "En développement",
@@ -1489,7 +1489,7 @@
       "items": {
         "scpb-commercial": {
           "badge": "Solution métier · client SCPB",
-          "description": "SCPB Commercial automatise une grande partie de la prospection internationale — recherche d’acheteurs, qualification, emails personnalisés par IA et suivi — tout en conservant une approbation humaine sur chaque premier contact.",
+          "description": "SCPB Commercial automatise une grande partie de la prospection internationale (recherche d’acheteurs, qualification, emails personnalisés par IA et suivi) tout en conservant une approbation humaine sur chaque premier contact.",
           "targets": ["Équipes commerciales", "Commerce international", "Cacao et café (besoin initial)"],
           "features": [
             "Recherche et qualification des prospects",
@@ -1528,7 +1528,7 @@
             "Évaluation face au dernier cours connu",
             "Journal et traçabilité des prévisions"
           ],
-          "imageAlt": "Maquette conceptuelle — données fictives : tableau de bord du marché du cacao et courbe de prévision."
+          "imageAlt": "Maquette conceptuelle, données fictives : tableau de bord du marché du cacao et courbe de prévision."
         },
         "scpb-survey": {
           "badge": "Solution métier · client SCPB",
@@ -1540,7 +1540,7 @@
             "Relevé GPS des parcelles (en test)",
             "Saisie hors ligne et partage par site"
           ],
-          "imageAlt": "Maquette conceptuelle — données fictives : écrans de l’application SCPB Survey (accueil agent, fiche planteur, relevé de parcelle)."
+          "imageAlt": "Maquette conceptuelle, données fictives : écrans de l’application SCPB Survey (accueil agent, fiche planteur, relevé de parcelle)."
         }
       }
     },
@@ -1742,7 +1742,7 @@
     "newTab": "nouvel onglet",
     "items": {
       "fleetrent": {
-        "title": "FleetRent — l’écosystème de location de véhicules",
+        "title": "FleetRent : l’écosystème de location de véhicules",
         "featured": {
           "badges": [
             {
@@ -1800,7 +1800,7 @@
         "coverAlt": "Maquettes conceptuelles de FleetRent : tableau de bord d’une agence et application mobile de réservation (données fictives)."
       },
       "cocoatrack": {
-        "title": "CocoaTrack — traçabilité de la parcelle au produit fini",
+        "title": "CocoaTrack : traçabilité de la parcelle au produit fini",
         "featured": {
           "badges": [
             {
@@ -1866,7 +1866,7 @@
         "coverAlt": "Maquettes conceptuelles de CocoaTrack : tableau de bord et passeport lot (données fictives)."
       },
       "ste-scpb": {
-        "title": "STE-SCPB — site web corporate international",
+        "title": "STE-SCPB : site web corporate international",
         "featured": {
           "badges": [
             {
@@ -1932,7 +1932,7 @@
         "coverAlt": "Captures réelles du site ste-scpb.com : page d’accueil et fiche produit Cacao."
       },
       "ninety-one-foot-academy": {
-        "title": "Ninety One Foot Academy — écosystème web et mobile",
+        "title": "Ninety One Foot Academy : écosystème web et mobile",
         "featured": {
           "badges": [
             {
@@ -1998,7 +1998,7 @@
         "coverAlt": "Capture réelle du site de Ninety One Foot Academy et maquette de N91 MatchLab (données fictives)."
       },
       "doccloud": {
-        "title": "DocCloud — retrouver et restituer les documents perdus",
+        "title": "DocCloud : retrouver et restituer les documents perdus",
         "card": {
           "badge": {
             "label": "Produit ZIIIILO",
@@ -2028,7 +2028,7 @@
         "coverAlt": "Visuel conceptuel de DocCloud : documents fictifs marqués « spécimen » et suivi du dossier sur mobile (données fictives)."
       },
       "scpb-commercial": {
-        "title": "SCPB Commercial — structurer la prospection B2B internationale",
+        "title": "SCPB Commercial : structurer la prospection B2B internationale",
         "card": {
           "badge": {
             "label": "Solution métier · IA",
@@ -2062,7 +2062,7 @@
         "coverAlt": "Maquette conceptuelle du tableau de bord commercial de SCPB Commercial (données fictives)."
       },
       "staftrack": {
-        "title": "StafTrack — le pointage RH sur WhatsApp",
+        "title": "StafTrack : le pointage RH sur WhatsApp",
         "card": {
           "badge": {
             "label": "Solution métier · RH",
@@ -2096,7 +2096,7 @@
         "coverAlt": "Maquette conceptuelle du tableau de bord RH de StafTrack (données fictives)."
       },
       "previsions-cacao-robusta": {
-        "title": "Prévisions Cacao & Robusta — l’intelligence de marché",
+        "title": "Prévisions Cacao & Robusta : l’intelligence de marché",
         "card": {
           "badge": {
             "label": "Solution métier · Data Science · IA",
@@ -2130,7 +2130,7 @@
         "coverAlt": "Maquette conceptuelle du tableau de bord du marché du cacao (données fictives)."
       },
       "scpb-survey": {
-        "title": "SCPB Survey — la collecte terrain, même sans réseau",
+        "title": "SCPB Survey : la collecte terrain, même sans réseau",
         "card": {
           "badge": {
             "label": "Solution métier · Application mobile",
@@ -2164,7 +2164,7 @@
         "coverAlt": "Maquettes conceptuelles des écrans de l’application SCPB Survey (données fictives)."
       },
       "golden-beans": {
-        "title": "Golden Beans SA — plateforme web B2B bilingue",
+        "title": "Golden Beans SA : plateforme web B2B bilingue",
         "card": {
           "badge": {
             "label": "Plateforme web B2B · En production",
@@ -2198,7 +2198,7 @@
         "coverAlt": "Captures réelles du site de Golden Beans SA."
       },
       "agora-film-invest": {
-        "title": "Agora Film Invest — vitrine cinématographique",
+        "title": "Agora Film Invest : vitrine cinématographique",
         "card": {
           "badge": {
             "label": "CreativeTech · Refonte web · En production",
@@ -2861,7 +2861,7 @@
       "crumbHome": "Accueil",
       "crumbSolutions": "Solutions",
       "crumb": "FleetRent",
-      "badge": "FleetRent — Une solution développée par ZIIIILO",
+      "badge": "FleetRent : une solution développée par ZIIIILO",
       "badgeShort": "Développée par ZIIIILO",
       "status": "En développement",
       "title": "La location de véhicules, simplifiée de l’agence au client.",
@@ -2991,7 +2991,7 @@
       "preview": {
         "eyebrow": "Aperçu",
         "title": "Une interface claire, pensée pour le quotidien",
-        "description": "Espace agence et application client — interfaces en cours de conception, données d’illustration.",
+        "description": "Espace agence et application client : interfaces en cours de conception, données d’illustration.",
         "alt": "Aperçu de FleetRent : tableau de bord de l’espace agence (véhicules disponibles, réservations du jour, taux d’occupation, prochains départs) et écran « Trouver un véhicule » de l’application client. Données d’illustration."
       },
       "model": {
@@ -2999,7 +2999,7 @@
         "title": "Un double modèle : SaaS et marketplace",
         "titleShort": "SaaS et marketplace",
         "agencies": {
-          "title": "Pour les agences — SaaS",
+          "title": "Pour les agences : SaaS",
           "subtitle": "Abonnement à la plateforme de gestion",
           "points": [
             "Outils de gestion centralisés",
@@ -3008,7 +3008,7 @@
           ]
         },
         "clients": {
-          "title": "Pour les clients — Marketplace",
+          "title": "Pour les clients : marketplace",
           "subtitle": "Accès libre à l’offre de location",
           "points": [
             "Recherche par lieu, date et type de véhicule",
@@ -3021,7 +3021,7 @@
             "Suivi des réservations"
           ]
         },
-        "note": "Modèle économique présenté à titre indicatif — à confirmer."
+        "note": "Modèle économique présenté à titre indicatif : à confirmer."
       },
       "builder": {
         "title": "Développé par ZIIIILO",
@@ -3047,8 +3047,8 @@
       "lead": "DocCloud est une solution numérique conçue par ZIIIILO pour faciliter la déclaration, la recherche et la restitution sécurisée des documents perdus et retrouvés.",
       "how": "Voir le fonctionnement",
       "contact": "Nous contacter",
-      "note": "Projet en conception — écrans présentés à titre de maquettes conceptuelles.",
-      "noteShort": "Projet en conception — maquettes conceptuelles.",
+      "note": "Projet en conception : écrans présentés à titre de maquettes conceptuelles.",
+      "noteShort": "Projet en conception : maquettes conceptuelles.",
       "visualAlt": "Maquette conceptuelle de DocCloud : deux documents fictifs marqués « Spécimen », un code de dépôt d’exemple et l’écran « Suivi du dossier » d’un téléphone. Données fictives.",
       "problem": {
         "eyebrow": "Le problème",
@@ -3470,7 +3470,7 @@
             },
             {
               "type": "panel",
-              "label": "Étape 04 — étape centrale",
+              "label": "Étape 04 : étape centrale",
               "title": "Aucun premier email n’est envoyé sans approbation humaine.",
               "text": "L’IA prépare ; un membre de l’équipe commerciale relit et décide. Les messages approuvés sont ensuite envoyés sous réserve des vérifications et restrictions applicables.",
               "items": [
@@ -3511,7 +3511,7 @@
               "src": "/media/etudes/scpb-commercial/maquettes.webp",
               "width": 1200,
               "height": 1462,
-              "alt": "Six maquettes conceptuelles de SCPB Commercial, données fictives : 01 Tableau de bord — prospects identifiés, campagnes, emails en attente de validation et réponses à traiter ; 02 Recherche de prospects — mots-clés, pays et secteur, liste d’entreprises, scores de pertinence et filtres ; 03 Fiche prospect — entreprise fictive, catégorie, informations professionnelles, notes et historique ; 04 Campagnes IA — produit, segment, langue et ton, puis génération de brouillons individualisés ; 05 Validation humaine — relecture de l’email généré : modifier, régénérer, approuver ou rejeter ; 06 Suivi commercial — réponses classées, prospects intéressés, demandes de prix et alertes.",
+              "alt": "Six maquettes conceptuelles de SCPB Commercial, données fictives : 01 Tableau de bord, prospects identifiés, campagnes, emails en attente de validation et réponses à traiter ; 02 Recherche de prospects : mots-clés, pays et secteur, liste d’entreprises, scores de pertinence et filtres ; 03 Fiche prospect : entreprise fictive, catégorie, informations professionnelles, notes et historique ; 04 Campagnes IA : produit, segment, langue et ton, puis génération de brouillons individualisés ; 05 Validation humaine, relecture de l’email généré : modifier, régénérer, approuver ou rejeter ; 06 Suivi commercial : réponses classées, prospects intéressés, demandes de prix et alertes.",
               "rounded": false
             },
             {
@@ -3753,7 +3753,7 @@
           "id": "benefices",
           "eyebrow": "Bénéfices métiers",
           "title": "Ce que la plateforme apporte à une équipe commerciale.",
-          "description": "Bénéfices attendus de la conception — aucun indicateur de performance n’est revendiqué à ce stade.",
+          "description": "Bénéfices attendus de la conception : aucun indicateur de performance n’est revendiqué à ce stade.",
           "theme": "subtle",
           "blocks": [
             {
@@ -3885,7 +3885,7 @@
             }
           ],
           "title": "Une réalisation présentée par ZIIIILO",
-          "text": "Plateforme conçue pour l’entreprise SCPB, utilisatrice de la solution. Conception et développement : ZIIIILO — mention à confirmer. Statut du projet et droits de propriété intellectuelle : à confirmer.",
+          "text": "Plateforme conçue pour l’entreprise SCPB, utilisatrice de la solution. Conception et développement : ZIIIILO, mention à confirmer. Statut du projet et droits de propriété intellectuelle : à confirmer.",
           "action": {
             "label": "Voir les autres réalisations",
             "href": "/realisations"
@@ -4068,7 +4068,7 @@
             },
             {
               "type": "panel",
-              "label": "Étape 04 — vérification sur place",
+              "label": "Étape 04 : vérification sur place",
               "title": "Hors du site, le pointage est refusé.",
               "text": "Accepté, le pointage est confirmé à l’employé et visible aussitôt par la RH. Fait hors du site, il est refusé et la tentative reste visible pour la RH, avec la distance."
             },
@@ -4083,7 +4083,7 @@
                 },
                 {
                   "icon": "x",
-                  "title": "Pointage refusé — hors zone",
+                  "title": "Pointage refusé : hors zone",
                   "text": "Tentative à 340 m du site, hors du rayon autorisé. Elle reste visible pour la RH, avec la distance."
                 }
               ]
@@ -4232,7 +4232,7 @@
               "src": "/media/etudes/staftrack/apercu.webp",
               "width": 1200,
               "height": 988,
-              "alt": "Quatre maquettes conceptuelles du tableau de bord RH de StafTrack, données fictives : 01 Tableau de bord RH — présents, absents, retards, missions et autorisations, tendance sur 30 jours et bloc « À traiter » ; 02 Pointages — arrivées et départs filtrés par date, service, statut et employé, tentatives hors zone conservées ; 03 Heures supplémentaires — calcul au départ, motif de l’employé, plafonds, validation ou refus en un clic ; 04 Rapport mensuel — présence, retards, absences, heures travaillées et sup., export Excel et PDF pour la paie.",
+              "alt": "Quatre maquettes conceptuelles du tableau de bord RH de StafTrack, données fictives : 01 Tableau de bord RH, présents, absents, retards, missions et autorisations, tendance sur 30 jours et bloc « À traiter » ; 02 Pointages : arrivées et départs filtrés par date, service, statut et employé, tentatives hors zone conservées ; 03 Heures supplémentaires : calcul au départ, motif de l’employé, plafonds, validation ou refus en un clic ; 04 Rapport mensuel : présence, retards, absences, heures travaillées et sup., export Excel et PDF pour la paie.",
               "rounded": false
             },
             {
@@ -4246,8 +4246,8 @@
                 {
                   "type": "text",
                   "paragraphs": [
-                    "05 — La conversation : boutons d’arrivée et de départ, état du jour, lien signé et rappels.",
-                    "06 — La page de pointage : position lue à l’instant, vérifiée par rapport au rayon du site, puis confirmation."
+                    "05. La conversation : boutons d’arrivée et de départ, état du jour, lien signé et rappels.",
+                    "06. La page de pointage : position lue à l’instant, vérifiée par rapport au rayon du site, puis confirmation."
                   ]
                 }
               ],
@@ -4260,14 +4260,14 @@
                       "src": "/media/etudes/staftrack/telephone-1.webp",
                       "width": 363,
                       "height": 603,
-                      "alt": "Maquette 05 — conversation WhatsApp avec les boutons « Pointer mon arrivée » et « Pointer mon départ », l’état du jour et un rappel. Illustration, données fictives.",
+                      "alt": "Maquette 05 : conversation WhatsApp avec les boutons « Pointer mon arrivée » et « Pointer mon départ », l’état du jour et un rappel. Illustration, données fictives.",
                       "rounded": false
                     },
                     {
                       "src": "/media/etudes/staftrack/telephone-2.webp",
                       "width": 356,
                       "height": 603,
-                      "alt": "Maquette 06 — page de pointage : position lue à l’instant, distance au site vérifiée, puis confirmation. Données fictives.",
+                      "alt": "Maquette 06, page de pointage : position lue à l’instant, distance au site vérifiée, puis confirmation. Données fictives.",
                       "rounded": false
                     }
                   ]
@@ -4539,7 +4539,7 @@
           "id": "benefices",
           "eyebrow": "Ce que vous y gagnez",
           "title": "Des présences fiables, sans effort pour les équipes.",
-          "description": "Bénéfices attendus — aucun indicateur chiffré n’est revendiqué.",
+          "description": "Bénéfices attendus : aucun indicateur chiffré n’est revendiqué.",
           "theme": "subtle",
           "blocks": [
             {
@@ -4719,7 +4719,7 @@
                   "src": "/media/etudes/previsions-cacao-robusta/volatilite.webp",
                   "width": 460,
                   "height": 602,
-                  "alt": "Volatilité — illustration : une courbe synthétique pour montrer l’amplitude des mouvements, pas un historique de prix. Données synthétiques — aucune statistique historique n’est représentée.",
+                  "alt": "Volatilité, illustration : une courbe synthétique pour montrer l’amplitude des mouvements, pas un historique de prix. Données synthétiques : aucune statistique historique n’est représentée.",
                   "rounded": false
                 }
               ]
@@ -4778,7 +4778,7 @@
               "left": [
                 {
                   "type": "rows",
-                  "title": "Marché 01 — Cacao · GBP / tonne",
+                  "title": "Marché 01 : cacao · GBP / tonne",
                   "items": [
                     {
                       "title": "Bourse",
@@ -4806,7 +4806,7 @@
               "right": [
                 {
                   "type": "rows",
-                  "title": "Marché 02 — Café robusta · USD / tonne",
+                  "title": "Marché 02 : café robusta · USD / tonne",
                   "items": [
                     {
                       "title": "Bourse",
@@ -4863,14 +4863,14 @@
                   "width": 530,
                   "height": 200,
                   "alt": "Série naïve : courbe synthétique présentant des sauts artificiels aux changements d’échéance, signalés par des repères orange.",
-                  "caption": "Série naïve · Sauts artificiels — Les écarts entre échéances apparaissent comme de faux mouvements de prix (repères orange)."
+                  "caption": "Série naïve · Sauts artificiels : les écarts entre échéances apparaissent comme de faux mouvements de prix (repères orange)."
                 },
                 {
                   "src": "/media/etudes/previsions-cacao-robusta/serie-reconstruite.webp",
                   "width": 530,
                   "height": 200,
                   "alt": "Série reconstruite : courbe synthétique continue, sans rupture au changement d’échéance.",
-                  "caption": "Série reconstruite · Sans rupture artificielle — Les variations sont mesurées sur un même contrat : le changement d’échéance ne crée pas de saut."
+                  "caption": "Série reconstruite · Sans rupture artificielle. Les variations sont mesurées sur un même contrat : le changement d’échéance ne crée pas de saut."
                 }
               ]
             },
@@ -4917,7 +4917,7 @@
               "src": "/media/etudes/previsions-cacao-robusta/maquettes.webp",
               "width": 1200,
               "height": 1506,
-              "alt": "Six maquettes conceptuelles de SCPB Market Forecast : 01 Dashboard Cacao — dernier cours, quatre horizons avec leur statut, courbe historique et informations de marché ; 02 Dashboard Robusta — même lecture pour le café robusta, en USD par tonne ; 03 Courbes de prévision — historique, dernier cours connu et trajectoire du modèle, chacun avec son type de trait ; 04 Structure du marché — courbe des échéances, volumes, intérêt ouvert et contrat suivi ; 05 Comparaison des modèles — MAPE réels du cacao au 20/11/2026 : le modèle reste au-dessus de la référence ; 06 Historique et suivi — journal des prévisions : valeur publiée, valeur du modèle, statut, prix observé et erreur. Cours et valeurs de modèle fictifs.",
+              "alt": "Six maquettes conceptuelles de SCPB Market Forecast : 01 Dashboard Cacao, dernier cours, quatre horizons avec leur statut, courbe historique et informations de marché ; 02 Dashboard Robusta : même lecture pour le café robusta, en USD par tonne ; 03 Courbes de prévision : historique, dernier cours connu et trajectoire du modèle, chacun avec son type de trait ; 04 Structure du marché : courbe des échéances, volumes, intérêt ouvert et contrat suivi ; 05 Comparaison des modèles, MAPE réels du cacao au 20/11/2026 : le modèle reste au-dessus de la référence ; 06 Historique et suivi, journal des prévisions : valeur publiée, valeur du modèle, statut, prix observé et erreur. Cours et valeurs de modèle fictifs.",
               "rounded": false
             }
           ]
@@ -5041,14 +5041,14 @@
                 {
                   "type": "alert",
                   "tone": "warning",
-                  "text": "Résultats historiques au 20 novembre 2026 — Aucun horizon validé à cette date."
+                  "text": "Résultats historiques au 20 novembre 2026 : aucun horizon validé à cette date."
                 },
                 {
                   "type": "image",
                   "src": "/media/etudes/previsions-cacao-robusta/mape-cacao.webp",
                   "width": 680,
                   "height": 260,
-                  "alt": "Graphique en barres, résultats historiques réels du cacao : MAPE du dernier cours connu (référence) contre le modèle testé — J+1 : 2,4 % contre 2,6 % ; J+7 : 7,1 % contre 7,9 % ; J+14 : 10,3 % contre 12,8 % ; J+30 : 16,0 % contre 24,4 %. La référence reste meilleure à chaque horizon.",
+                  "alt": "Graphique en barres, résultats historiques réels du cacao : MAPE du dernier cours connu (référence) contre le modèle testé. J+1 : 2,4 % contre 2,6 % ; J+7 : 7,1 % contre 7,9 % ; J+14 : 10,3 % contre 12,8 % ; J+30 : 16,0 % contre 24,4 %. La référence reste meilleure à chaque horizon.",
                   "caption": "Cacao · MAPE par horizon (erreur absolue moyenne en pourcentage, plus bas = meilleur). Barres pleines : dernier cours connu (référence) ; barres en pointillés : modèle testé."
                 },
                 {
@@ -5517,7 +5517,7 @@
             "src": "/media/etudes/scpb-survey/logo-provisoire.svg",
             "width": 176,
             "height": 61,
-            "alt": "SCPB Survey — Collecte terrain (représentation provisoire)",
+            "alt": "SCPB Survey : collecte terrain (représentation provisoire)",
             "display": {
               "width": 176,
               "height": 61
@@ -5678,16 +5678,16 @@
                   },
                   "title": "10 modules",
                   "points": [
-                    "Planteurs — Fiche producteur, photo, site et secteur, contrôle des doublons",
-                    "Consentement — Recueilli une seule fois : accord, signature, photo, téléphones",
-                    "Enquête ménage — Le planteur répond pour son ménage ; distances par plages",
-                    "Scolarisation et protection de l’enfant — Situation scolaire et activités des enfants du ménage",
-                    "Enquête annuelle d’exploitation — Production, pratiques et services, sur la campagne en cours",
-                    "Campagnes — Créées par l’administrateur ; enquêtes relancées, anciennes consultables",
-                    "Partage par site — Mêmes planteurs, consentements et enquêtes pour les agents du site",
-                    "Formations et missions — Formations, séances, missions avec priorité et échéance",
-                    "Synchronisation — File d’envoi, réception, résolution des conflits",
-                    "Administration — Utilisateurs, affectation aux sites, rapports, diagnostic"
+                    "Planteurs : fiche producteur, photo, site et secteur, contrôle des doublons",
+                    "Consentement. Recueilli une seule fois : accord, signature, photo, téléphones",
+                    "Enquête ménage : le planteur répond pour son ménage ; distances par plages",
+                    "Scolarisation et protection de l’enfant : situation scolaire et activités des enfants du ménage",
+                    "Enquête annuelle d’exploitation : Production, pratiques et services, sur la campagne en cours",
+                    "Campagnes : créées par l’administrateur ; enquêtes relancées, anciennes consultables",
+                    "Partage par site : mêmes planteurs, consentements et enquêtes pour les agents du site",
+                    "Formations et missions : formations, séances, missions avec priorité et échéance",
+                    "Synchronisation : file d’envoi, réception, résolution des conflits",
+                    "Administration : utilisateurs, affectation aux sites, rapports, diagnostic"
                   ]
                 },
                 {
@@ -5697,9 +5697,9 @@
                   },
                   "title": "3 modules",
                   "points": [
-                    "Parcelles et cartographie — Point GPS moyenné ou contour marché, contrôle de précision, surface mesurée, validation par le responsable de site. En test sur téléphone.",
-                    "Protection de l’enfant (CLMRS) — Moteur de règles explicable, score de priorité, cas de remédiation avec journal non modifiable. Moteur prêt · branchement aux enquêtes à faire.",
-                    "Questionnaires personnalisés — Éditeur, publication et affectation par l’administrateur. Disponible · diffusion aux téléphones à faire."
+                    "Parcelles et cartographie : point GPS moyenné ou contour marché, contrôle de précision, surface mesurée, validation par le responsable de site. En test sur téléphone.",
+                    "Protection de l’enfant (CLMRS) : moteur de règles explicable, score de priorité, cas de remédiation avec journal non modifiable. Moteur prêt · branchement aux enquêtes à faire.",
+                    "Questionnaires personnalisés : éditeur, publication et affectation par l’administrateur. Disponible · diffusion aux téléphones à faire."
                   ]
                 },
                 {
@@ -5711,8 +5711,8 @@
                   "text": "Écrans dessinés, pas encore connectés aux données : ils ne sont pas présentés comme livrés.",
                   "dashed": true,
                   "points": [
-                    "Traçabilité des lots — Post-récolte, mouvements, bordereaux de transport.",
-                    "Espace auditeur — Synthèse de conformité et export."
+                    "Traçabilité des lots : post-récolte, mouvements, bordereaux de transport.",
+                    "Espace auditeur : synthèse de conformité et export."
                   ]
                 }
               ]
@@ -5780,7 +5780,7 @@
               "src": "/media/etudes/scpb-survey/ecrans.webp",
               "width": 1200,
               "height": 461,
-              "alt": "Six écrans conceptuels de SCPB Survey, données fictives : 01 Accueil agent — campagne en cours, état de la synchronisation, derniers planteurs ; 02 Fiche planteur — consentement, enquêtes de la campagne et parcelles ; 03 Consentement — recueilli une seule fois : accord, signature, photo, téléphones ; 04 Enquête ménage — distances saisies par plages, réponses enregistrées sur le téléphone ; 05 Relevé de parcelle — point moyenné ou contour, précision et surface, module en test ; 06 Synchronisation — file d’envoi, nouvel essai automatique, résolution des conflits.",
+              "alt": "Six écrans conceptuels de SCPB Survey, données fictives : 01 Accueil agent, campagne en cours, état de la synchronisation, derniers planteurs ; 02 Fiche planteur : consentement, enquêtes de la campagne et parcelles ; 03 Consentement, recueilli une seule fois : accord, signature, photo, téléphones ; 04 Enquête ménage : distances saisies par plages, réponses enregistrées sur le téléphone ; 05 Relevé de parcelle : point moyenné ou contour, précision et surface, module en test ; 06 Synchronisation : file d’envoi, nouvel essai automatique, résolution des conflits.",
               "rounded": false,
               "mobile": {
                 "src": "/media/etudes/scpb-survey/ecrans-mobile.webp",
@@ -6005,7 +6005,7 @@
               "right": [
                 {
                   "type": "panel",
-                  "label": "À venir — non livré",
+                  "label": "À venir : non livré",
                   "title": "Prochaines étapes"
                 },
                 {
@@ -6176,7 +6176,7 @@
                   "width": 1600,
                   "height": 826,
                   "alt": "Capture réelle du catalogue « Nos Produits » de ste-scpb.com : familles de produits disposées en constellation, avec filtres.",
-                  "caption": "Capture réelle — catalogue « Nos Produits », constellation et filtres (ste-scpb.com, 21/11/2026)."
+                  "caption": "Capture réelle : catalogue « Nos Produits », constellation et filtres (ste-scpb.com, 21/11/2026)."
                 }
               ],
               "right": [
@@ -6257,21 +6257,21 @@
                   "width": 1600,
                   "height": 870,
                   "alt": "Capture réelle de la page d’accueil de ste-scpb.com en français.",
-                  "caption": "Français — « Cacao fin du Cameroun »"
+                  "caption": "Français : « Cacao fin du Cameroun »"
                 },
                 {
                   "src": "/media/etudes/ste-scpb/02-accueil-en.webp",
                   "width": 1600,
                   "height": 815,
                   "alt": "Capture réelle de la page d’accueil de ste-scpb.com en anglais.",
-                  "caption": "English — « Fine Cameroon Cocoa »"
+                  "caption": "English : « Fine Cameroon Cocoa »"
                 },
                 {
                   "src": "/media/etudes/ste-scpb/03-accueil-ru.webp",
                   "width": 1600,
                   "height": 820,
                   "alt": "Capture réelle de la page d’accueil de ste-scpb.com en russe.",
-                  "caption": "Русский — « Отборное какао из Камеруна »"
+                  "caption": "Русский : « Отборное какао из Камеруна »"
                 }
               ]
             },
@@ -6298,7 +6298,7 @@
                   "width": 1600,
                   "height": 818,
                   "alt": "Capture réelle de ste-scpb.com : grille des fiches produits du catalogue.",
-                  "caption": "Capture réelle — grille des fiches produits"
+                  "caption": "Capture réelle : grille des fiches produits"
                 }
               ],
               "right": [
@@ -6308,7 +6308,7 @@
                   "width": 1600,
                   "height": 823,
                   "alt": "Capture réelle de ste-scpb.com : fiche produit cacao et ses caractéristiques techniques.",
-                  "caption": "Capture réelle — fiche produit cacao, caractéristiques techniques"
+                  "caption": "Capture réelle : fiche produit cacao, caractéristiques techniques"
                 }
               ]
             },
@@ -6384,7 +6384,7 @@
                   "width": 620,
                   "height": 297,
                   "alt": "Capture réelle de ste-scpb.com : formulaire de demande de devis export.",
-                  "caption": "Capture réelle — demande de devis export (ste-scpb.com, 21/11/2026)."
+                  "caption": "Capture réelle : demande de devis export (ste-scpb.com, 21/11/2026)."
                 },
                 {
                   "type": "chips",
@@ -6439,7 +6439,7 @@
                   "width": 620,
                   "height": 297,
                   "alt": "Capture réelle de la page EUDR de ste-scpb.com consacrée à la conformité de l’approvisionnement.",
-                  "caption": "Capture réelle — page EUDR (ste-scpb.com, 21/11/2026)."
+                  "caption": "Capture réelle : page EUDR (ste-scpb.com, 21/11/2026)."
                 }
               ],
               "right": [
@@ -6497,7 +6497,7 @@
                   "width": 620,
                   "height": 297,
                   "alt": "Capture réelle de la carte Mapbox intégrée à la page CocoaTrack de ste-scpb.com, avec des données de démonstration.",
-                  "caption": "Capture réelle — carte Mapbox intégrée à la page CocoaTrack (données de démonstration)"
+                  "caption": "Capture réelle : carte Mapbox intégrée à la page CocoaTrack (données de démonstration)"
                 }
               ],
               "right": [
@@ -6546,7 +6546,7 @@
             {
               "type": "cards",
               "columns": 3,
-              "title": "Schéma conceptuel — ce n’est pas une capture du back-office Sanity",
+              "title": "Schéma conceptuel : ce n’est pas une capture du back-office Sanity",
               "items": [
                 {
                   "icon": "users",
@@ -6646,7 +6646,7 @@
                   "width": 620,
                   "height": 297,
                   "alt": "Capture réelle de ste-scpb.com affiché avec le thème clair.",
-                  "caption": "Capture réelle — thème clair (ste-scpb.com, 21/11/2026)."
+                  "caption": "Capture réelle : thème clair (ste-scpb.com, 21/11/2026)."
                 }
               ]
             }
@@ -6681,7 +6681,7 @@
                 {
                   "icon": "send",
                   "title": "Services intégrés",
-                  "chips": ["Resend — e-mails", "Mapbox — cartographie"]
+                  "chips": ["Resend : e-mails", "Mapbox : cartographie"]
                 },
                 {
                   "icon": "cloud",
@@ -6934,7 +6934,7 @@
                   "width": 1536,
                   "height": 735,
                   "alt": "Capture réelle de la page « Notre usine » de goldenbeans.cm : grande photographie, titres en serif et boutons dorés.",
-                  "caption": "Capture réelle — page « Notre usine » (goldenbeans.cm, 22/11/2026)."
+                  "caption": "Capture réelle : page « Notre usine » (goldenbeans.cm, 22/11/2026)."
                 }
               ],
               "right": [
@@ -7015,14 +7015,14 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de l’accueil de goldenbeans.cm en français.",
-                  "caption": "Français — « De confiance à l’origine, valorisés dans le monde. »"
+                  "caption": "Français : « De confiance à l’origine, valorisés dans le monde. »"
                 },
                 {
                   "src": "/media/etudes/golden-beans/02-accueil-en.webp",
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de l’accueil de goldenbeans.cm en anglais.",
-                  "caption": "English — « Trusted at origin, valued worldwide. »"
+                  "caption": "English : « Trusted at origin, valued worldwide. »"
                 }
               ]
             },
@@ -7037,7 +7037,7 @@
           "id": "catalogue",
           "eyebrow": "Catalogue B2B",
           "title": "Un catalogue conçu pour les acheteurs professionnels.",
-          "description": "Six produits principaux — fèves, beurre, poudre et pâte de cacao, cafés Arabica et Robusta — avec filtres par famille et fiches détaillées : spécifications, conditionnement, conditions d’export, documents et traçabilité.",
+          "description": "Six produits principaux (fèves, beurre, poudre et pâte de cacao, cafés Arabica et Robusta) avec filtres par famille et fiches détaillées : spécifications, conditionnement, conditions d’export, documents et traçabilité.",
           "theme": "subtle",
           "blocks": [
             {
@@ -7049,14 +7049,14 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle du catalogue « Nos produits » de goldenbeans.cm avec les filtres Tous, Cacao et Café.",
-                  "caption": "Capture réelle — catalogue « Nos produits » avec les filtres Tous, Cacao, Café"
+                  "caption": "Capture réelle : catalogue « Nos produits » avec les filtres Tous, Cacao, Café"
                 },
                 {
                   "src": "/media/etudes/golden-beans/05-specifications.webp",
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de la fiche Fèves de cacao de goldenbeans.cm : spécifications techniques et documents.",
-                  "caption": "Capture réelle — fiche Fèves de cacao : spécifications techniques et documents"
+                  "caption": "Capture réelle, fiche Fèves de cacao : spécifications techniques et documents"
                 }
               ]
             },
@@ -7132,7 +7132,7 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de la page EUDR de goldenbeans.cm.",
-                  "caption": "Capture réelle — page EUDR (goldenbeans.cm, 22/11/2026)."
+                  "caption": "Capture réelle : page EUDR (goldenbeans.cm, 22/11/2026)."
                 }
               ],
               "right": [
@@ -7217,7 +7217,7 @@
                   "width": 1536,
                   "height": 735,
                   "alt": "Capture réelle du formulaire de demande de devis de goldenbeans.cm.",
-                  "caption": "Capture réelle — formulaire de demande de devis (goldenbeans.cm, 22/11/2026)."
+                  "caption": "Capture réelle : formulaire de demande de devis (goldenbeans.cm, 22/11/2026)."
                 }
               ],
               "right": [
@@ -7286,7 +7286,7 @@
             },
             {
               "type": "note",
-              "text": "Schéma conceptuel — ce n’est pas une capture du back-office Sanity."
+              "text": "Schéma conceptuel : ce n’est pas une capture du back-office Sanity."
             },
             {
               "type": "cards",
@@ -7368,7 +7368,7 @@
                   "width": 1536,
                   "height": 735,
                   "alt": "Capture réelle de la rubrique Ressources de goldenbeans.cm : articles de veille de marché.",
-                  "caption": "Capture réelle — rubrique Ressources (goldenbeans.cm, 22/11/2026)."
+                  "caption": "Capture réelle : rubrique Ressources (goldenbeans.cm, 22/11/2026)."
                 },
                 {
                   "type": "chips",
@@ -7466,7 +7466,7 @@
                   "width": 1536,
                   "height": 735,
                   "alt": "Capture réelle de la page Prix du marché de goldenbeans.cm : cours du cacao et du café avec graphiques.",
-                  "caption": "Capture réelle — page Prix du marché du 22/11/2026 : prix indicatifs."
+                  "caption": "Capture réelle, page Prix du marché du 22/11/2026 : prix indicatifs."
                 }
               ]
             }
@@ -7488,7 +7488,7 @@
                   "width": 1536,
                   "height": 735,
                   "alt": "Capture réelle de la carte interactive Mapbox de goldenbeans.cm, avec données de démonstration.",
-                  "caption": "Capture réelle — carte Mapbox (données de démonstration, comme l’indique le site)"
+                  "caption": "Capture réelle : carte Mapbox (données de démonstration, comme l’indique le site)"
                 }
               ],
               "right": [
@@ -7779,7 +7779,7 @@
             {
               "type": "cards",
               "columns": 3,
-              "title": "Schéma fonctionnel — comptes et authentifications distincts",
+              "title": "Schéma fonctionnel : comptes et authentifications distincts",
               "items": [
                 {
                   "icon": "globe",
@@ -7839,14 +7839,14 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de l’accueil du site de Ninety One Foot Academy, version française, photos de joueurs floutées.",
-                  "caption": "Capture réelle — accueil (photos de joueurs floutées)"
+                  "caption": "Capture réelle : accueil (photos de joueurs floutées)"
                 },
                 {
                   "src": "/media/etudes/ninety-one-foot-academy/02-equipes.webp",
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de la page Équipes : catégories U-14, U-16 et U-18, photos floutées.",
-                  "caption": "Capture réelle — équipes U-14, U-16, U-18 (photos floutées)"
+                  "caption": "Capture réelle : équipes U-14, U-16, U-18 (photos floutées)"
                 }
               ]
             },
@@ -7881,14 +7881,14 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de la page « Le programme 2026–2029 » : parcours en cinq étapes, photo floutée.",
-                  "caption": "Capture réelle — programme 2026–2029"
+                  "caption": "Capture réelle : programme 2026–2029"
                 },
                 {
                   "src": "/media/etudes/ninety-one-foot-academy/04-actualites.webp",
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de la page Actualités : recherche, rubriques et archives, photo floutée.",
-                  "caption": "Capture réelle — actualités, recherche et filtres"
+                  "caption": "Capture réelle : actualités, recherche et filtres"
                 }
               ]
             }
@@ -7937,7 +7937,7 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle du formulaire de candidature, étape 1 sur 5, sans aucune donnée saisie.",
-                  "caption": "Capture réelle — formulaire de candidature en 5 étapes (vide)"
+                  "caption": "Capture réelle : formulaire de candidature en 5 étapes (vide)"
                 }
               ],
               "right": [
@@ -7989,7 +7989,7 @@
               "width": 1600,
               "height": 800,
               "alt": "Maquette conceptuelle de l’espace privé : tableau des candidatures avec des dossiers fictifs (candidats A à E), catégorie, pièces, fiche PDF et statut.",
-              "caption": "Représentation conceptuelle — dossiers fictifs"
+              "caption": "Représentation conceptuelle : dossiers fictifs"
             },
             {
               "type": "cards",
@@ -8037,7 +8037,7 @@
               "width": 1600,
               "height": 1000,
               "alt": "Maquette conceptuelle du tableau de bord N91 MatchLab : indicateurs d’exemple, derniers matchs contre des adversaires fictifs, joueurs à revoir et rapports récents.",
-              "caption": "Maquette conceptuelle — données fictives"
+              "caption": "Maquette conceptuelle : données fictives"
             },
             {
               "type": "cards",
@@ -8120,7 +8120,7 @@
                   "width": 1600,
                   "height": 1000,
                   "alt": "Maquette conceptuelle de la fiche d’un joueur fictif : évaluation par critères pondérés, note individuelle sur 10 au statut « À confirmer », progression sur six matchs fictifs.",
-                  "caption": "Maquette conceptuelle — profil fictif, aucune donnée réelle"
+                  "caption": "Maquette conceptuelle : profil fictif, aucune donnée réelle"
                 }
               ]
             }
@@ -8142,7 +8142,7 @@
                   "width": 1000,
                   "height": 1000,
                   "alt": "Deux maquettes conceptuelles de MatchLab mobile : saisie rapide d’un match en direct contre un adversaire fictif, et effectif U16 composé de joueurs fictifs.",
-                  "caption": "Maquettes conceptuelles — données fictives ; le mode direct n’enregistre pas de vidéo",
+                  "caption": "Maquettes conceptuelles : données fictives ; le mode direct n’enregistre pas de vidéo",
                   "rounded": false
                 }
               ],
@@ -8195,7 +8195,7 @@
               "width": 1600,
               "height": 950,
               "alt": "Maquette conceptuelle du terrain tactique : composition 4-3-3, passes, déplacements et tir d’un scénario de pressing haut, équipe fictive.",
-              "caption": "Maquette conceptuelle — équipes fictives"
+              "caption": "Maquette conceptuelle : équipes fictives"
             },
             {
               "type": "cards",
@@ -8332,7 +8332,7 @@
                   "width": 1190,
                   "height": 1684,
                   "alt": "Maquette conceptuelle d’un rapport de match PDF A4 : note collective, joueurs fictifs et temps de jeu, points forts, axes d’amélioration, références vidéo et historique.",
-                  "caption": "Maquette conceptuelle — rapport fictif"
+                  "caption": "Maquette conceptuelle : rapport fictif"
                 }
               ],
               "right": [
@@ -8645,7 +8645,7 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de la section « Nos réalisations » d’agorafilminvest.com : affiche, titres en majuscules et fond prune.",
-                  "caption": "Capture réelle — « Nos réalisations » (agorafilminvest.com, 22/11/2026)."
+                  "caption": "Capture réelle : « Nos réalisations » (agorafilminvest.com, 22/11/2026)."
                 }
               ],
               "right": [
@@ -8762,7 +8762,7 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de l’accueil d’agorafilminvest.com : menu fixe et accroche de la société.",
-                  "caption": "Capture réelle — accueil et navigation fixe (agorafilminvest.com, 22/11/2026)."
+                  "caption": "Capture réelle : accueil et navigation fixe (agorafilminvest.com, 22/11/2026)."
                 }
               ],
               "right": [
@@ -8821,14 +8821,14 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de la section « Nos réalisations » : affiche, distinction du film, format, coproduction et auteur.",
-                  "caption": "Capture réelle — « Nos réalisations » : affiche, distinction du film, format, coproduction, auteur"
+                  "caption": "Capture réelle, « Nos réalisations » : affiche, distinction du film, format, coproduction, auteur"
                 },
                 {
                   "src": "/media/etudes/agora-film-invest/04-projet-developpement.webp",
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle présentant « L’autre clef » comme projet en développement, et les partenaires de la société.",
-                  "caption": "Capture réelle — « L’autre clef », présenté comme projet en développement"
+                  "caption": "Capture réelle : « L’autre clef », présenté comme projet en développement"
                 }
               ]
             },
@@ -8872,14 +8872,14 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de la galerie « Agora Film Invest en images » : mosaïque de photographies de tournage et d’événements.",
-                  "caption": "Capture réelle — « Agora Film Invest en images » : mosaïque photographique"
+                  "caption": "Capture réelle, « Agora Film Invest en images » : mosaïque photographique"
                 },
                 {
                   "src": "/media/etudes/agora-film-invest/05-produits.webp",
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de la section « Nos produits » sur fond vert : vidéo YouTube et affiche en grand format.",
-                  "caption": "Capture réelle — « Nos produits » : vidéo YouTube et affiche en grand format"
+                  "caption": "Capture réelle, « Nos produits » : vidéo YouTube et affiche en grand format"
                 }
               ]
             },
@@ -8943,7 +8943,7 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de l’actualité à la une : « Tout le monde est là » sacré Meilleur documentaire au LEKKIFEST 2026.",
-                  "caption": "Capture réelle — actualité à la une, distinction LEKKIFEST 2026 (agorafilminvest.com, 22/11/2026)."
+                  "caption": "Capture réelle : actualité à la une, distinction LEKKIFEST 2026 (agorafilminvest.com, 22/11/2026)."
                 }
               ]
             }
@@ -8965,7 +8965,7 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de la section « Notre équipe » d’agorafilminvest.com : portraits, noms et fonctions sur fond noir.",
-                  "caption": "Capture réelle — « Notre équipe » (agorafilminvest.com, 22/11/2026)."
+                  "caption": "Capture réelle : « Notre équipe » (agorafilminvest.com, 22/11/2026)."
                 }
               ],
               "right": [
@@ -9063,7 +9063,7 @@
               "width": 1360,
               "height": 452,
               "alt": "Captures réelles d’agorafilminvest.com : accueil sur ordinateur, réalisations et actualités à 390 px.",
-              "caption": "Captures réelles — accueil en desktop, réalisations et actualités à 390 px",
+              "caption": "Captures réelles : accueil en desktop, réalisations et actualités à 390 px",
               "rounded": false
             },
             {
@@ -9192,7 +9192,7 @@
                 {
                   "type": "panel",
                   "label": "AGORAFILMINVEST.COM",
-                  "title": "Agora Film Invest — Production & promotion cinéma (Caraïbe, Afrique, Europe)",
+                  "title": "Agora Film Invest : Production & promotion cinéma (Caraïbe, Afrique, Europe)",
                   "text": "Aperçu de partage simulé : l’image et le titre sont ceux publiés par le site ; la mise en forme varie selon le réseau."
                 },
                 {
@@ -9331,7 +9331,7 @@
                   "width": 1523,
                   "height": 784,
                   "alt": "Capture réelle de la section Contact d’agorafilminvest.com : e-mail, téléphone et formulaire.",
-                  "caption": "Capture réelle — section Contact (agorafilminvest.com, 22/11/2026)."
+                  "caption": "Capture réelle : section Contact (agorafilminvest.com, 22/11/2026)."
                 }
               ],
               "right": [
@@ -9463,7 +9463,7 @@
               "href": "/contact"
             }
           ],
-          "note": "Présentation privée — étude détaillée de CocoaTrack, solution métier interne de STE-SCPB. Publication et niveau de détail public soumis à validation. Visuels : maquettes conceptuelles, données fictives.",
+          "note": "Présentation privée : étude détaillée de CocoaTrack, solution métier interne de STE-SCPB. Publication et niveau de détail public soumis à validation. Visuels : maquettes conceptuelles, données fictives.",
           "visual": {
             "src": "/media/etudes/cocoatrack/hero.webp",
             "width": 1304,
@@ -9671,7 +9671,7 @@
                   "width": 1600,
                   "height": 1000,
                   "alt": "Maquette conceptuelle de la fiche Planteur 360 d’un producteur fictif : coopérative, parcelles associées, historique des livraisons et alertes de suivi.",
-                  "caption": "Maquette conceptuelle — données fictives"
+                  "caption": "Maquette conceptuelle : données fictives"
                 }
               ]
             },
@@ -9695,7 +9695,7 @@
               "width": 1600,
               "height": 1000,
               "alt": "Maquette conceptuelle de la carte des parcelles : contours fictifs, filtres par coopérative et statut de suivi, import de relevés.",
-              "caption": "Maquette conceptuelle — contours fictifs, aucune coordonnée réelle"
+              "caption": "Maquette conceptuelle : contours fictifs, aucune coordonnée réelle"
             },
             {
               "type": "split",
@@ -9782,7 +9782,7 @@
                   "width": 1600,
                   "height": 1000,
                   "alt": "Maquette conceptuelle de la lecture des reçus : document d’illustration, champs extraits avec indice de confiance, contrôles et validation par un responsable.",
-                  "caption": "Maquette conceptuelle — document et données fictifs"
+                  "caption": "Maquette conceptuelle : document et données fictifs"
                 }
               ]
             },
@@ -9806,7 +9806,7 @@
               "width": 1600,
               "height": 1000,
               "alt": "Maquette conceptuelle de la surveillance satellite : imagerie simulée, niveaux de vigilance, alertes à vérifier et évolution simulée de l’indice NDVI.",
-              "caption": "Maquette conceptuelle — imagerie et résultats simulés"
+              "caption": "Maquette conceptuelle : imagerie et résultats simulés"
             },
             {
               "type": "cards",
@@ -9967,7 +9967,7 @@
               "width": 1600,
               "height": 1000,
               "alt": "Maquette conceptuelle du module usine : lots en cours aux références fictives, niveaux de cuves d’exemple et ordre de fabrication fictif.",
-              "caption": "Maquette conceptuelle — lots et quantités fictifs"
+              "caption": "Maquette conceptuelle : lots et quantités fictifs"
             },
             {
               "type": "note",
@@ -9988,7 +9988,7 @@
               "width": 1600,
               "height": 1000,
               "alt": "Maquette conceptuelle du passeport du lot fictif LOT-DEMO-0002 : étapes de la parcelle à l’expédition, origine du lot, statuts documentaires et journal des modifications.",
-              "caption": "Maquette conceptuelle — généalogie fictive"
+              "caption": "Maquette conceptuelle : généalogie fictive"
             },
             {
               "type": "chips",
@@ -10057,7 +10057,7 @@
                   "width": 1000,
                   "height": 1000,
                   "alt": "Deux maquettes conceptuelles de l’application terrain : saisie d’une livraison fictive hors connexion, puis synchronisation au retour du réseau avec un conflit à résoudre.",
-                  "caption": "État 1 — Hors connexion · État 2 — Connexion rétablie",
+                  "caption": "État 1 : hors connexion · État 2 : connexion rétablie",
                   "rounded": false
                 }
               ]
@@ -10116,7 +10116,7 @@
                   "width": 1600,
                   "height": 1000,
                   "alt": "Maquette conceptuelle du tableau de bord CocoaTrack : valeurs d’exemple, série fictive de livraisons, parcelles suivies, alertes et activité usine.",
-                  "caption": "Maquette conceptuelle — données fictives"
+                  "caption": "Maquette conceptuelle : données fictives"
                 }
               ]
             },
@@ -10142,37 +10142,37 @@
                   "icon": "server",
                   "title": "Cœur applicatif",
                   "points": [
-                    "Applications web et terrain — Next.js · React · interface responsive · PWA hors ligne",
-                    "Backend et services applicatifs — Services cloud · calculs géospatiaux · cache des opérations coûteuses · monitoring",
-                    "Base de données — PostgreSQL · Supabase · droits appliqués au niveau des données · stockage documentaire sécurisé"
+                    "Applications web et terrain : Next.js · React · interface responsive · PWA hors ligne",
+                    "Backend et services applicatifs : services cloud · calculs géospatiaux · cache des opérations coûteuses · monitoring",
+                    "Base de données : PostgreSQL · Supabase · droits appliqués au niveau des données · stockage documentaire sécurisé"
                   ]
                 },
                 {
                   "icon": "satellite",
                   "title": "Branche satellite",
                   "points": [
-                    "Données satellite — Sentinel-2 · Google Earth Engine · données météorologiques",
-                    "Analyse géospatiale — Indices de végétation · comparaison à la référence du 31/12/2020",
-                    "Parcelles et alertes — Statuts de vigilance · priorités de visite"
+                    "Données satellite : Sentinel-2 · Google Earth Engine · données météorologiques",
+                    "Analyse géospatiale : indices de végétation · comparaison à la référence du 31/12/2020",
+                    "Parcelles et alertes : statuts de vigilance · priorités de visite"
                   ]
                 },
                 {
                   "icon": "scan",
                   "title": "Branche documentaire",
                   "points": [
-                    "Documents scannés — Reçus et factures",
-                    "OCR — AWS Textract",
-                    "Validation humaine — Contrôle par un responsable",
-                    "Achats et factures — Livraisons enregistrées"
+                    "Documents scannés : reçus et factures",
+                    "OCR : AWS Textract",
+                    "Validation humaine : contrôle par un responsable",
+                    "Achats et factures : livraisons enregistrées"
                   ]
                 },
                 {
                   "icon": "link",
                   "title": "Continuité",
                   "points": [
-                    "Données agricoles — Producteurs · parcelles · livraisons",
-                    "Module usine — Réception · stocks · production · expéditions",
-                    "Passeport lot — Généalogie et statuts"
+                    "Données agricoles : producteurs · parcelles · livraisons",
+                    "Module usine : réception · stocks · production · expéditions",
+                    "Passeport lot : généalogie et statuts"
                   ]
                 }
               ]
@@ -10500,7 +10500,7 @@
         }
       ],
       "panel": {
-        "label": "Étape 04 — étape centrale",
+        "label": "Étape 04 : étape centrale",
         "title": "Aucun premier email n’est envoyé sans approbation humaine.",
         "text": "L’IA prépare ; un membre de l’équipe commerciale relit et décide. Les messages approuvés sont ensuite envoyés sous réserve des vérifications et restrictions applicables.",
         "actions": [
@@ -10741,7 +10741,7 @@
     "benefices": {
       "eyebrow": "Bénéfices métiers",
       "title": "Ce que la plateforme apporte à une équipe commerciale.",
-      "description": "Bénéfices attendus de la conception — aucun indicateur de performance n’est revendiqué à ce stade.",
+      "description": "Bénéfices attendus de la conception : aucun indicateur de performance n’est revendiqué à ce stade.",
       "items": [
         {
           "title": "Réduction des tâches répétitives",
@@ -10821,7 +10821,7 @@
     },
     "mentions": {
       "title": "Une réalisation présentée par ZIIIILO",
-      "text": "Plateforme conçue pour l’entreprise SCPB, utilisatrice de la solution. Conception et développement : ZIIIILO — mention à confirmer. Statut du projet et droits de propriété intellectuelle : à confirmer.",
+      "text": "Plateforme conçue pour l’entreprise SCPB, utilisatrice de la solution. Conception et développement : ZIIIILO, mention à confirmer. Statut du projet et droits de propriété intellectuelle : à confirmer.",
       "action": "Voir les autres réalisations"
     },
     "cta": {
@@ -10946,7 +10946,7 @@
         }
       ],
       "panel": {
-        "label": "Étape 04 — vérification sur place",
+        "label": "Étape 04 : vérification sur place",
         "title": "Hors du site, le pointage est refusé.",
         "text": "Accepté, le pointage est confirmé à l’employé et visible aussitôt par la RH. Fait hors du site, il est refusé et la tentative reste visible pour la RH, avec la distance.",
         "textShort": "Accepté, il est confirmé à l’employé et visible aussitôt par la RH. Refusé, la tentative reste visible pour la RH, avec la distance.",
@@ -10955,7 +10955,7 @@
           "text": "Arrivée enregistrée à 07:47 · 38 m du site. Confirmation envoyée sur WhatsApp, visible aussitôt par la RH."
         },
         "refused": {
-          "title": "Pointage refusé — hors zone",
+          "title": "Pointage refusé : hors zone",
           "text": "Tentative à 340 m du site, hors du rayon autorisé. Elle reste visible pour la RH, avec la distance."
         }
       }
@@ -11112,8 +11112,8 @@
         "label": "Côté employé",
         "title": "Pointer en quelques secondes, depuis WhatsApp.",
         "items": [
-          "05 — La conversation : boutons d’arrivée et de départ, état du jour, lien signé et rappels.",
-          "06 — La page de pointage : position lue à l’instant, vérifiée par rapport au rayon du site, puis confirmation."
+          "05. La conversation : boutons d’arrivée et de départ, état du jour, lien signé et rappels.",
+          "06. La page de pointage : position lue à l’instant, vérifiée par rapport au rayon du site, puis confirmation."
         ]
       },
       "phones": [
@@ -11340,7 +11340,7 @@
     "benefices": {
       "eyebrow": "Ce que vous y gagnez",
       "title": "Des présences fiables, sans effort pour les équipes.",
-      "description": "Bénéfices attendus — aucun indicateur chiffré n’est revendiqué.",
+      "description": "Bénéfices attendus : aucun indicateur chiffré n’est revendiqué.",
       "items": [
         {
           "title": "Des présences fiables",
@@ -11392,7 +11392,7 @@
       "primary": "Explorer la plateforme",
       "secondary": "Voir les réalisations ZIIIILO",
       "note": "Solution réalisée par ZIIIILO pour l’entreprise SCPB · application « SCPB Market Forecast » · maquettes conceptuelles : cours et valeurs de modèle fictifs.",
-      "visualLabel": "Maquette conceptuelle — données fictives",
+      "visualLabel": "Maquette conceptuelle : données fictives",
       "visualAlt": "Maquette conceptuelle du tableau de bord SCPB Market Forecast : marché du cacao, quatre horizons et courbe de prévision, données fictives.",
       "visualMobileAlt": "Extrait de la maquette conceptuelle du tableau de bord du cacao, données fictives."
     },
@@ -11427,10 +11427,10 @@
         }
       ],
       "illustration": {
-        "label": "Volatilité — illustration",
+        "label": "Volatilité : illustration",
         "text": "Une courbe synthétique pour montrer l’amplitude des mouvements, pas un historique de prix.",
         "alt": "Courbe synthétique illustrant des mouvements de prix amples, sans données réelles.",
-        "note": "Données synthétiques — aucune statistique historique n’est représentée."
+        "note": "Données synthétiques : aucune statistique historique n’est représentée."
       }
     },
     "approche": {
@@ -11630,7 +11630,7 @@
         "Règles d’acceptation fixées le 8 octobre 2026, avant la période de test réservée (20 octobre 2026 – 29 janvier 2027, en cours).",
         "Expérimentation et publication sont séparées : un résultat de modèle n’est publié comme prévision validée qu’après avoir passé ces règles."
       ],
-      "status": "Résultats historiques au 20 novembre 2026 — Aucun horizon validé à cette date.",
+      "status": "Résultats historiques au 20 novembre 2026 : aucun horizon validé à cette date.",
       "chartTitle": "Cacao · MAPE par horizon (erreur absolue moyenne en pourcentage, plus bas = meilleur)",
       "chartAlt": "MAPE du cacao par horizon, dernier cours connu puis modèle testé : J+1 2,4 % et 2,6 % ; J+7 7,1 % et 7,9 % ; J+14 10,3 % et 12,8 % ; J+30 16,0 % et 24,4 %.",
       "legend": ["Dernier cours connu (référence)", "Modèle testé"],
@@ -11845,14 +11845,14 @@
       "crumb": "SCPB Survey",
       "name": "SCPB Survey",
       "product": "Collecte terrain",
-      "logoAlt": "SCPB Survey — Collecte terrain (représentation provisoire)",
+      "logoAlt": "SCPB Survey : collecte terrain (représentation provisoire)",
       "badges": ["Application mobile Android · Collecte terrain", "Pilote en préparation", "Solution métier"],
       "title": "La collecte terrain du cacao, même sans réseau.",
       "lead": "Les agents enregistrent les planteurs et leurs parcelles, recueillent leur consentement et font passer les enquêtes ménage, scolarisation et exploitation. Tout est synchronisé dès que le réseau revient.",
       "primary": "Voir le parcours terrain",
       "secondary": "Retour aux réalisations",
       "note": "Solution réalisée par ZIIIILO pour l’entreprise SCPB · écrans conceptuels : noms, identifiants et chiffres fictifs.",
-      "visualLabel": "Maquette conceptuelle — données fictives",
+      "visualLabel": "Maquette conceptuelle : données fictives",
       "visualAlt": "Maquette conceptuelle de SCPB Survey sur téléphone Android : accueil de l’agent avec la campagne en cours, la synchronisation et les derniers planteurs. Données fictives."
     },
     "contexte": {
@@ -12242,7 +12242,7 @@
       },
       "next": {
         "title": "Prochaines étapes",
-        "label": "À venir — non livré",
+        "label": "À venir : non livré",
         "items": [
           {
             "title": "Mise en service du pilote",
@@ -12304,7 +12304,7 @@
       "chipMobile": "Vue mobile : capture à insérer",
       "chipShort": "Capture réelle · vue mobile à insérer",
       "phoneTitle": "Capture mobile à insérer",
-      "phoneText": "Accueil — ste-scpb.com/fr"
+      "phoneText": "Accueil : ste-scpb.com/fr"
     },
     "contexte": {
       "eyebrow": "Contexte",
@@ -12336,7 +12336,7 @@
       "description": "Le concept « Constellations des Commodities » présente les familles de produits comme des astres reliés entre eux, sur une palette noir et or qui affirme un positionnement premium.",
       "capture": {
         "alt": "Capture réelle du catalogue « Nos Produits » de ste-scpb.com : familles de produits disposées en constellation, avec filtres.",
-        "caption": "Capture réelle — page « Nos Produits » du site en production",
+        "caption": "Capture réelle : page « Nos Produits » du site en production",
         "url": "ste-scpb.com"
       },
       "palette": {
@@ -12389,17 +12389,17 @@
       "captures": [
         {
           "alt": "Capture réelle de la page d’accueil de ste-scpb.com en français.",
-          "caption": "Français — « Cacao fin du Cameroun »",
+          "caption": "Français : « Cacao fin du Cameroun »",
           "url": "ste-scpb.com"
         },
         {
           "alt": "Capture réelle de la page d’accueil de ste-scpb.com en anglais.",
-          "caption": "English — « Fine Cameroon Cocoa »",
+          "caption": "English : « Fine Cameroon Cocoa »",
           "url": "ste-scpb.com"
         },
         {
           "alt": "Capture réelle de la page d’accueil de ste-scpb.com en russe.",
-          "caption": "Русский — « Отборное какао из Камеруна »",
+          "caption": "Русский : « Отборное какао из Камеруна »",
           "url": "ste-scpb.com"
         }
       ],
@@ -12414,12 +12414,12 @@
       "captures": [
         {
           "alt": "Capture réelle de ste-scpb.com : grille des fiches produits du catalogue.",
-          "caption": "Capture réelle — grille des fiches produits",
+          "caption": "Capture réelle : grille des fiches produits",
           "url": "ste-scpb.com"
         },
         {
           "alt": "Capture réelle de ste-scpb.com : fiche produit cacao et ses caractéristiques techniques.",
-          "caption": "Capture réelle — fiche produit cacao, caractéristiques techniques",
+          "caption": "Capture réelle : fiche produit cacao, caractéristiques techniques",
           "url": "ste-scpb.com"
         }
       ],
@@ -12467,7 +12467,7 @@
       "highlight": "Étape clé · demande qualifiée",
       "capture": {
         "alt": "Capture réelle de ste-scpb.com : formulaire de demande de devis export.",
-        "caption": "Capture réelle — « Demande de Devis Export » : étapes Entreprise, Produits, Logistique, Livraison",
+        "caption": "Capture réelle, « Demande de Devis Export » : étapes Entreprise, Produits, Logistique, Livraison",
         "url": "ste-scpb.com"
       },
       "chips": {
@@ -12499,7 +12499,7 @@
       "description": "Traçabilité, géolocalisation, réglementation européenne et filière sont expliquées dans des pages dédiées, illustrées et reliées entre elles.",
       "capture": {
         "alt": "Capture réelle de la page EUDR de ste-scpb.com consacrée à la conformité de l’approvisionnement.",
-        "caption": "Capture réelle — « Conformité EUDR pour votre approvisionnement cacao »",
+        "caption": "Capture réelle : « Conformité EUDR pour votre approvisionnement cacao »",
         "url": "ste-scpb.com"
       },
       "items": [
@@ -12532,7 +12532,7 @@
       "description": "Le site s’adresse aux acheteurs depuis le Cameroun, affiche ses points de contact à l’international et intègre une cartographie interactive Mapbox.",
       "capture": {
         "alt": "Capture réelle de la carte Mapbox intégrée à la page CocoaTrack de ste-scpb.com, avec des données de démonstration.",
-        "caption": "Capture réelle — carte Mapbox intégrée à la page CocoaTrack (données de démonstration)",
+        "caption": "Capture réelle : carte Mapbox intégrée à la page CocoaTrack (données de démonstration)",
         "url": "ste-scpb.com"
       },
       "list": {
@@ -12562,7 +12562,7 @@
       "eyebrow": "Gestion de contenu",
       "title": "Un site pensé pour évoluer sans dépendance permanente au développeur.",
       "description": "Les contenus sont administrés dans Sanity : l’équipe STE-SCPB peut publier et mettre à jour ses pages sans intervention technique systématique.",
-      "schemaLabel": "Schéma conceptuel — ce n’est pas une capture du back-office Sanity",
+      "schemaLabel": "Schéma conceptuel : ce n’est pas une capture du back-office Sanity",
       "schema": [
         {
           "title": "Équipe STE-SCPB",
@@ -12624,7 +12624,7 @@
       ],
       "capture": {
         "alt": "Capture réelle de ste-scpb.com affiché avec le thème clair.",
-        "caption": "Capture réelle — thème clair ; le thème sombre apparaît dans les autres captures de cette page",
+        "caption": "Capture réelle : thème clair ; le thème sombre apparaît dans les autres captures de cette page",
         "url": "ste-scpb.com"
       }
     },
@@ -12647,7 +12647,7 @@
         },
         {
           "title": "Services intégrés",
-          "chips": ["Resend — e-mails", "Mapbox — cartographie"]
+          "chips": ["Resend : e-mails", "Mapbox : cartographie"]
         },
         {
           "title": "Hébergement et suivi",
@@ -12783,7 +12783,7 @@
       "description": "Or, brun cacao et beige, grandes photographies de cacao et de café, titres en serif : l’identité de Golden Beans guide la composition des pages et la hiérarchie visuelle.",
       "capture": {
         "alt": "Capture réelle de la page « Notre usine » de goldenbeans.cm : grande photographie, titres en serif et boutons dorés.",
-        "caption": "Capture réelle — page « Notre usine » : photographie, titres serif et accents dorés",
+        "caption": "Capture réelle, page « Notre usine » : photographie, titres serif et accents dorés",
         "url": "goldenbeans.cm/fr/notre-usine"
       },
       "palette": {
@@ -12840,12 +12840,12 @@
       "captures": [
         {
           "alt": "Capture réelle de l’accueil de goldenbeans.cm en français.",
-          "caption": "Français — « De confiance à l’origine, valorisés dans le monde. »",
+          "caption": "Français : « De confiance à l’origine, valorisés dans le monde. »",
           "url": "goldenbeans.cm/fr"
         },
         {
           "alt": "Capture réelle de l’accueil de goldenbeans.cm en anglais.",
-          "caption": "English — « Trusted at origin, valued worldwide. »",
+          "caption": "English : « Trusted at origin, valued worldwide. »",
           "url": "goldenbeans.cm/en"
         }
       ],
@@ -12856,17 +12856,17 @@
     "catalogue": {
       "eyebrow": "Catalogue B2B",
       "title": "Un catalogue conçu pour les acheteurs professionnels.",
-      "description": "Six produits principaux — fèves, beurre, poudre et pâte de cacao, cafés Arabica et Robusta — avec filtres par famille et fiches détaillées : spécifications, conditionnement, conditions d’export, documents et traçabilité.",
+      "description": "Six produits principaux (fèves, beurre, poudre et pâte de cacao, cafés Arabica et Robusta) avec filtres par famille et fiches détaillées : spécifications, conditionnement, conditions d’export, documents et traçabilité.",
       "captures": [
         {
           "alt": "Capture réelle du catalogue « Nos produits » de goldenbeans.cm avec les filtres Tous, Cacao et Café.",
-          "caption": "Capture réelle — catalogue « Nos produits » avec les filtres Tous, Cacao, Café",
+          "caption": "Capture réelle : catalogue « Nos produits » avec les filtres Tous, Cacao, Café",
           "url": "goldenbeans.cm/fr/produits",
-          "captionShort": "Capture réelle — catalogue avec les filtres Tous, Cacao, Café"
+          "captionShort": "Capture réelle : catalogue avec les filtres Tous, Cacao, Café"
         },
         {
           "alt": "Capture réelle de la fiche Fèves de cacao de goldenbeans.cm : spécifications techniques et documents.",
-          "caption": "Capture réelle — fiche Fèves de cacao : spécifications techniques et documents",
+          "caption": "Capture réelle, fiche Fèves de cacao : spécifications techniques et documents",
           "url": "goldenbeans.cm/fr/produits/feves-de-cacao"
         }
       ],
@@ -12927,7 +12927,7 @@
       ],
       "capture": {
         "alt": "Capture réelle de la page EUDR de goldenbeans.cm.",
-        "caption": "Capture réelle — page « Préparation documentaire EUDR »",
+        "caption": "Capture réelle : page « Préparation documentaire EUDR »",
         "url": "goldenbeans.cm/fr/conformite-eudr"
       },
       "items": [
@@ -12992,9 +12992,9 @@
       "highlight": "Étape clé · demande qualifiée",
       "capture": {
         "alt": "Capture réelle du formulaire de demande de devis de goldenbeans.cm.",
-        "caption": "Capture réelle — formulaire « Demander un devis » (champs réels du site)",
+        "caption": "Capture réelle : formulaire « Demander un devis » (champs réels du site)",
         "url": "goldenbeans.cm/fr/devis",
-        "captionShort": "Capture réelle — formulaire « Demander un devis »"
+        "captionShort": "Capture réelle : formulaire « Demander un devis »"
       },
       "chips": {
         "label": "Informations recueillies",
@@ -13044,7 +13044,7 @@
           "textShort": "Mis à jour sans redéploiement de l’application."
         }
       ],
-      "schemaLabel": "Schéma conceptuel — ce n’est pas une capture du back-office Sanity.",
+      "schemaLabel": "Schéma conceptuel : ce n’est pas une capture du back-office Sanity.",
       "items": [
         {
           "title": "Autonomie éditoriale",
@@ -13061,7 +13061,7 @@
         }
       ],
       "descriptionShort": "Articles, produits, origines, documents, FAQ et contenus bilingues se gèrent dans Sanity Studio, intégré au domaine (goldenbeans.cm/studio), sans redéploiement.",
-      "schemaLabelShort": "Schéma conceptuel — pas une capture du back-office"
+      "schemaLabelShort": "Schéma conceptuel : pas une capture du back-office"
     },
     "automatisation": {
       "eyebrow": "Automatisation et IA",
@@ -13120,9 +13120,9 @@
       "highlight": "Étape clé · contrôle",
       "capture": {
         "alt": "Capture réelle de la rubrique Ressources de goldenbeans.cm : articles de veille de marché.",
-        "caption": "Capture réelle — rubrique « Ressources » : 73 articles publiés au 22/11/2026, filtre « Veille marché »",
+        "caption": "Capture réelle, rubrique « Ressources » : 73 articles publiés au 22/11/2026, filtre « Veille marché »",
         "url": "goldenbeans.cm/fr/ressources",
-        "captionShort": "Capture réelle — rubrique « Ressources » : 73 articles au 22/11/2026"
+        "captionShort": "Capture réelle, rubrique « Ressources » : 73 articles au 22/11/2026"
       },
       "chips": {
         "label": "Technologies du workflow",
@@ -13193,7 +13193,7 @@
       ],
       "capture": {
         "alt": "Capture réelle de la page Prix du marché de goldenbeans.cm : cours du cacao et du café avec graphiques.",
-        "caption": "Capture réelle du 22/11/2026 — cours affichés à cette date, à titre indicatif",
+        "caption": "Capture réelle du 22/11/2026 : cours affichés à cette date, à titre indicatif",
         "url": "goldenbeans.cm/fr/prix-du-marche"
       },
       "descriptionShort": "Cours de référence, bandeau de prix et graphiques interactifs : le contexte de marché sans quitter le site."
@@ -13204,9 +13204,9 @@
       "description": "Une carte Mapbox interactive situe terroirs, zones de production, coopératives et destinations d’export, avec des filtres par produit et par type de point.",
       "capture": {
         "alt": "Capture réelle de la carte interactive Mapbox de goldenbeans.cm, avec données de démonstration.",
-        "caption": "Capture réelle — carte Mapbox (données de démonstration, comme l’indique le site)",
+        "caption": "Capture réelle : carte Mapbox (données de démonstration, comme l’indique le site)",
         "url": "goldenbeans.cm/fr/carte",
-        "captionShort": "Capture réelle — carte Mapbox (données de démonstration, mention du site)"
+        "captionShort": "Capture réelle : carte Mapbox (données de démonstration, mention du site)"
       },
       "list": {
         "title": "Ce que montre la carte",
@@ -13422,8 +13422,8 @@
       "title": "Trois solutions, un écosystème.",
       "description": "Un site public bilingue, un espace privé pour l’administration du club et N91 MatchLab pour le staff sportif. Les deux espaces sécurisés ont chacun leur propre authentification.",
       "descriptionShort": "Site public, espace privé du club et N91 MatchLab, avec des authentifications distinctes.",
-      "label": "Schéma fonctionnel — comptes et authentifications distincts",
-      "labelShort": "Schéma fonctionnel — comptes distincts",
+      "label": "Schéma fonctionnel : comptes et authentifications distincts",
+      "labelShort": "Schéma fonctionnel : comptes distincts",
       "blocks": [
         {
           "title": "Site officiel",
@@ -13467,23 +13467,23 @@
       "accueil": {
         "url": "ninetyonefootacademy.com/fr/accueil",
         "alt": "Capture réelle de la page d’accueil en français du site Ninety One Foot Academy, photos de joueurs floutées",
-        "caption": "Capture réelle — accueil (photos de joueurs floutées)",
-        "captionShort": "Capture réelle — accueil (photos floutées)"
+        "caption": "Capture réelle : accueil (photos de joueurs floutées)",
+        "captionShort": "Capture réelle : accueil (photos floutées)"
       },
       "equipes": {
         "url": "ninetyonefootacademy.com/fr/equipes",
         "alt": "Capture réelle de la page des équipes U-14, U-16 et U-18, photos floutées",
-        "caption": "Capture réelle — équipes U-14, U-16, U-18 (photos floutées)"
+        "caption": "Capture réelle : équipes U-14, U-16, U-18 (photos floutées)"
       },
       "programme": {
         "url": "ninetyonefootacademy.com/fr/programme",
         "alt": "Capture réelle de la page Programme 2026–2029 présentant un parcours en cinq étapes",
-        "caption": "Capture réelle — programme 2026–2029, parcours en 5 étapes"
+        "caption": "Capture réelle : programme 2026–2029, parcours en 5 étapes"
       },
       "actualites": {
         "url": "ninetyonefootacademy.com/fr/actualites",
         "alt": "Capture réelle de la page Actualités avec recherche, rubriques et archives",
-        "caption": "Capture réelle — actualités : recherche, rubriques, archives"
+        "caption": "Capture réelle, actualités : recherche, rubriques, archives"
       },
       "points": [
         {
@@ -13540,8 +13540,8 @@
       "capture": {
         "url": "ninetyonefootacademy.com/fr/rejoindre",
         "alt": "Capture réelle de la fiche d’enregistrement en cinq étapes, formulaire vide sans donnée de candidat",
-        "caption": "Capture réelle — « Fiche d’enregistrement » en 5 étapes, formulaire vide (aucune donnée de candidat)",
-        "captionShort": "Capture réelle — formulaire vide en 5 étapes (aucune donnée de candidat)"
+        "caption": "Capture réelle : « Fiche d’enregistrement » en 5 étapes, formulaire vide (aucune donnée de candidat)",
+        "captionShort": "Capture réelle : formulaire vide en 5 étapes (aucune donnée de candidat)"
       },
       "fieldsTitle": "Étapes du formulaire",
       "fields": [
@@ -13620,7 +13620,7 @@
       "description": "Observer. Analyser. Comprendre. Faire progresser. MatchLab accompagne le cycle complet d’un match : préparation, observation, évaluation, analyse, rapport, progression.",
       "descriptionShort": "Observer. Analyser. Comprendre. Faire progresser. Le cycle complet d’un match, de la préparation au rapport.",
       "mockupAlt": "Maquette conceptuelle du tableau de bord N91 MatchLab avec des matchs, joueurs et rapports fictifs",
-      "caption": "Maquette conceptuelle — tableau de bord, données fictives",
+      "caption": "Maquette conceptuelle : tableau de bord, données fictives",
       "items": [
         {
           "title": "Cycle complet du match",
@@ -13678,8 +13678,8 @@
         }
       ],
       "mockupAlt": "Maquette conceptuelle d’une fiche joueur fictive avec une évaluation pondérée par critère, note sur 10 et progression",
-      "caption": "Maquette conceptuelle — joueur fictif, notes fictives, méthode de calcul réelle",
-      "captionShort": "Maquette conceptuelle — joueur fictif, méthode de calcul réelle"
+      "caption": "Maquette conceptuelle : joueur fictif, notes fictives, méthode de calcul réelle",
+      "captionShort": "Maquette conceptuelle : joueur fictif, méthode de calcul réelle"
     },
     "direct": {
       "eyebrow": "Match en direct",
@@ -13688,8 +13688,8 @@
       "descriptionShort": "Actions, notes et synthèses saisies sur téléphone ou tablette, même hors connexion.",
       "liveAlt": "Maquette conceptuelle de MatchLab mobile : saisie rapide des actions d’un match fictif, hors connexion",
       "squadAlt": "Maquette conceptuelle de MatchLab mobile : effectif U16 composé de joueurs fictifs",
-      "caption": "Maquettes conceptuelles — données fictives ; le mode direct n’enregistre pas de vidéo",
-      "captionShort": "Maquettes conceptuelles — données fictives, sans enregistrement vidéo",
+      "caption": "Maquettes conceptuelles : données fictives ; le mode direct n’enregistre pas de vidéo",
+      "captionShort": "Maquettes conceptuelles : données fictives, sans enregistrement vidéo",
       "listTitle": "Au bord du terrain",
       "items": [
         {
@@ -13722,7 +13722,7 @@
       "description": "Positionner les joueurs, organiser une composition, simuler des déplacements, dessiner passes et tirs, puis comparer des scénarios.",
       "descriptionShort": "Positionner, composer, simuler des déplacements, dessiner passes et tirs, comparer des scénarios.",
       "mockupAlt": "Maquette conceptuelle du terrain tactique : composition 4-3-3 et scénario de pressing haut avec des équipes fictives",
-      "caption": "Maquette conceptuelle — équipes et joueurs fictifs (format paysage)",
+      "caption": "Maquette conceptuelle : équipes et joueurs fictifs (format paysage)",
       "items": [
         {
           "title": "Positionner les joueurs",
@@ -13814,8 +13814,8 @@
       ],
       "highlight": "Étape clé · validation",
       "mockupAlt": "Maquette conceptuelle d’un rapport de match fictif au format A4 : note collective, axes d’évaluation, joueurs",
-      "caption": "Maquette conceptuelle — rapport de match fictif au format A4",
-      "captionShort": "Maquette conceptuelle — rapport fictif au format A4",
+      "caption": "Maquette conceptuelle : rapport de match fictif au format A4",
+      "captionShort": "Maquette conceptuelle : rapport fictif au format A4",
       "formatsTitle": "Formats d’export",
       "formats": ["PDF A4", "Excel", "CSV", "Journal d’audit"],
       "contentTitle": "Contenu d’un rapport",
@@ -14070,8 +14070,8 @@
       "capture": {
         "url": "agorafilminvest.com/#realisations",
         "alt": "Capture réelle de la section « Nos réalisations » : cartes noires, titres sable et affiches de films",
-        "caption": "Capture réelle — section « Nos réalisations » : cartes noires, titres sable, affiches",
-        "captionShort": "Capture réelle — cartes noires, titres sable, affiches"
+        "caption": "Capture réelle, section « Nos réalisations » : cartes noires, titres sable, affiches",
+        "captionShort": "Capture réelle : cartes noires, titres sable, affiches"
       },
       "paletteTitle": "Palette du site Agora Film Invest",
       "swatches": [
@@ -14163,8 +14163,8 @@
       "capture": {
         "url": "agorafilminvest.com",
         "alt": "Capture réelle de l’accueil d’agorafilminvest.com avec la navigation fixe vers les sections",
-        "caption": "Capture réelle — navigation fixe vers les sections du site",
-        "captionShort": "Capture réelle — navigation fixe vers les sections"
+        "caption": "Capture réelle : navigation fixe vers les sections du site",
+        "captionShort": "Capture réelle : navigation fixe vers les sections"
       },
       "items": [
         {
@@ -14202,14 +14202,14 @@
       "realisations": {
         "url": "agorafilminvest.com/#realisations",
         "alt": "Capture réelle de la section « Nos réalisations » : affiche, distinction, format, coproduction et auteur du film",
-        "caption": "Capture réelle — « Nos réalisations » : affiche, distinction du film, format, coproduction, auteur",
-        "captionShort": "Capture réelle — « Tout le monde est là (Here We Are) »"
+        "caption": "Capture réelle, « Nos réalisations » : affiche, distinction du film, format, coproduction, auteur",
+        "captionShort": "Capture réelle : « Tout le monde est là (Here We Are) »"
       },
       "projet": {
         "url": "agorafilminvest.com/#realisations",
         "alt": "Capture réelle de la fiche « L’autre clef », présentée comme projet en développement",
-        "caption": "Capture réelle — « L’autre clef », présenté comme projet en développement",
-        "captionShort": "Capture réelle — « L’autre clef », projet en développement"
+        "caption": "Capture réelle : « L’autre clef », présenté comme projet en développement",
+        "captionShort": "Capture réelle : « L’autre clef », projet en développement"
       },
       "points": [
         {
@@ -14238,14 +14238,14 @@
       "galerie": {
         "url": "agorafilminvest.com/#galerie",
         "alt": "Capture réelle de la section « Agora Film Invest en images » : mosaïque de photographies de tournage",
-        "caption": "Capture réelle — « Agora Film Invest en images » : mosaïque photographique",
-        "captionShort": "Capture réelle — « Agora Film Invest en images »"
+        "caption": "Capture réelle, « Agora Film Invest en images » : mosaïque photographique",
+        "captionShort": "Capture réelle : « Agora Film Invest en images »"
       },
       "produits": {
         "url": "agorafilminvest.com/#produits",
         "alt": "Capture réelle de la section « Nos produits » : vidéo YouTube et affiche en grand format",
-        "caption": "Capture réelle — « Nos produits » : vidéo YouTube et affiche en grand format",
-        "captionShort": "Capture réelle — vidéo et affiche"
+        "caption": "Capture réelle, « Nos produits » : vidéo YouTube et affiche en grand format",
+        "captionShort": "Capture réelle : vidéo et affiche"
       },
       "note": "Agrandissement des visuels avec fermeture au clavier. Photos, affiches et vidéos appartiennent à Agora Film Invest et à leurs ayants droit ; elles sont montrées pour représenter fidèlement le site.",
       "noteShort": "Visuels d’Agora Film Invest et de leurs ayants droit, montrés pour représenter le site."
@@ -14291,8 +14291,8 @@
       "capture": {
         "url": "agorafilminvest.com/#actualites",
         "alt": "Capture réelle de l’actualité à la une : distinction du film « Tout le monde est là » au LEKKIFEST 2026",
-        "caption": "Capture réelle — actualité à la une ; la distinction récompense le film, pas le travail web de ZIIIILO",
-        "captionShort": "Capture réelle — la distinction récompense le film, pas le travail web"
+        "caption": "Capture réelle : actualité à la une ; la distinction récompense le film, pas le travail web de ZIIIILO",
+        "captionShort": "Capture réelle : la distinction récompense le film, pas le travail web"
       }
     },
     "equipe": {
@@ -14303,8 +14303,8 @@
       "capture": {
         "url": "agorafilminvest.com/#equipe",
         "alt": "Capture réelle de la section « Notre équipe » : portraits circulaires, noms et fonctions",
-        "caption": "Capture réelle — « Notre équipe » : portraits circulaires, nom et fonction",
-        "captionShort": "Capture réelle — portraits, nom et fonction"
+        "caption": "Capture réelle, « Notre équipe » : portraits circulaires, nom et fonction",
+        "captionShort": "Capture réelle : portraits, nom et fonction"
       },
       "listTitle": "Ce que présente la section",
       "items": [
@@ -14394,8 +14394,8 @@
       "desktopAlt": "Capture réelle de l’accueil d’agorafilminvest.com sur ordinateur",
       "realisationsAlt": "Capture réelle de la section « Nos réalisations » sur smartphone, à 390 px",
       "actualitesAlt": "Capture réelle de la section « Actualités » sur smartphone, à 390 px",
-      "caption": "Captures réelles — accueil en desktop, réalisations et actualités à 390 px",
-      "captionShort": "Captures réelles — desktop et 390 px",
+      "caption": "Captures réelles : accueil en desktop, réalisations et actualités à 390 px",
+      "captionShort": "Captures réelles : desktop et 390 px",
       "screensTitle": "Écrans vérifiés",
       "screens": ["Ordinateur", "Tablette", "Mobile 390 px", "Menu mobile"],
       "adaptTitle": "Ce qui s’adapte",
@@ -14480,7 +14480,7 @@
       ],
       "ogAlt": "Image Open Graph réelle d’agorafilminvest.com",
       "ogDomain": "AGORAFILMINVEST.COM",
-      "ogTitle": "Agora Film Invest — Production & promotion cinéma (Caraïbe, Afrique, Europe)",
+      "ogTitle": "Agora Film Invest : Production & promotion cinéma (Caraïbe, Afrique, Europe)",
       "iconAlt": "Icône réelle du site agorafilminvest.com",
       "iconCaption": "Icône du site (fichier réel)",
       "ogNote": "Aperçu de partage simulé : l’image et le titre sont ceux publiés par le site ; la mise en forme varie selon le réseau.",
@@ -14628,7 +14628,7 @@
       "capture": {
         "url": "agorafilminvest.com/#contact",
         "alt": "Capture réelle de la section contact : coordonnées et formulaire",
-        "caption": "Capture réelle — « Le bouton ouvre votre messagerie avec le message pré-rempli. »"
+        "caption": "Capture réelle : « Le bouton ouvre votre messagerie avec le message pré-rempli. »"
       },
       "fieldsTitle": "Champs du formulaire",
       "fields": ["Prénom", "Nom", "E-mail", "Téléphone", "Objet"],
@@ -14734,13 +14734,13 @@
       "leadShort": "CocoaTrack, développée par ZIIIILO pour STE-SCPB, centralise les données agricoles, cartographie les parcelles, surveille les risques environnementaux et suit les produits jusqu’à l’usine.",
       "primary": "Découvrir les modules",
       "secondary": "Parler de votre projet",
-      "note": "Présentation privée — étude détaillée de CocoaTrack, solution métier interne de STE-SCPB. Publication et niveau de détail public soumis à validation. Visuels : maquettes conceptuelles, données fictives.",
-      "noteShort": "Présentation privée — solution métier interne de STE-SCPB. Publication soumise à validation. Maquettes conceptuelles, données fictives.",
-      "chip": "Maquettes conceptuelles — données fictives",
+      "note": "Présentation privée : étude détaillée de CocoaTrack, solution métier interne de STE-SCPB. Publication et niveau de détail public soumis à validation. Visuels : maquettes conceptuelles, données fictives.",
+      "noteShort": "Présentation privée : solution métier interne de STE-SCPB. Publication soumise à validation. Maquettes conceptuelles, données fictives.",
+      "chip": "Maquettes conceptuelles : données fictives",
       "dashboardAlt": "Maquette conceptuelle du tableau de bord CocoaTrack, données fictives",
       "passportAlt": "Maquette conceptuelle du passeport lot CocoaTrack, données fictives",
       "fieldAlt": "Maquette conceptuelle de l’application terrain hors connexion, données fictives",
-      "mockupCaption": "Maquette conceptuelle — données fictives"
+      "mockupCaption": "Maquette conceptuelle : données fictives"
     },
     "defi": {
       "eyebrow": "Le défi",
@@ -15073,8 +15073,8 @@
       "chainShort": [
         "Parcelle",
         "Producteur",
-        "Livraison — traçabilité agricole",
-        "Réception usine — traçabilité industrielle",
+        "Livraison : traçabilité agricole",
+        "Réception usine : traçabilité industrielle",
         "Stock",
         "Transformation",
         "Produit fini",
@@ -15120,9 +15120,9 @@
         "Synchronisation au retour du réseau",
         "Détection des conflits"
       ],
-      "offline": "État 1 — Hors connexion",
+      "offline": "État 1 : hors connexion",
       "offlineShort": "Hors connexion",
-      "online": "État 2 — Connexion rétablie",
+      "online": "État 2 : connexion rétablie",
       "onlineShort": "Connexion rétablie",
       "offlineAlt": "Maquette conceptuelle de l’application terrain hors connexion : nouvelle livraison enregistrée sur l’appareil, données fictives",
       "onlineAlt": "Maquette conceptuelle de l’application terrain à la reconnexion : synchronisation et conflit à résoudre, données fictives",

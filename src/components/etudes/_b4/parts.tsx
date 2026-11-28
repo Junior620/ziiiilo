@@ -24,7 +24,7 @@ export type Capture = { alt: string; caption: string; captionShort?: string; url
 
 export const pad = (i: number) => String(i + 1).padStart(2, "0");
 
-/* ——— Note « i » en pied de section (Figma « Note » : Icon/info 16 + Body S) ——— */
+/* --- Note « i » en pied de section (Figma « Note » : Icon/info 16 + Body S) --- */
 
 export function InfoNote({
   text,
@@ -54,7 +54,7 @@ export function InfoNote({
   );
 }
 
-/** Étiquette en pastille (« Schéma fonctionnel — … », « Capture réelle »). */
+/** Étiquette en pastille (« Schéma fonctionnel : … », « Capture réelle »). */
 export function Tag({
   children,
   dark = false,
@@ -79,7 +79,7 @@ export function Tag({
   );
 }
 
-/* ——— Schéma fonctionnel en trois blocs reliés par des flèches (N91 « piliers », Agora « SEO ») ——— */
+/* --- Schéma fonctionnel en trois blocs reliés par des flèches (N91 « piliers », Agora « SEO ») --- */
 
 /** Blocs à pastille L en desktop (colonne), en ligne compacte en mobile ; flèches en desktop. */
 export function BlockFlow({
@@ -124,7 +124,7 @@ export function BlockFlow({
   );
 }
 
-/* ——— Atouts sans carte (Carte/Principe, thème clair 6:311) ——— */
+/* --- Atouts sans carte (Carte/Principe, thème clair 6:311) --- */
 
 export function PlainFeatures({
   items,
@@ -181,7 +181,7 @@ export function DarkCards({ items, icons }: { items: Item[]; icons: LucideIcon[]
   );
 }
 
-/* ——— Captures ——— */
+/* --- Captures --- */
 
 /** Capture réelle dans une fenêtre de navigateur (barre, adresse), légendée. */
 export function BrowserFrame({
@@ -345,7 +345,7 @@ export function Device({
   );
 }
 
-/* ——— Listes ——— */
+/* --- Listes --- */
 
 /** Points à coche (« Bilingue », « Fiche PDF générée »…) ; pastille d'icône en mobile si fournie. */
 export function CheckRows({
@@ -477,7 +477,7 @@ export function ChipGroup({
   );
 }
 
-/* ——— Étape/Workflow (101:2082) : Repos / Survol (:hover) / Mise en avant ——— */
+/* --- Étape/Workflow (101:2082) : Repos / Survol (:hover) / Mise en avant --- */
 
 export function WorkflowStep({
   number,
@@ -612,7 +612,7 @@ export function StepChain({
   );
 }
 
-/* ——— Technologies : une ligne par couche ——— */
+/* --- Technologies : une ligne par couche --- */
 
 /** Puce : texte, variante courte mobile, ou masquée en mobile (`desktopOnly`). */
 export type ChipItem = string | { text: string; textShort?: string; desktopOnly?: boolean };
@@ -658,7 +658,7 @@ export function TechRows({ rows, icons }: { rows: TechRow[]; icons: LucideIcon[]
   );
 }
 
-/* ——— État du projet / résultat (fond sombre) ——— */
+/* --- État du projet / résultat (fond sombre) --- */
 
 export function StatusGrid({ items }: { items: { text: string; textShort?: string }[] }) {
   return (
@@ -740,7 +740,7 @@ export function ExternalButton({
   );
 }
 
-/* ——— Hero « ordinateur + téléphone » ——— */
+/* --- Hero « ordinateur + téléphone » --- */
 
 export function DevicesVisual({
   laptop,

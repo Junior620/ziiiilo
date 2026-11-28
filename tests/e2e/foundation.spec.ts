@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 
-/** Étape 1 — fondations : rendu, langue, 404 de /en, polices, débordement, captures. */
+/** Étape 1, fondations : rendu, langue, 404 de /en, polices, débordement, captures. */
 
 const SHOTS = "tests/screenshots/etape-1";
 

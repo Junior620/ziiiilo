@@ -1,7 +1,7 @@
 import { cn } from "@/lib/cn";
 
 /**
- * Indicateur de chargement — Figma 73:704 / Loader/Spinner 385:114 (S 20, M 32, L 56).
+ * Indicateur de chargement : Figma 73:704 / Loader/Spinner 385:114 (S 20, M 32, L 56).
  * Tons : Marque (sur fond clair) / Inverse (sur fond sombre ou bouton primaire). 1 tour/s.
  */
 export function Spinner({

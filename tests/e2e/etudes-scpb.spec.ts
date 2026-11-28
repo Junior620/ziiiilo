@@ -111,7 +111,7 @@ test.describe("prévisions cacao & robusta : règles du §7", () => {
     const main = page.locator("main");
 
     await expect(
-      main.getByText("Résultats historiques au 20 novembre 2026 — Aucun horizon validé à cette date."),
+      main.getByText("Résultats historiques au 20 novembre 2026 : aucun horizon validé à cette date."),
     ).toBeVisible();
     await expect(main.getByText(/ne garantissent pas l’évolution future des prix/)).toBeAttached();
     await expect(main.getByText(/conseil financier personnalisé/)).toBeAttached();

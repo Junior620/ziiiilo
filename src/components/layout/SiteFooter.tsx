@@ -11,7 +11,7 @@ import { Link } from "@/i18n/navigation";
 type Href = ComponentProps<typeof Link>["href"];
 
 /**
- * Pied de page — Figma Footer/Desktop 5:188 et Footer/Mobile 5:255 (§9 bis).
+ * Pied de page : Figma Footer/Desktop 5:188 et Footer/Mobile 5:255 (§9 bis).
  * Réseaux sociaux masqués tant que leurs adresses ne sont pas configurées (§12).
  */
 export async function SiteFooter() {

@@ -25,12 +25,12 @@ export const T = ({ text, textShort }: Txt) => <Short full={text} short={textSho
 
 export type Img = { src: string; width: number; height: number; alt: string };
 
-/* ——— Hero ——— */
+/* --- Hero --- */
 
 /**
  * Hero d'étude (103:11673 / 111:11200) : `--gradient-hero` + halo, fil d'Ariane, identité,
  * badges, H1 Display L révélé ligne par ligne puis balayé (bande 1,3 → 2,6 s), chapô, actions,
- * mention, visuel (étiquette « Maquette conceptuelle — données fictives » en desktop) ou extrait mobile.
+ * mention, visuel (étiquette « Maquette conceptuelle : données fictives » en desktop) ou extrait mobile.
  */
 export async function EtudeHero({
   crumb,
@@ -188,7 +188,7 @@ export function Visual({
   );
 }
 
-/* ——— Sections ——— */
+/* --- Sections --- */
 
 const THEMES = {
   light: "bg-background-default",
@@ -251,7 +251,7 @@ export function EtudeSection({
   );
 }
 
-/* ——— Avant / après (105:14087, 126:14845) ——— */
+/* --- Avant / après (105:14087, 126:14845) --- */
 
 export type CompareColumn = { label: string; title: string; items: (Txt & { title: string })[] };
 
@@ -321,7 +321,7 @@ export function Compare({ before, after }: { before: CompareColumn; after: Compa
   );
 }
 
-/* ——— Étape/Workflow (101:2082) : Repos / Survol (:hover) / Mise en avant ——— */
+/* --- Étape/Workflow (101:2082) : Repos / Survol (:hover) / Mise en avant --- */
 
 export function WorkflowStep({
   number,
@@ -381,7 +381,7 @@ export function WorkflowStep({
   );
 }
 
-/* ——— Maquette légendée (107:14318 / 112:11784) ——— */
+/* --- Maquette légendée (107:14318 / 112:11784) --- */
 
 export function MockupFigure({
   number,
@@ -452,7 +452,7 @@ export function MockupFigure({
   );
 }
 
-/* ——— Cartes ——— */
+/* --- Cartes --- */
 
 /** Carte à pastille : icône, titre, texte (principes, piliers de sécurité, bénéfices). */
 export function IconCard({
@@ -639,7 +639,7 @@ export function InfoAlert({ title, children }: { title: ReactNode; children: Rea
   );
 }
 
-/* ——— Mentions de la réalisation (103:11861 / 111:11378) ——— */
+/* --- Mentions de la réalisation (103:11861 / 111:11378) --- */
 
 export function MentionsBand({
   clientLogo,

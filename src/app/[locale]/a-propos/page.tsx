@@ -57,7 +57,7 @@ function CheckList({ items }: { items: readonly ListItem[] }) {
 }
 
 /**
- * À propos — Figma 17:3467 (desktop), 25:3157 (mobile), 380:2930 (tablette).
+ * À propos : Figma 17:3467 (desktop), 25:3157 (mobile), 380:2930 (tablette).
  * Histoire → mission et vision → valeurs → innovation (#methode) → ambitions et manière de
  * travailler → CTA. La section Équipe reste masquée (`features.showTeam`, aucun membre fourni).
  */

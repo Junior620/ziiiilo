@@ -92,7 +92,7 @@
   --container-prose: 68ch;
 }
 
-/* ——— Échelle typographique (§5) ——— */
+/* --- Échelle typographique (§5) --- */
 @utility text-display-xl {
   font: 600 clamp(2.25rem, 1.5rem + 3.2vw, 3.75rem) / 1.13 var(--font-display);
   letter-spacing: -0.02em;
@@ -175,7 +175,7 @@
   }
 }
 
-/* ——— Conteneur (§5) ——— */
+/* --- Conteneur (§5) --- */
 @utility container {
   width: 100%;
   max-width: var(--container-max);
@@ -183,7 +183,7 @@
   padding-inline: var(--container-gutter);
 }
 
-/* ——— Base ——— */
+/* --- Base --- */
 @layer base {
   html {
     -webkit-text-size-adjust: 100%;
@@ -239,7 +239,7 @@
   }
 }
 
-/* ——— Motion (§8) : boucles en CSS pur, révélations par motion ——— */
+/* --- Motion (§8) : boucles en CSS pur, révélations par motion --- */
 @keyframes cursor-blink {
   50% {
     opacity: 0;

@@ -14,7 +14,7 @@ const FilterContext = createContext<Ctx>({ filter: "tous", matches: () => true }
 const PARAM = "categorie";
 
 /**
- * Filtres de la page Réalisations — Figma 17:3900 (mobile 24:3108, rangée défilante).
+ * Filtres de la page Réalisations : Figma 17:3900 (mobile 24:3108, rangée défilante).
  * Filtre lu et écrit dans l'URL (`?categorie=`), sans rechargement ; nombre de projets annoncé
  * aux lecteurs d'écran ; état vide (17:4225) seulement si un filtre ne donne aucun projet.
  * `items` = catégories de chaque réalisation publiée (données de realisations.ts).

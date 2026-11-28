@@ -12,7 +12,7 @@ import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
 
 /**
- * Header flottant — Figma Header/Desktop 5:69, Header/Mobile 5:121, Menu mobile 5:122.
+ * Header flottant : Figma Header/Desktop 5:69, Header/Mobile 5:121, Menu mobile 5:122.
  * Verre clair ; au-delà de 80 px de défilement il se compacte en verre bleu nuit (§8 n° 01).
  * Le lien de la rubrique courante porte `aria-current="page"`.
  */
@@ -155,7 +155,7 @@ export function SiteHeader() {
   );
 }
 
-/** Menu mobile plein écran — Figma 5:122 : glissement vertical + fondu, liens en cascade (40 ms). */
+/** Menu mobile plein écran : Figma 5:122 : glissement vertical + fondu, liens en cascade (40 ms). */
 function MobileMenu({
   open,
   onClose,

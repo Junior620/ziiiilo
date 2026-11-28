@@ -1,5 +1,5 @@
 /**
- * Prévisions Cacao & Robusta — résultats réels au 20/11/2026 (docs/DESIGN.md §3, §7).
+ * Prévisions Cacao & Robusta : résultats réels au 20/11/2026 (docs/DESIGN.md §3, §7).
  * Cacao, MAPE en %, 85 dates de test (janv. 2025 – sept. 2026). Plus bas = meilleur.
  * Le MAPE est une erreur moyenne, jamais une « précision ».
  */

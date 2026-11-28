@@ -52,7 +52,7 @@ import { ChipGroup, InfoNote, pad, type Item } from "../_b4/parts";
 import { AlertWave } from "./AlertWave";
 
 /**
- * CocoaTrack — Figma desktop 319:1014, mobile 325:1796 (§7, v2.6).
+ * CocoaTrack : Figma desktop 319:1014, mobile 325:1796 (§7, v2.6).
  * Présentation privée : page et cartes masquées si `site.publication.cocoatrack` vaut false
  * (registre des réalisations). Solution métier interne de STE-SCPB : aucun lien vers l'application.
  * Visuels : maquettes conceptuelles, données fictives (public/media/cocoatrack/). La palette
@@ -83,7 +83,7 @@ const MOCKUPS = {
 
 /**
  * Recadrages de la maquette mobile (325:1796) : cadre (l × h), position et taille de la maquette
- * dans ce cadre, en px Figma — convertis en pourcentages.
+ * dans ce cadre, en px Figma : convertis en pourcentages.
  */
 type Crop = { frame: [number, number]; at: [number, number]; size: number };
 const CROPS = {
@@ -155,7 +155,7 @@ type Short2 = { text: string; textShort?: string };
 
 const pct = (v: number, of: number) => `${(v / of) * 100}%`;
 
-/* ——— Maquette légendée : image entière dès 768 px, extrait recadré de la maquette mobile ——— */
+/* --- Maquette légendée : image entière dès 768 px, extrait recadré de la maquette mobile --- */
 
 function Mockup({
   image,
@@ -408,7 +408,7 @@ export default async function EtudePage() {
     <>
       <ReadingProgress />
 
-      {/* 01 — Hero (319:1015 / 325:1797) */}
+      {/* 01 : Hero (319:1015 / 325:1797) */}
       <EtudeHero
         crumb={hero.crumb}
         identity={null}
@@ -471,7 +471,7 @@ export default async function EtudePage() {
         }
       />
 
-      {/* 02 — Le défi (319:1049) */}
+      {/* 02 : Le défi (319:1049) */}
       <EtudeSection id="defi" {...head(defi)}>
         <div className="grid gap-16 desktop:grid-cols-2 desktop:gap-24">
           <Reveal
@@ -559,7 +559,7 @@ export default async function EtudePage() {
         <InfoNote text={defi.note} textShort={defi.noteShort} />
       </EtudeSection>
 
-      {/* 03 — La solution (319:1119) */}
+      {/* 03 : La solution (319:1119) */}
       <EtudeSection id="solution" theme="dark" {...head(sol)}>
         <ul className="grid gap-12 tablet:grid-cols-2 tablet:gap-16 desktop:grid-cols-4 desktop:gap-24">
           {sol.pillars.map((p, i) => (
@@ -613,7 +613,7 @@ export default async function EtudePage() {
         <InfoNote text={sol.note} textShort={sol.noteShort} dark />
       </EtudeSection>
 
-      {/* 04 — Planteurs et coopératives (319:1219) */}
+      {/* 04 : Planteurs et coopératives (319:1219) */}
       <EtudeSection id="planteurs" theme="subtle" {...head(pl)}>
         <Columns cols="desktop:grid-cols-[minmax(0,21.25rem)_minmax(0,51.25rem)]">
           <div className="flex flex-col gap-16 tablet:gap-20">
@@ -650,7 +650,7 @@ export default async function EtudePage() {
         <InfoNote text={pl.note} textShort={pl.noteShort} />
       </EtudeSection>
 
-      {/* 05 — Cartographie (319:1271) — onde d'alerte */}
+      {/* 05 : Cartographie (319:1271), onde d'alerte */}
       <EtudeSection id="cartographie" {...head(carto)}>
         <Mockup
           image={{ ...MOCKUPS.carte, alt: carto.mockupAlt }}
@@ -675,7 +675,7 @@ export default async function EtudePage() {
         <InfoNote text={carto.note} textShort={carto.noteShort} />
       </EtudeSection>
 
-      {/* 06 — Achats et documents (319:1310) */}
+      {/* 06 : Achats et documents (319:1310) */}
       <EtudeSection id="achats" theme="subtle" {...head(ach)}>
         <Columns cols="desktop:grid-cols-[minmax(0,21.5rem)_minmax(0,51rem)]">
           <div className="flex flex-col gap-24">
@@ -712,7 +712,7 @@ export default async function EtudePage() {
         <InfoNote text={ach.note} textShort={ach.noteShort} />
       </EtudeSection>
 
-      {/* 07 — Intelligence satellite (319:1356) — onde d'alerte */}
+      {/* 07 : Intelligence satellite (319:1356), onde d'alerte */}
       <EtudeSection id="satellite" theme="dark" {...head(sat)}>
         <Columns cols="desktop:grid-cols-[minmax(0,42.5rem)_minmax(0,29.5rem)]">
           <Mockup
@@ -785,7 +785,7 @@ export default async function EtudePage() {
         <InfoNote text={sat.note} textShort={sat.noteShort} dark />
       </EtudeSection>
 
-      {/* 08 — Traçabilité EUDR (319:1424) */}
+      {/* 08 : Traçabilité EUDR (319:1424) */}
       <EtudeSection id="eudr" {...head(eudr)}>
         <IconTiles items={eudr.functions} icons={EUDR_ICONS} columns="desktop:grid-cols-4" />
         <div role="note">
@@ -809,7 +809,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 09 — Module usine (319:1466) */}
+      {/* 09 : Module usine (319:1466) */}
       <EtudeSection id="usine" theme="subtle" {...head(usine)}>
         <figure className="flex flex-col gap-16">
           <div className="grid gap-16 max-tablet:hidden desktop:grid-cols-[minmax(0,3fr)_auto_minmax(0,5fr)] desktop:items-end">
@@ -896,7 +896,7 @@ export default async function EtudePage() {
         <InfoNote text={usine.note} textShort={usine.noteShort} />
       </EtudeSection>
 
-      {/* 10 — Passeport lot (319:1528) */}
+      {/* 10 : Passeport lot (319:1528) */}
       <EtudeSection id="passeport-lot" {...head(pass)}>
         <Mockup
           image={{ ...MOCKUPS.passeport, alt: pass.mockupAlt }}
@@ -923,7 +923,7 @@ export default async function EtudePage() {
         <InfoNote text={pass.note} />
       </EtudeSection>
 
-      {/* 11 — Application terrain (319:1561) */}
+      {/* 11 : Application terrain (319:1561) */}
       <EtudeSection id="terrain" theme="dark" {...head(ter)}>
         <Columns cols="desktop:grid-cols-[minmax(0,29.5rem)_minmax(0,42.5rem)] desktop:items-center">
           <ul className="flex flex-col gap-12 tablet:gap-16">
@@ -998,7 +998,7 @@ export default async function EtudePage() {
         <InfoNote text={ter.note} dark />
       </EtudeSection>
 
-      {/* 12 — Pilotage et analytique (319:1603) */}
+      {/* 12 : Pilotage et analytique (319:1603) */}
       <EtudeSection id="pilotage" {...head(pil)}>
         <IconTiles
           items={pil.indicators}
@@ -1013,7 +1013,7 @@ export default async function EtudePage() {
         <InfoNote text={pil.note} textShort={pil.noteShort} />
       </EtudeSection>
 
-      {/* 13 — Architecture (319:1641) */}
+      {/* 13 : Architecture (319:1641) */}
       <EtudeSection id="architecture" theme="dark" {...head(arch)}>
         <ul className="flex flex-col gap-24 max-tablet:hidden">
           {arch.branches.map((b, i) => (
@@ -1068,7 +1068,7 @@ export default async function EtudePage() {
         </ul>
       </EtudeSection>
 
-      {/* 14 — Sécurité (319:1721) */}
+      {/* 14 : Sécurité (319:1721) */}
       <EtudeSection id="securite" theme="subtle" {...head(sec)}>
         <IconTiles items={sec.mechanisms} icons={SECURITY_ICONS} columns="desktop:grid-cols-5" />
         <div className="flex flex-col gap-16 tablet:gap-20">
@@ -1092,7 +1092,7 @@ export default async function EtudePage() {
         <InfoNote text={sec.note} textShort={sec.noteShort} />
       </EtudeSection>
 
-      {/* Réalisations associées (319:1790) — cartes des seules réalisations publiées */}
+      {/* Réalisations associées (319:1790) : cartes des seules réalisations publiées */}
       {links.length > 0 && (
         <EtudeSection id="associees" {...head(assoc)}>
           <ul className="grid gap-12 tablet:grid-cols-3 desktop:gap-24">
@@ -1126,7 +1126,7 @@ export default async function EtudePage() {
         </EtudeSection>
       )}
 
-      {/* 15 — Conclusion (319:1833) */}
+      {/* 15 : Conclusion (319:1833) */}
       <CtaSection
         title={cta.title}
         description={cta.description}

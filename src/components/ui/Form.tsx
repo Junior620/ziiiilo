@@ -5,7 +5,7 @@ import { useId, type ComponentProps, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
 /**
- * Champs de formulaire — Figma 10:234 : Champ/Texte 10:285, Liste 10:337, Zone de texte 10:366,
+ * Champs de formulaire : Figma 10:234 : Champ/Texte 10:285, Liste 10:337, Zone de texte 10:366,
  * Case 10:382, Option de choix 10:398. États Défaut / Focus / Erreur / Valide / Désactivé
  * rendus par pseudo-classes et `aria-invalid`. Hauteur 52, rayon md, focus = bordure 2 px + anneau.
  */
@@ -186,7 +186,7 @@ export function Select({
   );
 }
 
-/** Case à cocher — Figma 10:382 (consentement RGPD). */
+/** Case à cocher : Figma 10:382 (consentement RGPD). */
 export function Checkbox({
   label,
   error,
@@ -243,7 +243,7 @@ export function Checkbox({
 }
 
 /**
- * Option de choix — Figma 10:398. Choix multiple du type de projet (§9) :
+ * Option de choix : Figma 10:398. Choix multiple du type de projet (§9) :
  * case à cocher native stylisée (le groupe est un fieldset/legend).
  */
 export function ChoiceCard({

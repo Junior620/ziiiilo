@@ -55,7 +55,7 @@ import {
 } from "../_b3/parts";
 
 /**
- * STE-SCPB — Figma desktop 233:23711, mobile 240:19126 (§7). Site corporate multilingue en
+ * STE-SCPB : Figma desktop 233:23711, mobile 240:19126 (§7). Site corporate multilingue en
  * production, captures réelles du 21/11/2026 (231:93–231:129). La vue mobile reste l'emplacement
  * « Capture mobile à insérer » (231:134) : jamais remplacée par une maquette. Le site n'est pas
  * certifié EUDR ; LCP / CLS sont des objectifs ; le schéma Sanity est conceptuel ; CocoaTrack
@@ -140,7 +140,7 @@ export default async function EtudePage() {
     <>
       <ReadingProgress />
 
-      {/* 01 — Hero : capture réelle + emplacement mobile à compléter */}
+      {/* 01 : Hero : capture réelle + emplacement mobile à compléter */}
       <EtudeHero
         crumb={hero.crumb}
         identity={null}
@@ -188,7 +188,7 @@ export default async function EtudePage() {
         }
       />
 
-      {/* 02 — Contexte */}
+      {/* 02 : Contexte */}
       <EtudeSection id="contexte" theme="subtle" {...head(contexte)}>
         <div className="flex flex-col gap-40 desktop:gap-48">
           <PlainFeatures items={contexte.items} icons={CONTEXT_ICONS} columns={4} />
@@ -196,7 +196,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 03 — Défi design (palette du client STE-SCPB) */}
+      {/* 03 : Défi design (palette du client STE-SCPB) */}
       <EtudeSection id="design" theme="dark" {...head(design)}>
         <div className="flex flex-col gap-48 desktop:gap-64">
           <div className="grid items-start gap-32 desktop:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] desktop:gap-40">
@@ -210,7 +210,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 04 — Multilingue */}
+      {/* 04 : Multilingue */}
       <EtudeSection id="multilingue" {...head(multi)}>
         <div className="flex flex-col gap-32 desktop:gap-40">
           <div className="grid gap-24 tablet:grid-cols-2 desktop:grid-cols-3">
@@ -230,7 +230,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 05 — Catalogue */}
+      {/* 05 : Catalogue */}
       <EtudeSection id="catalogue" theme="subtle" {...head(cat)}>
         <div className="grid items-start gap-32 desktop:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] desktop:gap-40">
           <BrowserFrame image={shot("05-catalogue-grille", 818)} capture={cat.captures[0]} />
@@ -245,7 +245,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 06 — Parcours commercial (étape 04 mise en avant) */}
+      {/* 06 : Parcours commercial (étape 04 mise en avant) */}
       <EtudeSection id="devis" {...head(devis)}>
         <div className="flex flex-col gap-40 desktop:gap-48">
           <StepChain
@@ -266,7 +266,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 07 — Traçabilité et EUDR (présentation de la démarche, pas de certification) */}
+      {/* 07 : Traçabilité et EUDR (présentation de la démarche, pas de certification) */}
       <EtudeSection id="eudr" theme="dark" {...head(eudr)}>
         <div className="flex flex-col gap-40 desktop:gap-48">
           <div className="grid items-start gap-32 desktop:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] desktop:gap-40">
@@ -279,7 +279,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 08 — Présence internationale */}
+      {/* 08 : Présence internationale */}
       <EtudeSection id="international" {...head(intl)}>
         <div className="flex flex-col gap-40 desktop:gap-48">
           <div className="grid items-start gap-32 desktop:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] desktop:gap-40">
@@ -290,7 +290,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 09 — Gestion de contenu (schéma conceptuel) */}
+      {/* 09 : Gestion de contenu (schéma conceptuel) */}
       <EtudeSection id="contenu" theme="subtle" {...head(contenu)}>
         <div className="flex flex-col gap-48">
           <SchemaFlow label={contenu.schemaLabel} items={contenu.schema} icons={SCHEMA_ICONS} />
@@ -298,7 +298,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 10 — Expérience */}
+      {/* 10 : Expérience */}
       <EtudeSection id="experience" theme="dark" {...head(xp)}>
         <div className="grid items-start gap-32 desktop:grid-cols-[minmax(0,1fr)_minmax(0,1.45fr)] desktop:gap-48">
           <IconRows items={xp.items} icons={XP_ICONS} dark />
@@ -306,7 +306,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 11 — Architecture technique */}
+      {/* 11 : Architecture technique */}
       <EtudeSection id="architecture" {...head(archi)}>
         <div className="flex flex-col gap-32">
           <TechRows rows={archi.rows} icons={ARCHI_ICONS} />
@@ -314,7 +314,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 12 — Qualité (objectifs, pas de mesures) */}
+      {/* 12 : Qualité (objectifs, pas de mesures) */}
       <EtudeSection id="qualite" theme="subtle" {...head(qual)}>
         <div className="flex flex-col gap-40">
           <PlainFeatures items={qual.items} icons={QUALITY_ICONS} columns={4} />
@@ -322,7 +322,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 13 — Résultat */}
+      {/* 13 : Résultat */}
       <EtudeSection id="resultat" theme="dark" {...head(res)}>
         <div className="flex flex-col gap-40">
           <ResultBlock
@@ -339,7 +339,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 14 — Écosystème SCPB : liens vers les autres études */}
+      {/* 14 : Écosystème SCPB : liens vers les autres études */}
       <EtudeSection id="ecosysteme" {...head(eco)}>
         <ul className="grid gap-32 tablet:grid-cols-2 desktop:grid-cols-3">
           {ecoItems.map(({ item, i, slug }) => (

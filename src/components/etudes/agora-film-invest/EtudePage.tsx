@@ -58,7 +58,7 @@ import {
 } from "../_b4/parts";
 
 /**
- * Agora Film Invest — Figma desktop 297:27498, mobile 300:22316 (16 sections).
+ * Agora Film Invest : Figma desktop 297:27498, mobile 300:22316 (16 sections).
  * Captures réelles d'agorafilminvest.com (22/11/2026), non retouchées : la mention Fastgraphiste
  * du pied de page reste visible et est signalée. Aucun avant / après (aucune capture de l'ancienne
  * version) : le comparateur 397:254 n'est pas codé. Palette et visuels appartiennent au client.
@@ -247,7 +247,7 @@ export default async function EtudePage() {
     <>
       <ReadingProgress />
 
-      {/* 01 — Hero cinématographique (297:27499 / 300:22317) */}
+      {/* 01 : Hero cinématographique (297:27499 / 300:22317) */}
       <EtudeHero
         crumb={hero.crumb}
         identity={null}
@@ -284,13 +284,13 @@ export default async function EtudePage() {
         }
       />
 
-      {/* 02 — Le contexte (297:27533) */}
+      {/* 02 : Le contexte (297:27533) */}
       <EtudeSection id="contexte" theme="subtle" {...head(ctx)}>
         <PlainFeatures items={ctx.items} icons={CONTEXT_ICONS} columns={4} />
         <InfoNote text={ctx.note} textShort={ctx.noteShort} />
       </EtudeSection>
 
-      {/* 03 — L'identité visuelle (297:27543) */}
+      {/* 03 : L'identité visuelle (297:27543) */}
       <EtudeSection id="identite-visuelle" theme="dark" {...head(idt)}>
         <Split>
           <BrowserFrame image={SHOTS.realisations} capture={idt.capture} dark sizes={wide} />
@@ -305,7 +305,7 @@ export default async function EtudePage() {
         <InfoNote text={idt.note} textShort={idt.noteShort} dark />
       </EtudeSection>
 
-      {/* 04 — Expérience one-page (297:27652) */}
+      {/* 04 : Expérience one-page (297:27652) */}
       <EtudeSection id="one-page" theme="dark" {...head(one)} className="desktop:pt-0">
         <StepChain steps={one.steps} icons={PAGE_ICONS} perRow={7} mobileGrid />
         <Split>
@@ -315,7 +315,7 @@ export default async function EtudePage() {
         <InfoNote text={one.note} textShort={one.noteShort} dark />
       </EtudeSection>
 
-      {/* 05 — Valorisation des films (297:27613) */}
+      {/* 05 : Valorisation des films (297:27613) */}
       <EtudeSection id="films" theme="subtle" {...head(films)}>
         <Split>
           <BrowserFrame image={SHOTS.realisations} capture={films.realisations} sizes={wide} />
@@ -326,7 +326,7 @@ export default async function EtudePage() {
         </Split>
       </EtudeSection>
 
-      {/* 06 — Multimédia et galerie (297:27587) */}
+      {/* 06 : Multimédia et galerie (297:27587) */}
       <EtudeSection id="galerie" {...head(mm)}>
         <div className="grid gap-24 tablet:grid-cols-2">
           <BrowserFrame image={SHOTS.galerie} capture={mm.galerie} sizes={half} />
@@ -335,7 +335,7 @@ export default async function EtudePage() {
         <InfoNote text={mm.note} textShort={mm.noteShort} />
       </EtudeSection>
 
-      {/* 07 — L'actualité cinématographique (297:27851) */}
+      {/* 07 : L'actualité cinématographique (297:27851) */}
       <EtudeSection id="actualites" theme="dark" {...head(news)}>
         <Split reverse>
           <IconRows items={news.items} icons={NEWS_ICONS} dark className="max-desktop:order-last" />
@@ -343,7 +343,7 @@ export default async function EtudePage() {
         </Split>
       </EtudeSection>
 
-      {/* 08 — L'équipe et les partenaires (297:27895) */}
+      {/* 08 : L'équipe et les partenaires (297:27895) */}
       <EtudeSection id="equipe" {...head(team)}>
         <Split>
           <BrowserFrame image={SHOTS.equipe} capture={team.capture} sizes={wide} />
@@ -352,7 +352,7 @@ export default async function EtudePage() {
         <InfoNote text={team.note} textShort={team.noteShort} />
       </EtudeSection>
 
-      {/* 09 — Modernisation et améliorations UX (297:28940) — sans avant / après */}
+      {/* 09 : Modernisation et améliorations UX (297:28940), sans avant / après */}
       <EtudeSection id="refonte" theme="dark" {...head(refonte)}>
         <StatusGrid items={refonte.items} />
         <DarkMentions
@@ -365,7 +365,7 @@ export default async function EtudePage() {
         <InfoNote text={refonte.note} textShort={refonte.noteShort} dark />
       </EtudeSection>
 
-      {/* 10 — Responsive (297:27786) */}
+      {/* 10 : Responsive (297:27786) */}
       <EtudeSection id="responsive" {...head(rsp)}>
         <Split>
           <Reveal as="div" distance={24}>
@@ -410,13 +410,13 @@ export default async function EtudePage() {
         <InfoNote text={rsp.note} textShort={rsp.noteShort} />
       </EtudeSection>
 
-      {/* 11 — Performance et accessibilité (297:28012) */}
+      {/* 11 : Performance et accessibilité (297:28012) */}
       <EtudeSection id="performance" theme="subtle" {...head(perf)}>
         <PlainFeatures items={perf.items} icons={PERF_ICONS} columns={4} />
         <InfoNote text={perf.note} textShort={perf.noteShort} />
       </EtudeSection>
 
-      {/* 12 — SEO et image de marque (297:27762) */}
+      {/* 12, SEO et image de marque (297:27762) */}
       <EtudeSection id="seo" theme="subtle" {...head(seo)} className="desktop:pt-0">
         <BlockFlow
           label={<Short full={seo.label} short={seo.labelShort} />}
@@ -462,13 +462,13 @@ export default async function EtudePage() {
         <PlainFeatures items={seo.items} icons={BRAND_ICONS} />
       </EtudeSection>
 
-      {/* 13 — Architecture technologique (297:27933) */}
+      {/* 13 : Architecture technologique (297:27933) */}
       <EtudeSection id="architecture" {...head(arch)}>
         <TechRows rows={arch.rows} icons={LAYER_ICONS} />
         <InfoNote text={arch.note} textShort={arch.noteShort} />
       </EtudeSection>
 
-      {/* 14 — Contact et conversion (297:27706) */}
+      {/* 14 : Contact et conversion (297:27706) */}
       <EtudeSection id="contact" {...head(ct)} className="desktop:pt-0">
         <StepChain
           steps={ct.steps}
@@ -492,7 +492,7 @@ export default async function EtudePage() {
         <InfoNote text={ct.note} textShort={ct.noteShort} />
       </EtudeSection>
 
-      {/* 15 — Résultat et livraison (297:28022) */}
+      {/* 15 : Résultat et livraison (297:28022) */}
       <EtudeSection id="resultat" theme="dark" {...head(res)}>
         <StatusGrid items={res.items} />
         <DarkMentions
@@ -505,7 +505,7 @@ export default async function EtudePage() {
         <InfoNote text={res.note} textShort={res.noteShort} dark />
       </EtudeSection>
 
-      {/* 16 — Conclusion ZIIIILO (297:28063) */}
+      {/* 16 : Conclusion ZIIIILO (297:28063) */}
       <CtaSection
         title={cta.title}
         description={cta.description}

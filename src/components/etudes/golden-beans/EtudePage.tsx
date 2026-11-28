@@ -58,7 +58,7 @@ import {
 } from "../_b3/parts";
 
 /**
- * Golden Beans SA — Figma desktop 262:24524, mobile 266:19740 (§7). Plateforme web B2B bilingue
+ * Golden Beans SA : Figma desktop 262:24524, mobile 266:19740 (§7). Plateforme web B2B bilingue
  * en production, captures réelles du 22/11/2026 (260:5374–260:5418, mobile 260:5471). EUDR =
  * préparation documentaire ; cours datés et indicatifs ; carte = données de démonstration ;
  * charte du client montrée comme élément du projet. Tablette : grilles en 2 colonnes.
@@ -158,7 +158,7 @@ export default async function EtudePage() {
     <>
       <ReadingProgress />
 
-      {/* 01 — Hero : captures réelles desktop et mobile */}
+      {/* 01 : Hero : captures réelles desktop et mobile */}
       <EtudeHero
         crumb={hero.crumb}
         identity={null}
@@ -211,7 +211,7 @@ export default async function EtudePage() {
         }
       />
 
-      {/* 02 — Le défi */}
+      {/* 02 : Le défi */}
       <EtudeSection id="defi" theme="subtle" {...head(defi)}>
         <div className="flex flex-col gap-40 desktop:gap-48">
           <PlainFeatures items={defi.items} icons={DEFI_ICONS} columns={4} />
@@ -219,7 +219,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 03 — Identité digitale (charte du client) */}
+      {/* 03 : Identité digitale (charte du client) */}
       <EtudeSection id="identite" theme="dark" {...head(id)}>
         <div className="flex flex-col gap-48 desktop:gap-64">
           <div className={split}>
@@ -233,7 +233,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 04 — Expérience bilingue */}
+      {/* 04 : Expérience bilingue */}
       <EtudeSection id="bilingue" {...head(bi)}>
         <div className="flex flex-col gap-32 desktop:gap-40">
           <div className="grid gap-24 tablet:grid-cols-2">
@@ -252,7 +252,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 05 — Catalogue B2B */}
+      {/* 05 : Catalogue B2B */}
       <EtudeSection id="catalogue" theme="subtle" {...head(cat)}>
         <div className={split}>
           <BrowserFrame image={wide("03-catalogue")} capture={cat.captures[0]} />
@@ -267,7 +267,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 06 — Traçabilité et EUDR (préparation documentaire) */}
+      {/* 06 : Traçabilité et EUDR (préparation documentaire) */}
       <EtudeSection id="tracabilite" theme="dark" {...head(tr)}>
         <div className="flex flex-col gap-40 desktop:gap-48">
           <StepChain steps={tr.steps} icons={TRACE_STEP_ICONS} perRow={6} mobileGrid dark />
@@ -281,7 +281,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 07 — Conversion commerciale (étape 03 mise en avant) */}
+      {/* 07 : Conversion commerciale (étape 03 mise en avant) */}
       <EtudeSection id="conversion" {...head(conv)}>
         <div className="flex flex-col gap-40 desktop:gap-48">
           <StepChain
@@ -302,7 +302,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 08 — Contenus et CMS (schéma conceptuel) */}
+      {/* 08 : Contenus et CMS (schéma conceptuel) */}
       <EtudeSection id="cms" theme="subtle" {...head(cms)}>
         <div className="flex flex-col gap-48">
           <SchemaFlow
@@ -315,7 +315,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 09 — Automatisation et IA (étape 04 mise en avant) */}
+      {/* 09 : Automatisation et IA (étape 04 mise en avant) */}
       <EtudeSection id="automatisation" {...head(auto)}>
         <div className="flex flex-col gap-40 desktop:gap-48">
           <StepChain
@@ -340,7 +340,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 10 — Données de marché (cours datés, indicatifs) */}
+      {/* 10 : Données de marché (cours datés, indicatifs) */}
       <EtudeSection id="marche" theme="dark" {...head(marche)}>
         <div className="grid items-start gap-32 desktop:grid-cols-[minmax(0,1fr)_minmax(0,1.45fr)] desktop:gap-48">
           <IconRows items={marche.items} icons={MARKET_ICONS} dark />
@@ -348,7 +348,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 11 — Cartographie (données de démonstration) */}
+      {/* 11 : Cartographie (données de démonstration) */}
       <EtudeSection id="cartographie" {...head(carte)}>
         <div className="flex flex-col gap-40 desktop:gap-48">
           <div className={split}>
@@ -361,7 +361,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 12 — Architecture technologique */}
+      {/* 12 : Architecture technologique */}
       <EtudeSection id="architecture" {...head(archi)}>
         <div className="flex flex-col gap-32">
           <TechRows rows={archi.rows} icons={ARCHI_ICONS} />
@@ -371,7 +371,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 13 — Qualité */}
+      {/* 13 : Qualité */}
       <EtudeSection id="qualite" theme="subtle" {...head(qual)}>
         <div className="flex flex-col gap-40">
           <PlainFeatures items={qual.items} icons={QUALITY_ICONS} columns={4} />
@@ -379,7 +379,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 14 — Résultat */}
+      {/* 14 : Résultat */}
       <EtudeSection id="resultat" theme="dark" {...head(res)}>
         <div className="flex flex-col gap-40">
           <ResultBlock

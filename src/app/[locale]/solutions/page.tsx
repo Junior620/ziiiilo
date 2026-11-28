@@ -72,7 +72,7 @@ function DocCloudWordmark() {
 }
 
 /**
- * Solutions — Figma 14:2193 (desktop), 24:1931 (mobile), 380:676 (tablette).
+ * Solutions : Figma 14:2193 (desktop), 24:1931 (mobile), 380:676 (tablette).
  * En-tête → catalogue filtrable (FleetRent, DocCloud, cartes produit, note) → solutions métiers
  * (4 réalisations SCPB, non commercialisées) → approche produit → CTA.
  */
@@ -242,7 +242,7 @@ export default async function SolutionsPage() {
                   primary={{
                     label: t("labels.discoverRealisation"),
                     href: realisation.route,
-                    ariaLabel: `${t("labels.discoverRealisation")} — ${realisation.nom}`,
+                    ariaLabel: `${t("labels.discoverRealisation")} : ${realisation.nom}`,
                   }}
                   secondary={{ label: t("labels.contact"), href: "/contact" }}
                 />

@@ -1,5 +1,5 @@
 /*
- * ZIIIILO — Design tokens (docs/DESIGN.md §4, §8).
+ * ZIIIILO : Design tokens (docs/DESIGN.md §4, §8).
  * Source : variables Figma (collections Primitives, Couleurs, Espacements, Rayons),
  * fichier G9fhCfbvi9MiIgojXaZ54w. Ne pas modifier sans mise à jour du guide.
  * Les composants n'utilisent que les tokens sémantiques ; les primitives ne servent
@@ -150,7 +150,7 @@
   --shadow-*: initial;
   --ease-*: initial;
 
-  /* Sémantiques — couleurs */
+  /* Sémantiques : couleurs */
   --color-primary-default: var(--primitive-blue-600);
   --color-primary-hover: var(--primitive-blue-700);
   --color-primary-brand: var(--primitive-blue-500);

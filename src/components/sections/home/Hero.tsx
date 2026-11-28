@@ -30,7 +30,7 @@ const TECHNOLOGIES = [
 ] as const;
 
 /**
- * Section — Hero de l'accueil (Figma 11:3 desktop, 22:3 mobile, 77:7514 tablette).
+ * Section : Hero de l'accueil (Figma 11:3 desktop, 22:3 mobile, 77:7514 tablette).
  * Chorégraphie §8 : badge 0,05 s, visuel 0,25 s (desktop) / 1,9 s (mobile), décodage du H1
  * de 0,3 à 1,92 s, sous-titre ligne par ligne à 1,35 s, boutons à 1,7 s, repères 2,0 / 2,1 / 2,2 s,
  * curseur ensuite. Tout attend l'ouverture du splash quand il est affiché.

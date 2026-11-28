@@ -13,7 +13,7 @@ const PRINCIPES: readonly { key: string; icon: LucideIcon }[] = [
   { key: "evolutive", icon: TrendingUp },
 ];
 
-/** Section — Pourquoi ZIIIILO (Figma 12:692 desktop : en-tête à gauche + grille 2 × 3 ; 22:650 mobile). */
+/** Section : Pourquoi ZIIIILO (Figma 12:692 desktop : en-tête à gauche + grille 2 × 3 ; 22:650 mobile). */
 export async function HomeWhy() {
   const t = await getTranslations("home.why");
   return (

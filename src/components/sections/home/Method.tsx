@@ -5,7 +5,7 @@ import { SectionHeader } from "@/components/layout/SectionHeader";
 const NUMEROS = ["01", "02", "03", "04", "05"] as const;
 
 /**
- * Section — Notre méthode (Figma 12:771 desktop, 22:729 mobile) : soulignement circuit sous
+ * Section : Notre méthode (Figma 12:771 desktop, 22:729 mobile) : soulignement circuit sous
  * le titre (§8 v1.3), frise de 5 étapes (§8 n° 08). Ancre réutilisée par À propos (#methode).
  */
 export async function HomeMethod() {

@@ -26,7 +26,7 @@ export function statutTone(statut: Statut): BadgeTone {
 }
 
 /**
- * Carte/Réalisation vedette — Figma 101:2087 (FleetRent 101:2088, CocoaTrack 317:1237,
+ * Carte/Réalisation vedette : Figma 101:2087 (FleetRent 101:2088, CocoaTrack 317:1237,
  * STE-SCPB 243:87, Ninety One Foot Academy 283:87). Verre sur fond sombre (4 %, bordure 10 %),
  * visuel 588 × 300 exporté de Figma, badges, domaines, titre, description, actions.
  * Survol : léger zoom du visuel (pointeur fin).
@@ -98,7 +98,7 @@ export function RealisationCard({
             href={href}
             variant="inverse"
             className={cn("w-full", realisation.siteUrl ? "tablet:flex-1" : "tablet:w-auto")}
-            aria-label={`${ctaLabel} — ${realisation.nom}`}
+            aria-label={`${ctaLabel} : ${realisation.nom}`}
           >
             {ctaLabel}
           </Button>
@@ -114,7 +114,7 @@ export function RealisationCard({
               {visitLabel}
               <span className="sr-only">
                 {" "}
-                — {realisation.nom} ({newTabLabel})
+                , {realisation.nom} ({newTabLabel})
               </span>
             </Button>
           )}
@@ -125,7 +125,7 @@ export function RealisationCard({
 }
 
 /**
- * Carte/Réalisation compacte — Figma 329:415 (Desktop 329:403, Mobile 329:409).
+ * Carte/Réalisation compacte : Figma 329:415 (Desktop 329:403, Mobile 329:409).
  * Fond bleu nuit, bordure navy, rayon 16, padding 20. Toute la carte est le lien.
  */
 export function CompactRealisationCard({
@@ -159,7 +159,7 @@ export function CompactRealisationCard({
         className="mt-auto inline-flex items-center gap-6 pt-4 text-accent-cyan text-label-m after:absolute after:inset-0 after:rounded-lg after:content-['']"
       >
         {linkLabel}
-        <span className="sr-only"> — {realisation.nom}</span>
+        <span className="sr-only">, {realisation.nom}</span>
         <ArrowRight
           aria-hidden
           size={14}

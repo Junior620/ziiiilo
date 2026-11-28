@@ -57,7 +57,7 @@ import {
 } from "./kit";
 
 /**
- * SCPB Commercial — Figma desktop 103:11672, mobile 111:11199 (§7 v1.5). Tablette : version
+ * SCPB Commercial : Figma desktop 103:11672, mobile 111:11199 (§7 v1.5). Tablette : version
  * mobile élargie, grilles en 2 colonnes, frise en 3 + 3. Solution métier réalisée pour SCPB :
  * mentions « à confirmer » visibles, aucun gain chiffré, maquettes conceptuelles à données fictives.
  */
@@ -124,7 +124,7 @@ export default async function EtudePage() {
     <>
       <ReadingProgress />
 
-      {/* 01 — Hero */}
+      {/* 01 : Hero */}
       <EtudeHero
         crumb={hero.crumb}
         identity={
@@ -182,7 +182,7 @@ export default async function EtudePage() {
         }
       />
 
-      {/* 02 — Le défi */}
+      {/* 02 : Le défi */}
       <EtudeSection
         id="defi"
         theme="subtle"
@@ -197,7 +197,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 03 — La solution */}
+      {/* 03 : La solution */}
       <EtudeSection
         id="solution"
         eyebrow={solution.eyebrow}
@@ -294,7 +294,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 04 — Comment ça fonctionne */}
+      {/* 04 : Comment ça fonctionne */}
       <EtudeSection
         id="fonctionnement"
         theme="subtle"
@@ -371,7 +371,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 05 — Aperçu de la plateforme */}
+      {/* 05 : Aperçu de la plateforme */}
       <EtudeSection
         id="apercu"
         theme="dark"
@@ -430,7 +430,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 06 — Une IA sous contrôle humain */}
+      {/* 06 : Une IA sous contrôle humain */}
       <EtudeSection
         id="ia"
         eyebrow={ia.eyebrow}
@@ -520,7 +520,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 07 — Technologies */}
+      {/* 07 : Technologies */}
       <EtudeSection
         id="technologies"
         theme="subtle"
@@ -546,7 +546,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 08 — Sécurité et fiabilité */}
+      {/* 08 : Sécurité et fiabilité */}
       <EtudeSection id="securite" eyebrow={secu.eyebrow} title={secu.title} description={secu.description}>
         <div className="flex flex-col gap-32 desktop:gap-48">
           <ul className="grid gap-24 tablet:grid-cols-2 tablet:gap-20 desktop:grid-cols-4 desktop:gap-24">
@@ -566,7 +566,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 09 — Bénéfices métiers */}
+      {/* 09 : Bénéfices métiers */}
       <EtudeSection
         id="benefices"
         theme="subtle"
@@ -583,7 +583,7 @@ export default async function EtudePage() {
         </ul>
       </EtudeSection>
 
-      {/* 10 — Adaptabilité */}
+      {/* 10 : Adaptabilité */}
       <section
         id="adaptabilite"
         aria-labelledby="adaptabilite-title"
@@ -656,7 +656,7 @@ export default async function EtudePage() {
         action={t("mentions.action")}
       />
 
-      {/* 11 — ZIIIILO et la transformation digitale */}
+      {/* 11 : ZIIIILO et la transformation digitale */}
       <CtaSection
         title={t("cta.title")}
         description={t("cta.description")}

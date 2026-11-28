@@ -15,7 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
 type Item = { q: string; a: string };
 
 /**
- * FAQ — Figma 19:4431 (desktop), 25:3959 (mobile), 380:5285 (tablette).
+ * FAQ : Figma 19:4431 (desktop), 25:3959 (mobile), 380:5285 (tablette).
  * Desktop : encart « Une autre question ? » à gauche, accordéons à droite (première question
  * ouverte) ; mobile : accordéons puis encart. JSON-LD FAQPage avec les mêmes textes.
  */

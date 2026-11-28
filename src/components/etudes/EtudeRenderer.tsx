@@ -70,7 +70,7 @@ function LinkButton({
   );
 }
 
-/* ——— Visuels ——— */
+/* --- Visuels --- */
 
 function Visual({ image, priority, sizes }: { image: EtudeImage; priority?: boolean; sizes?: string }) {
   const fixed = image.display;
@@ -130,7 +130,7 @@ function Figure({ image, dark }: { image: EtudeImage; dark: boolean }) {
   );
 }
 
-/* ——— Blocs ——— */
+/* --- Blocs --- */
 
 const COLS: Record<number, string> = {
   1: "",
@@ -677,7 +677,7 @@ function BlockView({ block, ctx }: { block: Block; ctx: Ctx }): ReactNode {
   }
 }
 
-/* ——— Sections ——— */
+/* --- Sections --- */
 
 const THEMES = {
   light: "",

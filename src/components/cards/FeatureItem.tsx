@@ -3,7 +3,7 @@ import { IconTile } from "@/components/ui/IconTile";
 import { cn } from "@/lib/cn";
 
 /**
- * Carte/Principe — Figma 6:311. Clair : pastille M bleue, titre H5, texte Body S.
+ * Carte/Principe : Figma 6:311. Clair : pastille M bleue, titre H5, texte Body S.
  * Sombre : fond inverse, padding 24, rayon 16, pastille en verre.
  * `layout="row"` = disposition mobile (pastille à gauche, 22:660).
  */

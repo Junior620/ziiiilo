@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 /**
- * Planche de contrôle des tokens (étape 1) — à comparer à la page Figma
- * « 00 — Direction artistique » (0:1). Jamais servie en production, sauf si
+ * Planche de contrôle des tokens (étape 1) : à comparer à la page Figma
+ * « 00 : Direction artistique » (0:1). Jamais servie en production, sauf si
  * ZIIIILO_DEV_PAGES=1 (tests Playwright).
  */
 export const metadata: Metadata = { title: "Design tokens", robots: { index: false, follow: false } };
@@ -66,23 +66,23 @@ const SEMANTIC_GROUPS = {
 } as const;
 
 const TYPE_SCALE = [
-  ["text-display-xl", "Display XL — 60/68 · 36/42"],
-  ["text-display-l", "Display L — 48/56 · 36/42"],
-  ["text-h1", "H1 — 44/52 · 32/40"],
-  ["text-h2", "H2 — 36/44 · 28/36"],
-  ["text-h3", "H3 — 26/34 · 22/30"],
-  ["text-h4", "H4 — 20/28 · 18/26"],
-  ["text-h5", "H5 — 17/24"],
-  ["text-body-xl", "Body XL — 20/32 · 18/29"],
-  ["text-body-l", "Body L — 18/29 · 16/26"],
-  ["text-body-m", "Body M — 16/26"],
-  ["text-body-s", "Body S — 14/22"],
-  ["text-body-xs", "Body XS — 12/18"],
-  ["text-label-l", "Label L — 16/20"],
-  ["text-label-m", "Label M — 14/20"],
-  ["text-label-s", "Label S — 12/16"],
-  ["text-overline", "Overline — 12/16"],
-  ["text-stat", "Stat — 40/48 · 32/40"],
+  ["text-display-xl", "Display XL : 60/68 · 36/42"],
+  ["text-display-l", "Display L : 48/56 · 36/42"],
+  ["text-h1", "H1 : 44/52 · 32/40"],
+  ["text-h2", "H2 : 36/44 · 28/36"],
+  ["text-h3", "H3 : 26/34 · 22/30"],
+  ["text-h4", "H4 : 20/28 · 18/26"],
+  ["text-h5", "H5 : 17/24"],
+  ["text-body-xl", "Body XL : 20/32 · 18/29"],
+  ["text-body-l", "Body L : 18/29 · 16/26"],
+  ["text-body-m", "Body M : 16/26"],
+  ["text-body-s", "Body S : 14/22"],
+  ["text-body-xs", "Body XS : 12/18"],
+  ["text-label-l", "Label L : 16/20"],
+  ["text-label-m", "Label M : 14/20"],
+  ["text-label-s", "Label S : 12/16"],
+  ["text-overline", "Overline : 12/16"],
+  ["text-stat", "Stat : 40/48 · 32/40"],
 ] as const;
 
 const SPACES = [4, 8, 12, 16, 20, 24, 32, 40, 48, 56, 64, 80, 96, 120, 160] as const;
@@ -120,8 +120,8 @@ export default function DesignTokensPage() {
         <p className="text-overline text-primary-default">Étape 1 · Fondations</p>
         <h1 className="text-display-l">Design tokens ZIIIILO</h1>
         <p className="max-w-prose text-body-l text-text-secondary">
-          Planche de contrôle générée depuis src/styles/tokens.css, à comparer à la page Figma « 00 —
-          Direction artistique ».
+          Planche de contrôle générée depuis src/styles/tokens.css, à comparer à la page Figma « 00- Direction
+          artistique ».
         </p>
       </header>
 
@@ -169,14 +169,14 @@ export default function DesignTokensPage() {
           {TYPE_SCALE.map(([cls, label]) => (
             <li key={cls} className="flex flex-col gap-4">
               <span className="font-mono text-text-muted text-body-xs">
-                .{cls} — {label}
+                .{cls} : {label}
               </span>
               <span className={cls}>Nous imaginons les solutions numériques de demain.</span>
             </li>
           ))}
           <li className="flex flex-col gap-4">
             <span className="font-mono text-text-muted text-body-xs">
-              --font-mono — JetBrains Mono 400 / 500
+              --font-mono : JetBrains Mono 400 / 500
             </span>
             <span className="font-mono text-body-l">01 &lt;/&gt; {"{ziiiilo}"} #%+=*</span>
           </li>

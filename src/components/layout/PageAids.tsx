@@ -8,7 +8,7 @@ import { site } from "@/config/site";
 import { usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
 
-/* ——— 02 · Barre de lecture : 3 px, dégradé cyan → bleu, sans transition (rAF) ——— */
+/* --- 02 · Barre de lecture : 3 px, dégradé cyan → bleu, sans transition (rAF) --- */
 export function ReadingProgress() {
   const t = useTranslations("a11y");
   const bar = useRef<HTMLDivElement>(null);
@@ -72,7 +72,7 @@ function useScrollState() {
 /** Pages où le bouton d'appel flottant apparaît (§8 n° 11). */
 const CALL_PAGES = ["/", "/services", "/realisations", "/contact"];
 
-/* ——— 03 · Haut de page + 11 · Bouton d'appel flottant (mobile et tablette) ——— */
+/* --- 03 · Haut de page + 11 · Bouton d'appel flottant (mobile et tablette) --- */
 export function FloatingActions() {
   const t = useTranslations("a11y");
   const reduce = useReducedMotion();
@@ -144,7 +144,7 @@ export function FloatingActions() {
             href={site.contact.phoneHref}
             {...anim}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            aria-label={`${t("call")} — ${site.contact.phone}`}
+            aria-label={`${t("call")} : ${site.contact.phone}`}
             className={cn(
               "call-fab-pulse pointer-events-auto flex size-56 items-center justify-center rounded-full bg-primary-default text-text-inverse shadow-lg desktop:hidden",
             )}

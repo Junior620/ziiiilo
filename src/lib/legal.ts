@@ -21,7 +21,7 @@ const resolvers: Record<string, () => LegalValue> = {
   publisher: () =>
     value([site.legal.publisher, site.legal.publisherRole as string].filter(Boolean).join(", ")),
   hostNames: () => value(hosts.map((h) => h.name).join(" et ")),
-  hostAddresses: () => value(hosts.map((h) => `${h.name} — ${h.address}`).join("\n")),
+  hostAddresses: () => value(hosts.map((h) => `${h.name} : ${h.address}`).join("\n")),
   governingLaw: () => value(site.legal.governingLaw),
   retention: () => value(site.legal.retention),
   emailService: () => value(site.legal.emailService),

@@ -25,7 +25,7 @@ export function Short({ full, short }: { full: string; short?: string }) {
 }
 
 /**
- * Hero produit — fond `--gradient-hero`, fil d'Ariane clair, badges, H1 Display L révélé
+ * Hero produit : fond `--gradient-hero`, fil d'Ariane clair, badges, H1 Display L révélé
  * au montage, chapô, actions, visuel à droite (desktop) ou sous le texte (mobile, tablette).
  */
 export function ProductHero({

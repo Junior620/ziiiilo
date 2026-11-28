@@ -1,6 +1,6 @@
 import { Inter, JetBrains_Mono, Sora } from "next/font/google";
 
-/** Titres et chiffres — Sora SemiBold (§5). */
+/** Titres et chiffres : Sora SemiBold (§5). */
 export const sora = Sora({
   subsets: ["latin"],
   weight: ["600"],
@@ -8,7 +8,7 @@ export const sora = Sora({
   variable: "--font-sora",
 });
 
-/** Texte, libellés, champs — Inter 400 à 700 (§5). */
+/** Texte, libellés, champs : Inter 400 à 700 (§5). */
 export const inter = Inter({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
@@ -16,7 +16,7 @@ export const inter = Inter({
   variable: "--font-inter",
 });
 
-/** Effets « code » des animations et mockups — JetBrains Mono 400/500 (§5). */
+/** Effets « code » des animations et mockups : JetBrains Mono 400/500 (§5). */
 export const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
   weight: ["400", "500"],

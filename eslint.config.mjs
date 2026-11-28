@@ -14,6 +14,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Rapports générés par Playwright
     "playwright-report/**",
+    // Copies de travail des sessions parallèles
+    ".claude/**",
     "test-results/**",
   ]),
 ]);

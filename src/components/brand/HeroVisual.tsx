@@ -9,7 +9,7 @@ import { RingMotif } from "@/components/ui/RingMotif";
 import { cn } from "@/lib/cn";
 
 /**
- * Visuel/Hero — Écosystème ZIIIILO (Figma 7:246, accueil 11:133 / 22:42). Composition
+ * Visuel/Hero : Écosystème ZIIIILO (Figma 7:246, accueil 11:133 / 22:42). Composition
  * décorative en HTML/SVG (aucune donnée réelle) : anneau, panneau « Plateforme »,
  * carte code, carte mobile, puces. Cotes Figma en em (1em = 1/62 de la largeur, 620 × 600).
  * Boucles (§8 n° 14) : anneau 360° en 60 s, cartes qui flottent ; parallaxe souris (n° 04).

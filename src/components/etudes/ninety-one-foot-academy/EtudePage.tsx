@@ -62,7 +62,7 @@ import {
 } from "../_b4/parts";
 
 /**
- * Ninety One Foot Academy — Figma desktop 278:25463, mobile 281:20482 (16 sections, §7 v2.3).
+ * Ninety One Foot Academy : Figma desktop 278:25463, mobile 281:20482 (16 sections, §7 v2.3).
  * Captures réelles des pages publiques (photos de joueurs floutées dans Figma), maquettes
  * conceptuelles MatchLab à données fictives (mention intégrée à chaque écran). Aucun lien vers
  * l'espace privé ni vers MatchLab ; aucun moteur d'IA externe activé. Tablette : version mobile
@@ -222,7 +222,7 @@ export default async function EtudePage() {
     <>
       <ReadingProgress />
 
-      {/* 01 — Hero (278:25464 / 281:20483) */}
+      {/* 01 : Hero (278:25464 / 281:20483) */}
       <EtudeHero
         crumb={hero.crumb}
         identity={null}
@@ -259,13 +259,13 @@ export default async function EtudePage() {
         }
       />
 
-      {/* 02 — Le contexte (278:25498) */}
+      {/* 02 : Le contexte (278:25498) */}
       <EtudeSection id="contexte" theme="subtle" {...head(ctx)}>
         <PlainFeatures items={ctx.items} icons={CONTEXT_ICONS} columns={4} />
         <InfoNote text={ctx.note} textShort={ctx.noteShort} />
       </EtudeSection>
 
-      {/* 03 — Trois piliers, un écosystème (278:25727) */}
+      {/* 03 : Trois piliers, un écosystème (278:25727) */}
       <EtudeSection id="piliers" theme="subtle" {...head(pil)} className="desktop:pt-0">
         <BlockFlow
           label={<Short full={pil.label} short={pil.labelShort} />}
@@ -275,7 +275,7 @@ export default async function EtudePage() {
         <PlainFeatures items={pil.items} icons={LINK_ICONS} />
       </EtudeSection>
 
-      {/* 04 — Site public (278:25578) : captures réelles */}
+      {/* 04 : Site public (278:25578) : captures réelles */}
       <EtudeSection id="site-public" theme="subtle" {...head(pub)} className="desktop:pt-0">
         <Split>
           <BrowserFrame image={SHOTS.accueil} capture={pub.accueil} />
@@ -303,7 +303,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 05 — Candidature numérique (278:25671) */}
+      {/* 05 : Candidature numérique (278:25671) */}
       <EtudeSection id="candidature" {...head(app)}>
         <StepChain
           steps={app.steps}
@@ -322,7 +322,7 @@ export default async function EtudePage() {
         <InfoNote text={app.note} textShort={app.noteShort} />
       </EtudeSection>
 
-      {/* 06 — Administration du club (278:25977) : maquette conceptuelle, dossiers fictifs */}
+      {/* 06 : Administration du club (278:25977) : maquette conceptuelle, dossiers fictifs */}
       <EtudeSection id="espace-prive" theme="subtle" {...head(adm)}>
         <Reveal as="div" distance={24}>
           <TiltCapture>
@@ -340,7 +340,7 @@ export default async function EtudePage() {
         <InfoNote text={adm.note} textShort={adm.noteShort} />
       </EtudeSection>
 
-      {/* 07 — N91 MatchLab (278:25508) */}
+      {/* 07, N91 MatchLab (278:25508) */}
       <EtudeSection id="matchlab" theme="dark" {...head(ml)}>
         <Reveal as="div" distance={24}>
           <figure className="flex flex-col gap-10">
@@ -363,7 +363,7 @@ export default async function EtudePage() {
         <InfoNote text={ml.note} textShort={ml.noteShort} dark />
       </EtudeSection>
 
-      {/* 08 — Analyse des performances (278:25816) */}
+      {/* 08 : Analyse des performances (278:25816) */}
       <EtudeSection id="analyse" theme="dark" {...head(ana)} className="desktop:pt-0">
         <Split reverse>
           <IconRows items={ana.items} icons={ANALYSIS_ICONS} dark className="max-desktop:order-last" />
@@ -378,7 +378,7 @@ export default async function EtudePage() {
         </Split>
       </EtudeSection>
 
-      {/* 09 — Match en direct (278:25860) */}
+      {/* 09 : Match en direct (278:25860) */}
       <EtudeSection id="match-en-direct" {...head(live)}>
         <Split>
           <Reveal as="div" distance={24}>
@@ -407,7 +407,7 @@ export default async function EtudePage() {
         <InfoNote text={live.note} textShort={live.noteShort} />
       </EtudeSection>
 
-      {/* 10 — Terrain tactique (278:25617) */}
+      {/* 10 : Terrain tactique (278:25617) */}
       <EtudeSection id="terrain-tactique" theme="dark" {...head(tac)}>
         <Reveal as="div" distance={24}>
           <figure className="flex flex-col gap-10">
@@ -430,7 +430,7 @@ export default async function EtudePage() {
         <InfoNote text={tac.note} textShort={tac.noteShort} dark />
       </EtudeSection>
 
-      {/* 11 — Web et mobile (278:25552) */}
+      {/* 11 : Web et mobile (278:25552) */}
       <EtudeSection id="web-et-mobile" {...head(wm)}>
         <Reveal
           as="div"
@@ -480,7 +480,7 @@ export default async function EtudePage() {
         <InfoNote text={wm.note} textShort={wm.noteShort} />
       </EtudeSection>
 
-      {/* 12 — Rapports sportifs (278:25751) */}
+      {/* 12 : Rapports sportifs (278:25751) */}
       <EtudeSection id="rapports" {...head(rep)} className="desktop:pt-0">
         <div className="flex flex-col gap-10 tablet:gap-16 desktop:max-w-[57.75rem] desktop:gap-24">
           <StepChain steps={rep.steps.slice(0, 4)} icons={REPORT_ICONS.slice(0, 4)} perRow={4} mobileGrid />
@@ -520,19 +520,19 @@ export default async function EtudePage() {
         <InfoNote text={rep.note} textShort={rep.noteShort} />
       </EtudeSection>
 
-      {/* 13 — Sécurité et confidentialité (278:26905) */}
+      {/* 13 : Sécurité et confidentialité (278:26905) */}
       <EtudeSection id="securite" theme="subtle" {...head(sec)}>
         <PlainFeatures items={sec.items} icons={SECURITY_ICONS} columns={4} />
         <InfoNote text={sec.note} textShort={sec.noteShort} />
       </EtudeSection>
 
-      {/* 14 — Architecture technologique (278:25898) */}
+      {/* 14 : Architecture technologique (278:25898) */}
       <EtudeSection id="architecture" {...head(arch)}>
         <TechRows rows={arch.rows} icons={LAYER_ICONS} />
         <InfoNote text={arch.note} textShort={arch.noteShort} />
       </EtudeSection>
 
-      {/* 15 — État du projet (278:25987) */}
+      {/* 15 : État du projet (278:25987) */}
       <EtudeSection id="etat-du-projet" theme="dark" {...head(etat)}>
         <StatusGrid items={etat.statuses} />
         <DarkMentions
@@ -545,7 +545,7 @@ export default async function EtudePage() {
         <InfoNote text={etat.note} textShort={etat.noteShort} dark />
       </EtudeSection>
 
-      {/* 16 — Conclusion ZIIIILO (278:26028) */}
+      {/* 16 : Conclusion ZIIIILO (278:26028) */}
       <CtaSection
         title={cta.title}
         description={cta.description}

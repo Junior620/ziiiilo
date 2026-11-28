@@ -26,7 +26,7 @@ const ETUDES = [
   {
     slug: "cocoatrack",
     h1: /nouvelle dimension de la traçabilité agricole/i,
-    legend: /maquette conceptuelle — données fictives/i,
+    legend: /maquette conceptuelle : données fictives/i,
     site: null,
   },
 ] as const;

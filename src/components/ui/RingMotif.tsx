@@ -2,7 +2,7 @@ import Image from "next/image";
 import { cn } from "@/lib/cn";
 
 /**
- * Motif/Anneau ZIIIILO — Figma 6:143. Décoratif (arcs du logo), jamais un substitut du logo.
+ * Motif/Anneau ZIIIILO : Figma 6:143. Décoratif (arcs du logo), jamais un substitut du logo.
  * Opacité conseillée 20–100 % selon le fond.
  */
 export function RingMotif({

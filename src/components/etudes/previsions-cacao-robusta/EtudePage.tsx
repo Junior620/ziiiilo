@@ -51,7 +51,7 @@ import {
 } from "../scpb-commercial/kit";
 
 /**
- * Prévisions Cacao & Robusta — Figma desktop 149:20336, mobile 157:17634 (identité 146:4013,
+ * Prévisions Cacao & Robusta : Figma desktop 149:20336, mobile 157:17634 (identité 146:4013,
  * statut de prévision 146:4031, maquettes 146:4045…). Tablette : version mobile élargie, grilles
  * en 2 colonnes. Aucun horizon validé au 20/11/2026 : pas de badge « Validé », le MAPE est une
  * erreur (jamais une « précision ») et seuls les MAPE du cacao (vue 05, graphique) sont réels.
@@ -151,7 +151,7 @@ export default async function EtudePage() {
     <>
       <ReadingProgress />
 
-      {/* 01 — Hero */}
+      {/* 01 : Hero */}
       <EtudeHero
         crumb={hero.crumb}
         identity={
@@ -216,7 +216,7 @@ export default async function EtudePage() {
         }
       />
 
-      {/* 02 — Le défi */}
+      {/* 02 : Le défi */}
       <EtudeSection
         id="defi"
         theme="subtle"
@@ -263,7 +263,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 03 — Notre approche */}
+      {/* 03 : Notre approche */}
       <EtudeSection
         id="approche"
         eyebrow={approche.eyebrow}
@@ -322,7 +322,7 @@ export default async function EtudePage() {
         </ol>
       </EtudeSection>
 
-      {/* 04 — Deux marchés, une plateforme */}
+      {/* 04 : Deux marchés, une plateforme */}
       <EtudeSection
         id="marches"
         theme="subtle"
@@ -393,7 +393,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 05 — Historique continu */}
+      {/* 05 : Historique continu */}
       <EtudeSection
         id="historique"
         eyebrow={histo.eyebrow}
@@ -463,7 +463,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 06 — Aperçu du tableau de bord */}
+      {/* 06 : Aperçu du tableau de bord */}
       <EtudeSection
         id="apercu"
         theme="dark"
@@ -485,7 +485,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 07 — Machine Learning */}
+      {/* 07 : Machine Learning */}
       <EtudeSection id="machine-learning" eyebrow={ml.eyebrow} title={ml.title} description={ml.description}>
         <div className="flex flex-col gap-24 desktop:gap-32">
           <ul className="grid gap-16 tablet:grid-cols-2 desktop:grid-cols-3 desktop:gap-24">
@@ -583,7 +583,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 08 — Validation */}
+      {/* 08 : Validation */}
       <EtudeSection
         id="validation"
         theme="dark"
@@ -704,7 +704,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 09 — Traçabilité des prévisions */}
+      {/* 09 : Traçabilité des prévisions */}
       <EtudeSection
         id="tracabilite"
         theme="subtle"
@@ -773,7 +773,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 10 — Automatisation */}
+      {/* 10 : Automatisation */}
       <EtudeSection
         id="automatisation"
         eyebrow={auto.eyebrow}
@@ -898,7 +898,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 11 — Architecture */}
+      {/* 11 : Architecture */}
       <EtudeSection
         id="architecture"
         theme="subtle"
@@ -973,7 +973,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 12 — Bénéfices métiers */}
+      {/* 12 : Bénéfices métiers */}
       <EtudeSection
         id="benefices"
         eyebrow={benef.eyebrow}
@@ -992,7 +992,7 @@ export default async function EtudePage() {
         </div>
       </EtudeSection>
 
-      {/* 13 — Limites et évolution */}
+      {/* 13 : Limites et évolution */}
       <EtudeSection
         id="limites"
         theme="subtle"
@@ -1030,7 +1030,7 @@ export default async function EtudePage() {
         action={t("mentions.action")}
       />
 
-      {/* 14 — Réalisation ZIIIILO */}
+      {/* 14 : Réalisation ZIIIILO */}
       <CtaSection
         title={cta.title}
         description={cta.description}

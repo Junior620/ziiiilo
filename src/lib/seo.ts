@@ -44,7 +44,7 @@ export async function ogImage(requested: string, locale: Locale) {
 }
 
 /**
- * Métadonnées d'une page (§SEO) : titre « [Page] — ZIIIILO » (gabarit du layout), description =
+ * Métadonnées d'une page (§SEO) : titre « [Page], ZIIIILO » (gabarit du layout), description =
  * chapô, URL canonique, Open Graph et carte X avec l'image de la page. Hreflang seulement
  * quand `/en` est publié (`showEnglish`).
  */
@@ -66,7 +66,7 @@ export async function buildMetadata({
     publishedLocales.length > 1
       ? Object.fromEntries(publishedLocales.map((l) => [l, localizedPath(href, l)]))
       : undefined;
-  const ogTitle = shareTitle ?? (typeof title === "string" ? `${title} — ${site.name}` : title.absolute);
+  const ogTitle = shareTitle ?? (typeof title === "string" ? `${title} | ${site.name}` : title.absolute);
   const image = await ogImage(ogIdFor(href), locale);
   return {
     title,

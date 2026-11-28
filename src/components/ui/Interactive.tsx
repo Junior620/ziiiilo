@@ -4,7 +4,7 @@ import { Minus, Plus, X } from "lucide-react";
 import { useCallback, useEffect, useId, useRef, useState, type ComponentProps, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
-/* ——— Filtre (4:579) : `aria-pressed`, sélectionné = fond secondary-dark ——— */
+/* --- Filtre (4:579) : `aria-pressed`, sélectionné = fond secondary-dark --- */
 export function FilterChip({
   pressed,
   className,
@@ -27,7 +27,7 @@ export function FilterChip({
   );
 }
 
-/* ——— Accordéon (10:418) : un seul ouvert à la fois, `button[aria-expanded]` + région ——— */
+/* --- Accordéon (10:418) : un seul ouvert à la fois, `button[aria-expanded]` + région --- */
 export type AccordionItem = { id: string; question: ReactNode; answer: ReactNode };
 
 export function Accordion({
@@ -41,7 +41,7 @@ export function Accordion({
   /** Index ouvert au départ (−1 : tous fermés). */
   defaultOpen?: number;
   headingLevel?: 2 | 3 | 4;
-  /** L : accordéon FAQ (19:4488) — marge 24, bouton 36 px, réponse Body M. */
+  /** L : accordéon FAQ (19:4488), marge 24, bouton 36 px, réponse Body M. */
   size?: "M" | "L";
   className?: string;
 }) {
@@ -120,7 +120,7 @@ export function Accordion({
   );
 }
 
-/* ——— Interrupteur (73:712) : Activé / Désactivé / Verrouillé ——— */
+/* --- Interrupteur (73:712) : Activé / Désactivé / Verrouillé --- */
 export function Switch({
   checked,
   onChange,
@@ -160,7 +160,7 @@ export function Switch({
   );
 }
 
-/* ——— Modale (10:443) : voile bleu nuit 60 %, focus piégé, Échap, clic extérieur ——— */
+/* --- Modale (10:443) : voile bleu nuit 60 %, focus piégé, Échap, clic extérieur --- */
 const FOCUSABLE =
   'a[href],button:not([disabled]),input:not([disabled]),select,textarea,[tabindex]:not([tabindex="-1"])';
 

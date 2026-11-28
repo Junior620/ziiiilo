@@ -38,7 +38,7 @@ export function ServiceAccordionGroup({ initial, children }: { initial: string; 
 }
 
 /**
- * Accordéon/Service — Figma 66:798. En-tête : pastille, « SERVICE 0N », titre, chevron ;
+ * Accordéon/Service : Figma 66:798. En-tête : pastille, « SERVICE 0N », titre, chevron ;
  * `button[aria-expanded]` + région. Ouvert : bordure bleue et ombre.
  */
 export function ServiceAccordion({

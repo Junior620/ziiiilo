@@ -7,7 +7,7 @@ import { CircuitUnderline, RevealLines, RevealScan, TypeLine } from "@/component
 import { cn } from "@/lib/cn";
 
 /**
- * En-tête de section — Figma 6:220 (Alignement Gauche / Centré × Thème Clair / Sombre).
+ * En-tête de section : Figma 6:220 (Alignement Gauche / Centré × Thème Clair / Sombre).
  * Animations (§8 v1.3) : surtitre tapé 0,5 s ; titre ligne par ligne dès 0,35 s ;
  * description à 0,8 s ; balayage lumineux du titre sur fond sombre (1,3 s).
  */
@@ -40,7 +40,7 @@ export function SectionHeader({
   titleClassName?: string;
   /** Ex. `hidden tablet:block` : description absente de la maquette mobile. */
   descriptionClassName?: string;
-  /** Soulignement circuit sous le titre (Notre méthode, Notre démarche — 52:174). */
+  /** Soulignement circuit sous le titre (Notre méthode, Notre démarche, 52:174). */
   circuit?: boolean;
   className?: string;
   /** id du titre (aria-labelledby de la section). */
@@ -111,7 +111,10 @@ export function SectionHeader({
           text={descriptionShort}
           preset="description"
           trigger={inView}
-          className={cn("text-body-l tablet:hidden", dark ? "text-text-inverse-muted" : "text-text-secondary")}
+          className={cn(
+            "text-body-l tablet:hidden",
+            dark ? "text-text-inverse-muted" : "text-text-secondary",
+          )}
         />
       )}
       {children}

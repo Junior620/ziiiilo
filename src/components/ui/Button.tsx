@@ -5,7 +5,7 @@ import { cn } from "@/lib/cn";
 import { Spinner } from "./Spinner";
 
 /**
- * Bouton ZIIIILO — Figma « Bouton » (4:481) et « Bouton/Sur fond sombre » (4:542).
+ * Bouton ZIIIILO : Figma « Bouton » (4:481) et « Bouton/Sur fond sombre » (4:542).
  * Pilule, L = 56 px / M = 48 px. Survol : fond plus soutenu + flèche décalée de 4 px (200 ms).
  * Rend un lien localisé (`href`), un lien externe (`externalHref`) ou un <button>.
  */

@@ -2,7 +2,7 @@ import type { LucideIcon } from "lucide-react";
 import { cn } from "@/lib/cn";
 
 /**
- * Pastille icône — Figma 6:138 / 6:179. Tons Bleu / Violet / Orange / Sombre, tailles L 56 / M 44
+ * Pastille icône : Figma 6:138 / 6:179. Tons Bleu / Violet / Orange / Sombre, tailles L 56 / M 44
  * (jamais en dessous de 44 px). `glass` = variante sur fond sombre (cartes Principe et Produit).
  */
 export type IconTone = "blue" | "violet" | "orange" | "dark" | "glass";

@@ -9,7 +9,7 @@ import { isConfigured, site } from "@/config/site";
 import { Link } from "@/i18n/navigation";
 
 /**
- * Consentement aux cookies (§8 v3.0, §9 bis) — bandeau 74:748 et modale 74:813.
+ * Consentement aux cookies (§8 v3.0, §9 bis), bandeau 74:748 et modale 74:813.
  * Aucun cookie n'est déposé avant un choix explicite ; le seul cookie écrit ensuite
  * est celui qui mémorise ce choix. Aucun outil de mesure n'est chargé tant que
  * `legal.analyticsTool` n'est pas configuré.
@@ -95,7 +95,7 @@ function CookieBanner({
   return (
     <section
       aria-labelledby={titleId}
-      className="[.has-consent_&]:hidden fixed inset-x-16 bottom-16 z-50 mx-auto flex max-w-[65rem] flex-col gap-16 rounded-lg border border-border-default bg-surface-default p-20 shadow-lg tablet:flex-row tablet:items-center tablet:gap-32 tablet:p-24"
+      className="fixed inset-x-16 bottom-16 z-50 mx-auto flex max-w-[65rem] flex-col gap-16 rounded-lg border border-border-default bg-surface-default p-20 shadow-lg tablet:flex-row tablet:items-center tablet:gap-32 tablet:p-24 [.has-consent_&]:hidden"
     >
       <div className="flex flex-1 flex-col gap-6">
         <h2 id={titleId} className="text-text-primary text-label-l">
