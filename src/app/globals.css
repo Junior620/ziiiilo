@@ -404,6 +404,9 @@
 .hero-ring {
   animation: spin 60s linear infinite;
 }
+.engine-ring {
+  animation: spin 16s linear infinite;
+}
 .hero-card {
   animation: float 6s ease-in-out infinite alternate;
 }
@@ -448,6 +451,7 @@
   .skeleton::after,
   .status-dot--pulse,
   .hero-ring,
+  .engine-ring,
   .hero-card,
   .tech-track,
   .cta-halo,

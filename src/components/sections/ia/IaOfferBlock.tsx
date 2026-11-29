@@ -7,7 +7,7 @@ import { IaEcosystem, type EcosystemTexts } from "./IaEcosystem";
 
 /**
  * Bloc/Offre IA (525:322 ; desktop 525:87, mobile 525:213) : carte sombre avec badge, titre,
- * description, cinq pastilles et bouton vers la page de l'offre, visuel d'écosystème compact.
+ * description, cinq pastilles et bouton vers la page de l'offre, visuel d'écosystème.
  * Placé après les expertises de l'accueil et après l'en-tête de la page Services (§7 v3.2).
  */
 export async function IaOfferBlock({
@@ -60,7 +60,7 @@ export async function IaOfferBlock({
               {t(`offer.${variant}.cta`)}
             </Button>
           </div>
-          <IaEcosystem texts={t.raw("ecosystem") as EcosystemTexts} compact className="max-tablet:hidden" />
+          <IaEcosystem texts={t.raw("ecosystem") as EcosystemTexts} className="max-tablet:hidden" />
         </Reveal>
       </div>
     </section>
