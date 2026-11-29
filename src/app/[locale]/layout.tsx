@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import { ConsentProvider } from "@/components/cookies/Consent";
-import { OrganizationJsonLd } from "@/components/layout/OrganizationJsonLd";
 import { FloatingActions } from "@/components/layout/PageAids";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -16,6 +15,22 @@ import "../globals.css";
 
 export function generateStaticParams() {
   return publishedLocales.map((locale) => ({ locale }));
+}
+
+/**
+ * Balises de vérification de Google Search Console et Bing Webmaster Tools : émises seulement
+ * si la valeur est fournie (variables Vercel, voir .env.example).
+ */
+function siteVerification(): Pick<Metadata, "verification"> {
+  const google = process.env.GOOGLE_SITE_VERIFICATION?.trim();
+  const bing = process.env.BING_SITE_VERIFICATION?.trim();
+  if (!google && !bing) return {};
+  return {
+    verification: {
+      ...(google ? { google } : {}),
+      ...(bing ? { other: { "msvalidate.01": bing } } : {}),
+    },
+  };
 }
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -36,6 +51,7 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     twitter: { card: "summary_large_image", images: [{ url: image.url, alt: image.alt }] },
     formatDetection: { telephone: false, email: false, address: false },
+    ...siteVerification(),
   };
 }
 
@@ -79,7 +95,6 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
         <a href="#contenu" className="skip-link">
           {t("skipToContent")}
         </a>
-        <OrganizationJsonLd />
         <NextIntlClientProvider messages={clientMessages}>
           <ConsentProvider>
             <SiteHeader />

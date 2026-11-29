@@ -56,8 +56,8 @@ export const site = {
   features: {
     /** Section Équipe de la page À propos : masquée tant qu'aucun vrai membre n'est fourni. */
     showTeam: false,
-    /** Publier /en une fois la traduction relue par ZIIIILO (§10). */
-    showEnglish: false,
+    /** /en publié sans relecture préalable (décision du 29/11/2026, §10) : seules les pages de `src/i18n/pages.ts`. */
+    showEnglish: true,
   },
 
   /** Sites officiels des produits ZIIIILO : à configurer (le bouton « Visiter le site » reste masqué). */

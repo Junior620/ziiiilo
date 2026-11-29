@@ -61,3 +61,13 @@ export const SERVICES: readonly Service[] = [
 
 export const getServicesWithDetail = () => SERVICES.filter((s) => s.hasDetail);
 export const getService = (slug: string) => SERVICES.find((s) => s.slug === slug && s.hasDetail);
+
+/**
+ * Réalisations publiées qui illustrent chaque service (section « Réalisations associées » de la
+ * page de détail, choix éditorial). Un service absent n'affiche pas la section.
+ */
+export const SERVICE_REALISATIONS: Readonly<Record<string, readonly string[]>> = {
+  "sites-web": ["ste-scpb", "golden-beans", "agora-film-invest"],
+  "applications-mobiles": ["ninety-one-foot-academy", "scpb-survey", "fleetrent"],
+  "logiciels-sur-mesure": ["cocoatrack", "scpb-commercial", "staftrack"],
+};

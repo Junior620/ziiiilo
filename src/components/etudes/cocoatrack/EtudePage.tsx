@@ -388,6 +388,7 @@ export default async function EtudePage() {
     linkLabel: string;
     mentions: string;
     mentionsShort: string;
+    serviceLink: string;
   };
   const cta = t.raw("cta") as Record<string, string>;
 
@@ -1123,6 +1124,13 @@ export default async function EtudePage() {
           <p className="text-text-secondary text-body-s">
             <Short full={assoc.mentions} short={assoc.mentionsShort} />
           </p>
+          <Link
+            href={{ pathname: "/services/[slug]", params: { slug: "logiciels-sur-mesure" } }}
+            className="flex w-fit items-center gap-6 font-medium text-text-link text-label-m hover:underline"
+          >
+            {assoc.serviceLink}
+            <ArrowRight aria-hidden size={16} strokeWidth={1.75} />
+          </Link>
         </EtudeSection>
       )}
 

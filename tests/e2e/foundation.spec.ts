@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 
-/** Étape 1, fondations : rendu, langue, 404 de /en, polices, débordement, captures. */
+/** Étape 1, fondations : rendu, langue, pages anglaises publiées ou 404, polices, débordement, captures. */
 
 const SHOTS = "tests/screenshots/etape-1";
 
@@ -63,8 +63,13 @@ test.describe("fondations", () => {
     }
   });
 
-  test("anglais non publié : /en et /en/work renvoient 404", async ({ page }) => {
+  test("anglais : parcours publié en 200, pages non traduites en 404", async ({ page }) => {
     for (const path of ["/en", "/en/work", "/en/about"]) {
+      const response = await page.goto(path);
+      expect(response?.status(), path).toBe(200);
+      await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    }
+    for (const path of ["/en/legal-notice", "/en/solutions", "/en/work/staftrack"]) {
       const response = await page.goto(path);
       expect(response?.status(), path).toBe(404);
     }

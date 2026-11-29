@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
 import { site } from "@/config/site";
 import { getPathname } from "@/i18n/navigation";
-import { publishedLocales, type Locale } from "@/i18n/routing";
+import { localesOf } from "@/i18n/pages";
+import { publishedLocales, routing, type Locale } from "@/i18n/routing";
 import { getOgPage } from "@/lib/og/pages";
 import { OG_SIZE } from "@/lib/og/size";
 
@@ -46,7 +47,7 @@ export async function ogImage(requested: string, locale: Locale) {
 /**
  * Métadonnées d'une page (§SEO) : titre « [Page], ZIIIILO » (gabarit du layout), description =
  * chapô, URL canonique, Open Graph et carte X avec l'image de la page. Hreflang seulement
- * quand `/en` est publié (`showEnglish`).
+ * pour les pages réellement traduites (`src/i18n/pages.ts`).
  */
 export async function buildMetadata({
   title,
@@ -62,15 +63,27 @@ export async function buildMetadata({
 }): Promise<Metadata> {
   const locale = (await getLocale()) as Locale;
   const canonical = localizedPath(href, locale);
+  const pageLocales = localesOf(href, publishedLocales);
+  // Hreflang réciproques (autoréférence comprise) seulement entre traductions réelles ;
+  // x-default vers le français, langue par défaut du site.
   const languages =
-    publishedLocales.length > 1
-      ? Object.fromEntries(publishedLocales.map((l) => [l, localizedPath(href, l)]))
+    pageLocales.length > 1
+      ? {
+          ...Object.fromEntries(pageLocales.map((l) => [l, localizedPath(href, l)])),
+          "x-default": localizedPath(href, routing.defaultLocale),
+        }
       : undefined;
   const ogTitle = shareTitle ?? (typeof title === "string" ? `${title} | ${site.name}` : title.absolute);
-  const image = await ogImage(ogIdFor(href), locale);
+  const id = ogIdFor(href);
+  const image = await ogImage(id, locale);
+  // Title et description pour les moteurs (`seo.<id>` du contenu), s’ils existent ; sinon ceux
+  // de la page. L’Open Graph garde le titre et le chapô affichés.
+  const seo = await getTranslations({ locale, namespace: "seo" });
+  const searchTitle = seo.has(`${id}.title`) ? { absolute: seo(`${id}.title`) } : title;
+  const searchDescription = seo.has(`${id}.description`) ? seo(`${id}.description`) : description;
   return {
-    title,
-    description,
+    title: searchTitle,
+    description: searchDescription,
     alternates: { canonical, languages },
     openGraph: {
       title: ogTitle,
@@ -78,7 +91,7 @@ export async function buildMetadata({
       url: canonical,
       siteName: site.name,
       locale: OG_LOCALE[locale],
-      alternateLocale: publishedLocales.filter((l) => l !== locale).map((l) => OG_LOCALE[l]),
+      alternateLocale: pageLocales.filter((l) => l !== locale).map((l) => OG_LOCALE[l]),
       type: "website",
       images: [image],
     },

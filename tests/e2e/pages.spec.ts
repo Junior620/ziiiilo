@@ -156,7 +156,9 @@ test("SEO : canonique, sitemap, robots", async ({ page, request }) => {
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/contact$/);
   const sitemap = await (await request.get("/sitemap.xml")).text();
   expect(sitemap).toContain("/realisations/staftrack");
-  expect(sitemap).not.toContain("/en/");
+  // Seules les pages traduites (src/i18n/pages.ts) figurent en anglais.
+  expect(sitemap).toContain("/en/services/logiciels-sur-mesure");
+  expect(sitemap).not.toContain("/en/legal-notice");
   const robots = await (await request.get("/robots.txt")).text();
   expect(robots).toContain("Sitemap:");
 });

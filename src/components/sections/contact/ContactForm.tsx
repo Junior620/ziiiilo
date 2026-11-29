@@ -11,7 +11,7 @@ import {
   Workflow,
   type LucideIcon,
 } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useId, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { Button } from "@/components/ui/Button";
@@ -66,6 +66,7 @@ const EMPTY: ContactInput = {
  */
 export function ContactForm() {
   const t = useTranslations("contact");
+  const locale = useLocale();
   const uid = useId();
   const [attempt, setAttempt] = useState(0);
   const [sendError, setSendError] = useState<SendError>(null);
@@ -102,7 +103,7 @@ export function ContactForm() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
+        body: JSON.stringify({ ...data, locale }),
       });
       if (res.ok) {
         reset(EMPTY);

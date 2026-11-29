@@ -3,6 +3,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { site } from "./config/site";
 import { getEtudes } from "./data/realisations";
 import { getServicesWithDetail } from "./data/services";
+import { englishPaths } from "./i18n/pages";
 import { routing } from "./i18n/routing";
 
 const handleI18n = createMiddleware(routing);
@@ -21,7 +22,8 @@ const knownSlugs: Record<string, ReadonlySet<string>> = {
   realisations: new Set(getEtudes().map((r) => r.slug)),
   services: new Set(getServicesWithDetail().map((s) => s.slug)),
 };
-const dynamicRoute = new RegExp(`^(?:/${routing.defaultLocale})?/(realisations|services)/([^/]+)/?$`);
+const englishPublished = englishPaths();
+const dynamicRoute =new RegExp(`^(?:/${routing.defaultLocale})?/(realisations|services)/([^/]+)/?$`);
 
 /** Page introuvable (404) sans redirection : la route attrape-tout appelle notFound(). */
 function notFoundRewrite(request: NextRequest) {
@@ -35,6 +37,15 @@ export default function proxy(request: NextRequest) {
 
   // Langue non publiée : page introuvable.
   if (hiddenPrefixes.some((p) => pathname === p || pathname.startsWith(`${p}/`))) {
+    return notFoundRewrite(request);
+  }
+
+  // Anglais publié page par page : une page non traduite n'existe pas sous /en.
+  if (
+    site.features.showEnglish &&
+    (pathname === "/en" || pathname.startsWith("/en/")) &&
+    !englishPublished.has(decodeURIComponent(pathname).replace(/\/$/, ""))
+  ) {
     return notFoundRewrite(request);
   }
 

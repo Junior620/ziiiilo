@@ -2,8 +2,70 @@
   "meta": {
     "siteName": "ZIIIILO",
     "titleTemplate": "%s | ZIIIILO",
-    "defaultTitle": "ZIIIILO | Tech studio in Douala",
-    "defaultDescription": "ZIIIILO, a tech studio in Douala: web and mobile app development, SaaS solutions, artificial intelligence and digital transformation for businesses."
+    "defaultTitle": "ZIIIILO | Software and app development in Douala, Cameroon",
+    "defaultDescription": "ZIIIILO, a technology company based in Douala, Cameroon: websites, mobile apps, custom software and digital transformation for businesses."
+  },
+  "seo": {
+    "accueil": {
+      "title": "ZIIIILO | Custom software development company in Cameroon",
+      "description": "ZIIIILO is a technology company in Douala, Cameroon. We design and build websites, mobile apps, custom business software and digital transformation projects."
+    },
+    "services": {
+      "title": "Software, web and mobile development services | ZIIIILO",
+      "description": "Websites, mobile apps, custom software, automation, design and maintenance: ZIIIILO’s services for businesses, delivered from Douala, Cameroon."
+    },
+    "service-sites-web": {
+      "title": "Website and web platform development in Cameroon | ZIIIILO",
+      "description": "Fast, clear websites and web platforms that are easy to evolve, designed to present your business and generate enquiries. ZIIIILO, Douala."
+    },
+    "service-applications-mobiles": {
+      "title": "Android and iOS mobile app development in Cameroon | ZIIIILO",
+      "description": "Smooth, reliable apps to stay close to your customers and equip your field teams. Designed and built by ZIIIILO in Douala, Cameroon."
+    },
+    "service-logiciels-sur-mesure": {
+      "title": "Custom software development in Cameroon | ZIIIILO",
+      "description": "Business software, ERP, CRM and dashboards built around your processes to centralise your data. Custom development by ZIIIILO in Douala, Cameroon."
+    },
+    "service-transformation-digitale": {
+      "title": "Digital transformation for businesses in Cameroon | ZIIIILO",
+      "description": "Support to modernise your organisation step by step, with clear priorities and engaged teams. ZIIIILO, Douala, Cameroon."
+    },
+    "service-ui-ux-design": {
+      "title": "UI/UX design and app prototyping | ZIIIILO",
+      "description": "Clear, pleasant interfaces designed with your users and validated before development. ZIIIILO, Douala, Cameroon."
+    },
+    "service-automatisation-integration": {
+      "title": "Process automation and tool integration | ZIIIILO",
+      "description": "Automate repetitive tasks and connect your tools so your teams can focus on what matters. ZIIIILO, Douala, Cameroon."
+    },
+    "service-conseil-architecture": {
+      "title": "Technical consulting and software architecture | ZIIIILO",
+      "description": "A technical eye to secure your choices, design a solid architecture and support your teams. ZIIIILO, Douala, Cameroon."
+    },
+    "service-maintenance-evolution": {
+      "title": "Application maintenance and modernisation | ZIIIILO",
+      "description": "Maintain, secure and evolve your applications so they stay reliable and fit your business. ZIIIILO, Douala, Cameroon."
+    },
+    "realisations": {
+      "title": "Our work: web, mobile and business software | ZIIIILO",
+      "description": "Case studies of projects designed by ZIIIILO: in-house products, business solutions (traceability, B2B prospecting, HR time tracking), websites and mobile apps."
+    },
+    "etude-cocoatrack": {
+      "title": "CocoaTrack, cocoa traceability software | ZIIIILO",
+      "description": "STE-SCPB’s in-house business platform: farmers, plots, purchases with OCR, satellite analysis, factory module and lot passport, from plot to finished product."
+    },
+    "contact": {
+      "title": "Contact us and request a quote | ZIIIILO, Cameroon",
+      "description": "Tell us about your website, mobile app, custom software or digital transformation project. ZIIIILO, Bonamoussadi, Douala, Cameroon: +237 695 607 089."
+    },
+    "a-propos": {
+      "title": "About ZIIIILO, a technology company in Douala, Cameroon",
+      "description": "ZIIIILO SARL, a technology company based in Douala, Cameroon: our story, our mission, our values and how we design digital solutions."
+    },
+    "faq": {
+      "title": "FAQ: starting a web, mobile or software project | ZIIIILO",
+      "description": "Starting a project, development steps, quotes, custom solutions and support after launch: answers from ZIIIILO, a software company in Douala, Cameroon."
+    }
   },
   "og": {
     "tagline": "Apps · SaaS · AI · Digital transformation",
@@ -14,7 +76,18 @@
     "loading": "Loading",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "externalLink": "(opens in a new tab)"
+    "externalLink": "(opens in a new tab)",
+    "mainNav": "Main navigation",
+    "footerNav": "Site map",
+    "legalNav": "Legal information",
+    "breadcrumb": "Breadcrumb",
+    "backToTop": "Back to top",
+    "call": "Call ZIIIILO",
+    "close": "Close",
+    "home": "ZIIIILO, home",
+    "readingProgress": "Reading progress",
+    "newTab": "(opens in a new tab)",
+    "socialNav": "Social networks"
   },
   "nav": {
     "home": "Home",
@@ -28,7 +101,9 @@
     "languages": {
       "fr": "Français",
       "en": "English"
-    }
+    },
+    "contactDirect": "Direct contact",
+    "language": "Language"
   },
   "footer": {
     "columns": {
@@ -64,15 +139,2717 @@
       "instagram": "Instagram"
     },
     "legal": {
-      "notice": "Legal notice",
-      "privacy": "Privacy policy",
+      "notice": "Legal notice (FR)",
+      "privacy": "Privacy policy (FR)",
       "cookieSettings": "Cookie settings",
-      "cookiePolicy": "Cookie policy",
-      "terms": "Terms of use"
+      "cookiePolicy": "Cookie policy (FR)",
+      "terms": "Terms of use (FR)"
+    },
+    "tagline": "ZIIIILO designs digital solutions and technology products that help organisations transform and grow.",
+    "seeAllServices": "See all services",
+    "copyright": "© 2026 ZIIIILO SARL. All rights reserved.",
+    "mobileCompany": {
+      "solutions": "Solutions",
+      "realisations": "Work",
+      "about": "About",
+      "faq": "FAQ",
+      "contact": "Contact"
     }
   },
   "dev": {
     "placeholderTitle": "Step 1: foundations in place",
     "placeholderText": "Components and pages come in the next steps."
+  },
+  "cta": {
+    "title": "Your next big idea deserves a solution that lives up to it.",
+    "description": "Tell us about your project: we help you clarify it, scope it and bring it to life.",
+    "primary": "Let’s discuss your project",
+    "secondary": "See our services"
+  },
+  "cookies": {
+    "bannerTitle": "Cookie settings",
+    "bannerText": "We use cookies that are necessary for the site to work and, with your consent, audience measurement cookies to improve our content. You can change your mind at any time via “Cookie settings” at the bottom of the page.",
+    "policyLink": "Cookie policy (in French)",
+    "customize": "Customise",
+    "rejectAll": "Reject all",
+    "acceptAll": "Accept all",
+    "prefsTitle": "Cookie preferences",
+    "prefsText": "Choose the cookies you accept. You can change this choice at any time from “Cookie settings” at the bottom of the page.",
+    "necessaryTitle": "Necessary cookies",
+    "necessaryText": "Essential for the site to work (security, remembering your choices). Always active.",
+    "analyticsTitle": "Audience measurement",
+    "analyticsText": "Help us understand how the site is used in order to improve it. Tool used: {tool}.",
+    "toConfigure": "to be configured",
+    "save": "Save my choices",
+    "privacyLink": "Privacy policy (in French)"
+  },
+  "splash": {
+    "label": "Loading the site",
+    "init": "Initialising…",
+    "fonts": "Loading fonts…",
+    "images": "Loading images…",
+    "interface": "Preparing the interface…",
+    "welcome": "Welcome to ZIIIILO"
+  },
+  "home": {
+    "hero": {
+      "badge": "Digital transformation · Digital products",
+      "badgeShort": "Digital transformation · Products",
+      "title": "We imagine and build the digital solutions of tomorrow.",
+      "subtitle": "From Douala, Cameroon, ZIIIILO supports businesses in their digital transformation and builds websites, mobile apps and custom software that turn ideas into concrete solutions.",
+      "primary": "Let’s talk about your project",
+      "secondary": "Discover our solutions",
+      "markers": {
+        "web": "Web & mobile",
+        "software": "Custom software",
+        "saas": "SaaS products"
+      },
+      "scroll": "Scroll",
+      "techLabel": "Technologies used in our projects",
+      "visual": {
+        "platform": "Platform",
+        "online": "Online",
+        "web": "Web",
+        "mobile": "Mobile",
+        "data": "Data",
+        "book": "Book",
+        "api": "APIs & integrations",
+        "cloud": "Cloud",
+        "ai": "AI, where relevant"
+      }
+    },
+    "presentation": {
+      "eyebrow": "Who we are",
+      "title": "Technology that serves your ambitions.",
+      "p1": "ZIIIILO is a technology start-up specialising in digital transformation, digital product design and application development. Our ambition: make technology accessible, useful and effective for businesses, organisations and individuals.",
+      "p2": "We run two complementary activities: supporting our clients in their technology projects, and building our own digital products.",
+      "p2Short": "We run two complementary activities: supporting our clients and building our own digital products.",
+      "more": "Learn more about ZIIIILO",
+      "services": {
+        "title": "Services & digital support",
+        "titleShort": "Services & support",
+        "text": "We design and build your websites, apps and software, from the idea to deployment, and over time.",
+        "textShort": "Websites, apps and software: from idea to deployment.",
+        "link": "See our services"
+      },
+      "products": {
+        "title": "Our own technology products",
+        "titleShort": "Our technology products",
+        "text": "We create SaaS platforms and applications that meet concrete needs, starting with FleetRent.",
+        "textShort": "SaaS platforms for concrete needs, such as FleetRent.",
+        "link": "See our solutions"
+      }
+    },
+    "expertises": {
+      "eyebrow": "Our expertise",
+      "title": "End-to-end skills to deliver your digital projects",
+      "titleShort": "End-to-end skills for your digital projects",
+      "description": "From design to production, we cover every step with the same standard of quality.",
+      "linkLabel": "Learn more",
+      "all": "See all our services",
+      "items": {
+        "sites-web": {
+          "title": "Web development",
+          "titleShort": "Web development",
+          "text": "Professional websites and web platforms that are fast, secure and designed for your users.",
+          "short": "Websites and web platforms"
+        },
+        "applications-mobiles": {
+          "title": "Mobile apps",
+          "titleShort": "Mobile apps",
+          "text": "Smooth Android and iOS apps, designed for the everyday use of your customers and your teams.",
+          "short": "Android and iOS"
+        },
+        "logiciels-sur-mesure": {
+          "title": "Custom software and solutions",
+          "titleShort": "Custom software",
+          "text": "ERP, CRM, internal platforms: tools tailored to your business processes.",
+          "short": "ERP, CRM, internal tools"
+        },
+        "transformation-digitale": {
+          "title": "Digital transformation",
+          "titleShort": "Digital transformation",
+          "text": "Step-by-step support to modernise your organisation and your ways of working.",
+          "short": "Assessment and roadmap"
+        },
+        "ui-ux-design": {
+          "title": "UI/UX Design",
+          "titleShort": "UI/UX Design",
+          "text": "Clear, pleasant interfaces, prototyped and tested before development.",
+          "short": "Mock-ups and prototypes"
+        },
+        "automatisation-integration": {
+          "title": "Automation and integration",
+          "titleShort": "Automation & integration",
+          "text": "Automation of repetitive tasks and connection of your tools through APIs and cloud services.",
+          "short": "APIs, cloud, AI where relevant"
+        }
+      }
+    },
+    "realisations": {
+      "eyebrow": "Our work",
+      "title": "ZIIIILO products and business solutions",
+      "description": "Two products developed by ZIIIILO and nine client projects. Four projects are highlighted; the full set is presented in the portfolio.",
+      "featured": "Four highlighted projects",
+      "others": "Other projects",
+      "note": "Concept mock-ups and illustrative data, except STE-SCPB, Golden Beans SA, Agora Film Invest and the Ninety One Foot Academy website (real screenshots). MatchLab and CocoaTrack screens: mock-ups with fictitious data. SCPB Commercial status to be confirmed.",
+      "all": "See all {count} projects"
+    },
+    "why": {
+      "eyebrow": "Why choose ZIIIILO",
+      "title": "A demanding approach, focused on your real needs",
+      "description": "We combine listening, product vision and technical rigour to deliver useful, lasting and scalable solutions.",
+      "items": {
+        "besoins": {
+          "title": "Driven by real needs",
+          "text": "We start from your uses, your constraints and your goals, not from a fashionable technology."
+        },
+        "mesure": {
+          "title": "Tailor-made solutions",
+          "text": "Each solution is designed for your context, with no imposed template and no unnecessary features."
+        },
+        "vision": {
+          "title": "Long-term product vision",
+          "text": "We think of each project as a product meant to live, evolve and grow with you."
+        },
+        "technologies": {
+          "title": "The right technologies",
+          "text": "Proven technologies, chosen according to your project, your budget and your teams."
+        },
+        "collaboration": {
+          "title": "Collaboration and support",
+          "text": "Regular exchanges, clear milestones and follow-up after go-live."
+        },
+        "evolutive": {
+          "title": "Designed to evolve",
+          "text": "Architectures designed to welcome new features without rebuilding everything."
+        }
+      }
+    },
+    "method": {
+      "eyebrow": "Our method",
+      "title": "A clear path, in five steps",
+      "description": "A structured approach to move forward with you, reduce risk and deliver a solution that really works.",
+      "steps": {
+        "01": {
+          "title": "Discovery and needs analysis",
+          "text": "Workshops and discussions to understand your challenges, your users and what already exists."
+        },
+        "02": {
+          "title": "Strategy and scoping",
+          "text": "Scope, priorities, schedule and technical architecture defined together."
+        },
+        "03": {
+          "title": "Design and prototyping",
+          "text": "User journeys, mock-ups and an interactive prototype validated with you before coding."
+        },
+        "04": {
+          "title": "Development and testing",
+          "text": "Iterative development, regular testing and shared progress updates."
+        },
+        "05": {
+          "title": "Deployment and evolution",
+          "text": "Supported go-live, follow-up, maintenance and new improvements."
+        }
+      }
+    }
+  },
+  "portfolio": {
+    "statuts": {
+      "en-developpement": "In development",
+      "a-confirmer": "Status to be confirmed",
+      "disponible": "Available",
+      "en-ligne": "Live",
+      "pilote-en-preparation": "Pilot in preparation",
+      "en-production": "In production",
+      "livree-modules-en-evolution": "Platform delivered",
+      "solution-metier-interne": "In-house use"
+    },
+    "cta": {
+      "decouvrirRealisation": "Discover the project",
+      "decouvrirProjet": "Discover the project",
+      "voirProjet": "View the project",
+      "visiterSite": "Visit the website",
+      "voirRealisation": "View the project"
+    },
+    "items": {
+      "fleetrent": {
+        "typeBadge": "ZIIIILO product",
+        "domains": "MobilityTech · SaaS",
+        "description": "The digital ecosystem for vehicle rental: a SaaS platform for agencies, websites and a booking marketplace.",
+        "cta": "decouvrirRealisation",
+        "imageAlt": "Concept mock-ups of FleetRent: agency dashboard and mobile booking app (fictitious data)."
+      },
+      "cocoatrack": {
+        "typeBadge": "Business solution",
+        "extraBadge": "Concept mock-ups",
+        "domains": "AgriTech · GeoTech · Traceability · Satellite intelligence",
+        "description": "An integrated platform for cocoa traceability, plot mapping, satellite analysis and the management of agricultural and industrial operations.",
+        "cta": "decouvrirProjet",
+        "imageAlt": "Concept mock-ups of CocoaTrack: dashboard and satellite monitoring (fictitious data)."
+      },
+      "ste-scpb": {
+        "typeBadge": "International corporate website",
+        "domains": "Web Development · B2B · International",
+        "description": "Design of a multilingual, immersive and conversion-focused corporate web platform for an international agricultural exporter.",
+        "cta": "voirProjet",
+        "imageAlt": "Real screenshots of the ste-scpb.com website: home page and Cocoa product sheet."
+      },
+      "ninety-one-foot-academy": {
+        "typeBadge": "SportsTech · Web & Mobile",
+        "domains": "SportsTech · Web & Mobile · Sports Analytics",
+        "description": "A digital ecosystem for a football academy, bringing together a bilingual website, club management, performance analysis and a mobile app.",
+        "cta": "decouvrirProjet",
+        "imageAlt": "Real screenshot of the Ninety One Foot Academy website (blurred photos) and concept mock-up of MatchLab (fictitious data)."
+      },
+      "doccloud": {
+        "domains": "ZIIIILO product · CivicTech",
+        "short": "Reporting, searching for and returning lost official documents."
+      },
+      "scpb-commercial": {
+        "domains": "Business solution · SalesTech · AI",
+        "short": "AI-assisted B2B sales prospecting."
+      },
+      "staftrack": {
+        "domains": "Business solution · HR",
+        "short": "Employee time tracking via WhatsApp with an HR dashboard."
+      },
+      "previsions-cacao-robusta": {
+        "domains": "Data Science · AgriTech",
+        "short": "Market intelligence and price forecasts for cocoa and robusta."
+      },
+      "scpb-survey": {
+        "domains": "Mobile app · AgriTech",
+        "short": "Field data collection on Android, offline then synchronised."
+      },
+      "golden-beans": {
+        "domains": "Website · B2B export",
+        "short": "Bilingual web platform for cocoa and coffee exports."
+      },
+      "agora-film-invest": {
+        "domains": "Website · CreativeTech",
+        "short": "Redesign of a film producer’s showcase website."
+      }
+    }
+  },
+  "services": {
+    "meta": {
+      "title": "Services",
+      "description": "Websites, apps, software, automation: we design useful, lasting solutions adapted to your business and your users."
+    },
+    "header": {
+      "eyebrow": "Our services",
+      "title": "End-to-end digital services, from idea to production",
+      "lead": "Websites, apps, software, automation: we design useful, lasting solutions adapted to your business and your users.",
+      "leadShort": "Websites, apps, software, automation: useful, lasting solutions adapted to your business.",
+      "primary": "Request a quote",
+      "secondary": "Discover our method"
+    },
+    "nav": {
+      "label": "Quick access to services"
+    },
+    "listTitle": "Our services",
+    "hint": "Tap a service to show the details.",
+    "labels": {
+      "number": "Service {number}",
+      "need": "The need",
+      "deliver": "What we build",
+      "benefits": "Your benefits",
+      "quote": "Request a quote",
+      "detail": "See the service details",
+      "example": "Example project",
+      "skills": "Skills involved:",
+      "seeRealisation": "View the project"
+    },
+    "items": {
+      "sites-web": {
+        "title": "Websites & web platforms",
+        "chip": "Websites",
+        "chipShort": "Websites",
+        "need": "Your online presence no longer reflects your business, loads slowly or does not generate enquiries.",
+        "deliver": [
+          "Corporate and showcase websites",
+          "Web platforms and customer portals",
+          "Redesign, performance and search engine optimisation"
+        ],
+        "benefits": [
+          "A professional, consistent image",
+          "A fast, secure website that is easy to evolve",
+          "More qualified enquiries"
+        ]
+      },
+      "applications-mobiles": {
+        "title": "Android & iOS mobile apps",
+        "chip": "Android mobile apps",
+        "chipShort": "Mobile apps",
+        "need": "Your customers or your teams need to access your services anywhere, simply, from their phone.",
+        "deliver": [
+          "Android and iOS customer apps",
+          "Business apps for field teams",
+          "App store publication and follow-up"
+        ],
+        "benefits": [
+          "A smooth, engaging experience",
+          "A direct link with your users",
+          "Measurable usage to make better decisions"
+        ]
+      },
+      "logiciels-sur-mesure": {
+        "title": "Custom software & business management solutions",
+        "chip": "Software",
+        "chipShort": "Custom software",
+        "need": "Your processes rely on scattered files or tools that do not match the way you work.",
+        "deliver": [
+          "Web applications and business software",
+          "ERP, CRM and internal platforms",
+          "Dashboards and management tools"
+        ],
+        "benefits": ["Tools adapted to your processes", "Centralised, reliable data", "Time saved every day"]
+      },
+      "transformation-digitale": {
+        "title": "Digital transformation",
+        "chip": "Digital transformation",
+        "chipShort": "Digital transformation",
+        "need": "You want to modernise your organisation without knowing where to start or what to prioritise.",
+        "deliver": [
+          "Assessment of existing tools and practices",
+          "Prioritised digital roadmap",
+          "Change management support for your teams"
+        ],
+        "benefits": [
+          "A clear vision and shared priorities",
+          "Better-targeted investments",
+          "Teams on board with the project"
+        ]
+      },
+      "ui-ux-design": {
+        "title": "UI/UX Design & prototyping",
+        "chip": "UI/UX Design",
+        "chipShort": "UI/UX Design",
+        "need": "Your product is hard to get to grips with, or you want to validate an idea before investing in development.",
+        "deliver": [
+          "User research and journeys",
+          "Mock-ups, design system and interactive prototypes",
+          "Usability testing and iterations"
+        ],
+        "benefits": [
+          "Clear, pleasant interfaces",
+          "Decisions validated before development",
+          "Fewer back-and-forths, more efficiency"
+        ]
+      },
+      "automatisation-integration": {
+        "title": "Automation & integration",
+        "chip": "Automation",
+        "chipShort": "Automation",
+        "need": "Repetitive tasks take up your teams’ time and your tools do not talk to each other.",
+        "deliver": [
+          "Business process automation",
+          "API and cloud service integration",
+          "Data pipelines and scheduled jobs"
+        ],
+        "benefits": [
+          "Less manual entry and fewer errors",
+          "Connected tools",
+          "Teams refocused on what matters"
+        ]
+      },
+      "conseil-architecture": {
+        "title": "Consulting, architecture & technical support",
+        "chip": "Consulting & architecture",
+        "chipShort": "Consulting & architecture",
+        "need": "You have structuring technical choices to make and want an experienced eye to secure them.",
+        "deliver": [
+          "Technology consulting and solution selection",
+          "Software and cloud architecture",
+          "Support for your technical teams"
+        ],
+        "benefits": ["Informed decisions", "A solid, scalable architecture", "Technical risks under control"]
+      },
+      "maintenance-evolution": {
+        "title": "Maintenance, evolution & modernisation",
+        "chip": "Maintenance",
+        "chipShort": "Maintenance",
+        "need": "Your application is ageing, piling up fixes or no longer keeping pace with your business.",
+        "deliver": [
+          "Corrective and evolutive maintenance",
+          "Updates and security",
+          "Modernisation of existing applications"
+        ],
+        "benefits": [
+          "A product that stays reliable over time",
+          "Improvements at the pace of your needs",
+          "Technical debt under control"
+        ]
+      },
+      "data-science-ia": {
+        "title": "Data Science & Artificial intelligence",
+        "chip": "Data Science & AI",
+        "chipShort": "Data Science & AI",
+        "need": "You have plenty of data, but it is hard to turn into reliable indicators and decision support.",
+        "deliver": [
+          "Data analysis and predictive models",
+          "Decision support systems",
+          "Model evaluation before use"
+        ],
+        "benefits": [
+          "Better-informed decisions",
+          "Evaluated results, not promises",
+          "A transparent, traceable approach"
+        ]
+      },
+      "tableaux-de-bord-bi": {
+        "title": "Dashboards & Business Intelligence",
+        "chip": "Dashboards & BI",
+        "chipShort": "Dashboards & BI",
+        "need": "Your indicators are scattered across several files and tools, and tracking them takes time.",
+        "deliver": [
+          "Data visualisation interfaces",
+          "Business KPI tracking",
+          "Dashboards connected to your sources"
+        ],
+        "benefits": [
+          "A centralised view of your business",
+          "Up-to-date, shared indicators",
+          "Less manual consolidation"
+        ]
+      }
+    },
+    "examples": {
+      "ste-scpb": {
+        "title": "STE-SCPB: international corporate website",
+        "text": "Corporate website in French, English and Russian for an agricultural exporter: product catalogue, export quote request, EUDR pages and content managed independently.",
+        "chips": [
+          "Advanced web development",
+          "Immersive digital experiences",
+          "Multilingual websites",
+          "Sales digitalisation",
+          "Independent content management",
+          "Performance and SEO"
+        ],
+        "skills": "advanced web development · immersive digital experiences · multilingual websites · sales digitalisation · independent content management · performance and SEO.",
+        "imageAlt": "Real screenshot of the STE-SCPB website home page"
+      },
+      "ninety-one-foot-academy": {
+        "title": "Ninety One Foot Academy: web and mobile ecosystem",
+        "text": "N91 MatchLab on the web and as a V1 mobile app (React Native, Expo): squad, position-based evaluations, tactical board, offline match entry and PDF reports.",
+        "chips": [
+          "iOS and Android mobile apps",
+          "Offline mode and synchronisation",
+          "Custom business applications",
+          "Data and visualisation",
+          "Role-based access",
+          "PDF, Excel and CSV exports"
+        ],
+        "skills": "iOS and Android mobile apps, offline mode, business applications, data, role-based access, exports.",
+        "imageAlt": "Real screenshot of the Ninety One Foot Academy website home page"
+      },
+      "cocoatrack": {
+        "title": "CocoaTrack: cocoa traceability platform",
+        "text": "In-house business solution built for STE-SCPB: farmer registry, plot mapping, purchases with OCR reading, satellite analysis, factory module and lot passport.",
+        "textShort": "In-house business solution for STE-SCPB: farmers, plots, purchases and OCR, satellite analysis, factory module and lot passport.",
+        "chips": [
+          "Business software",
+          "Geospatial systems",
+          "Document automation",
+          "Data Engineering",
+          "Field applications",
+          "Industrial solutions"
+        ],
+        "skills": "business software, geospatial systems, document automation, data engineering, field applications, industrial solutions.",
+        "imageAlt": "Concept mock-up of the CocoaTrack dashboard, fictitious data",
+        "caption": "Concept mock-up: fictitious data"
+      },
+      "agora-film-invest": {
+        "title": "Agora Film Invest: redesign of a film showcase website",
+        "text": "Redesign of a one-page website for an audiovisual production company: harmonised colours, headings, buttons, mobile menu, accessibility, optimised images, favicon and sharing image.",
+        "chips": [
+          "Digital art direction",
+          "UI/UX Design",
+          "Responsive design and mobile menu",
+          "Accessibility",
+          "Image performance",
+          "SEO and sharing image"
+        ],
+        "skills": "art direction, UI/UX, responsive design, accessibility, performance, SEO.",
+        "imageAlt": "Real screenshot of the Agora Film Invest website home page"
+      },
+      "golden-beans": {
+        "title": "Golden Beans SA: bilingual B2B web platform",
+        "text": "Automated market watch: n8n triggers the collection, OpenAI assists the writing, checks detect duplicates, Sanity publishes and Resend sends the newsletter.",
+        "chips": [
+          "AI automation",
+          "CMS integration",
+          "Multilingual platforms",
+          "Conversion journeys",
+          "Mapping and data",
+          "SEO and performance"
+        ],
+        "skills": "AI automation, CMS integration, multilingual platforms, conversion journeys, mapping, SEO.",
+        "imageAlt": "Real screenshot of the Golden Beans SA website home page"
+      }
+    },
+    "cta": {
+      "title": "A project in mind? Let’s talk.",
+      "description": "Tell us what you need: we will get back to you to discuss it and suggest a suitable approach.",
+      "descriptionShort": "Tell us what you need: we will get back to you to discuss it.",
+      "primary": "Let’s discuss your project",
+      "secondary": "See our services"
+    }
+  },
+  "serviceDetail": {
+    "crumbHome": "Home",
+    "crumbServices": "Services",
+    "breadcrumbLabel": "Breadcrumb",
+    "eyebrow": "Service",
+    "quote": "Request a quote",
+    "talk": "Let’s talk about your project",
+    "needsEyebrow": "The need",
+    "needsTitle": "The situations in which we help",
+    "deliverEyebrow": "What we build",
+    "benefitsEyebrow": "Your benefits",
+    "methodEyebrow": "Our approach",
+    "methodTitle": "Five steps to move forward with confidence",
+    "relatedEyebrow": "Our work",
+    "relatedTitle": "Projects that illustrate this service",
+    "relatedLink": "View the project",
+    "relatedAll": "See all our work",
+    "faqEyebrow": "Frequently asked questions",
+    "faqTitle": "Your questions about this service",
+    "ctaDescription": "Describe your project: we will get back to you for a first discussion and a tailored proposal.",
+    "ctaPrimary": "Let’s discuss your project",
+    "ctaSecondary": "See our services",
+    "items": {
+      "sites-web": {
+        "crumb": "Websites",
+        "title": "Websites & web platforms",
+        "lead": "Fast, clear websites and web platforms that are easy to evolve, designed to present your business and generate enquiries.",
+        "needsDescription": "A website must serve a specific goal: inform, convince, sell or simplify a service. Here are the most common cases.",
+        "needs": [
+          {
+            "title": "Modernise your online presence",
+            "text": "Your current website no longer reflects your business or is not mobile-friendly."
+          },
+          {
+            "title": "Offer a service online",
+            "text": "Customer area, appointment booking, catalogue or portal: a service available at any time."
+          },
+          {
+            "title": "Launch a new activity",
+            "text": "Present an offer, a product or an event with a website that goes live quickly."
+          }
+        ],
+        "deliverTitle": "From showcase website to web platform",
+        "deliverDescription": "We handle design, development and go-live.",
+        "deliver": [
+          {
+            "title": "UX/UI design",
+            "text": "Site structure, mock-ups and prototype."
+          },
+          {
+            "title": "Development",
+            "text": "Showcase websites, platforms and customer portals."
+          },
+          {
+            "title": "Content and SEO",
+            "text": "Structure, performance and SEO best practices."
+          },
+          {
+            "title": "Go-live and follow-up",
+            "text": "Hosting, security and improvements."
+          }
+        ],
+        "benefitsTitle": "A website that works for your business",
+        "benefitsDescription": "A useful website is measured by what it brings: credibility, contacts and time saved.",
+        "benefits": [
+          "A professional, consistent image",
+          "A fast, secure, mobile-friendly website",
+          "Content that is easy to update",
+          "A foundation ready for new features"
+        ],
+        "steps": [
+          {
+            "title": "Discovery",
+            "text": "Understand your business and your visitors."
+          },
+          {
+            "title": "Scoping",
+            "text": "Site structure, content and schedule."
+          },
+          {
+            "title": "Design",
+            "text": "Mock-ups and prototype validated together."
+          },
+          {
+            "title": "Development",
+            "text": "Build, testing and acceptance."
+          },
+          {
+            "title": "Go-live",
+            "text": "Publication, follow-up and improvements."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Will I be able to edit the website content myself?",
+            "answer": "Yes, if you wish. We set up a suitable administration interface and show you how to use it."
+          },
+          {
+            "question": "Can you take over an existing website?",
+            "answer": "Yes. We first analyse what exists, then propose a redesign or targeted improvements."
+          },
+          {
+            "question": "Will the website work on phones?",
+            "answer": "Yes. Every page is designed to display properly on mobile, tablet and desktop."
+          }
+        ],
+        "ctaTitle": "Let’s talk about your website."
+      },
+      "applications-mobiles": {
+        "crumb": "Mobile apps",
+        "title": "Android & iOS mobile apps",
+        "lead": "Smooth, reliable apps to stay close to your customers and equip your field teams.",
+        "needsDescription": "A mobile app is only useful if it meets a specific need. Here are the most common cases.",
+        "needs": [
+          {
+            "title": "Stay close to your customers",
+            "text": "Offer a service available at any time: booking, tracking, payment, notifications."
+          },
+          {
+            "title": "Equip your field teams",
+            "text": "Replace paper forms with a simple app that works on the move."
+          },
+          {
+            "title": "Launch a new service",
+            "text": "Turn an idea into an app and test it quickly with real users."
+          }
+        ],
+        "deliverTitle": "From prototype to app store release",
+        "deliverDescription": "We handle the entire life cycle of your app.",
+        "deliver": [
+          {
+            "title": "UX/UI design",
+            "text": "User journeys, mock-ups and a testable prototype."
+          },
+          {
+            "title": "Development",
+            "text": "Android and iOS apps, back office and APIs."
+          },
+          {
+            "title": "Publication",
+            "text": "App store release and version follow-up."
+          },
+          {
+            "title": "Maintenance",
+            "text": "Updates, security and improvements."
+          }
+        ],
+        "benefitsTitle": "A useful, adopted and lasting app",
+        "benefitsDescription": "Our goal is not just to deliver an app, but a tool your users enjoy using.",
+        "benefits": [
+          "A smooth experience, designed for real use",
+          "A solid technical foundation, ready to evolve",
+          "Support from design to maintenance",
+          "Technology choices that fit your budget"
+        ],
+        "steps": [
+          {
+            "title": "Discovery",
+            "text": "Understand your users and your goals."
+          },
+          {
+            "title": "Scoping",
+            "text": "Priority features and schedule."
+          },
+          {
+            "title": "Design",
+            "text": "Mock-ups and interactive prototype."
+          },
+          {
+            "title": "Development",
+            "text": "Iterations, testing and acceptance."
+          },
+          {
+            "title": "Publication",
+            "text": "Release and improvements."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Should we develop for Android and iOS at the same time?",
+            "answer": "It depends on your users and your budget. We help you choose the most suitable approach during scoping."
+          },
+          {
+            "question": "Can you take over an existing app?",
+            "answer": "Yes. We start with an audit of what exists to propose improvements or a gradual modernisation."
+          },
+          {
+            "question": "Who publishes the app on the stores?",
+            "answer": "We can support you with publication and version follow-up on the app stores."
+          }
+        ],
+        "ctaTitle": "Let’s talk about your app."
+      },
+      "logiciels-sur-mesure": {
+        "crumb": "Custom software",
+        "title": "Custom software & business management solutions",
+        "lead": "Management tools built around your processes to centralise your data and simplify your teams’ work.",
+        "needsDescription": "Custom software makes sense when existing tools no longer match the way you work.",
+        "needs": [
+          {
+            "title": "Move away from scattered files",
+            "text": "Bring together data spread across spreadsheets and messaging apps."
+          },
+          {
+            "title": "Fit the tool to your processes",
+            "text": "Software that follows your organisation, rather than the other way round."
+          },
+          {
+            "title": "Steer your business",
+            "text": "Reliable indicators to make decisions faster."
+          }
+        ],
+        "deliverTitle": "Tools designed for your teams’ daily work",
+        "deliverDescription": "We design, build and evolve your management solutions.",
+        "deliver": [
+          {
+            "title": "Business software",
+            "text": "Web applications adapted to your processes."
+          },
+          {
+            "title": "ERP and CRM",
+            "text": "Sales, stock, customer and operations management."
+          },
+          {
+            "title": "Dashboards",
+            "text": "Indicators and reports to steer your business."
+          },
+          {
+            "title": "Integrations",
+            "text": "Connection with your existing tools."
+          }
+        ],
+        "benefitsTitle": "The right tools, reliable data",
+        "benefitsDescription": "The goal: a tool your teams adopt and that saves them time.",
+        "benefits": [
+          "Tools adapted to your processes",
+          "Centralised, reliable data",
+          "Fewer repetitive tasks every day",
+          "A solution that evolves with your organisation"
+        ],
+        "steps": [
+          {
+            "title": "Discovery",
+            "text": "Analyse your processes and your needs."
+          },
+          {
+            "title": "Scoping",
+            "text": "Priority features and schedule."
+          },
+          {
+            "title": "Design",
+            "text": "Screens and journeys validated with users."
+          },
+          {
+            "title": "Development",
+            "text": "Iterations, testing and acceptance."
+          },
+          {
+            "title": "Deployment",
+            "text": "Roll-out, onboarding and improvements."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Can you import our existing data?",
+            "answer": "Yes. We study your current files and tools to plan a suitable data migration."
+          },
+          {
+            "question": "Will the software be able to evolve?",
+            "answer": "Yes. The architecture is designed to add new features as your needs grow."
+          },
+          {
+            "question": "Do our teams need training?",
+            "answer": "We plan a supported onboarding to make the tool easier to adopt."
+          }
+        ],
+        "ctaTitle": "Let’s talk about your management tool."
+      },
+      "transformation-digitale": {
+        "crumb": "Digital transformation",
+        "title": "Digital transformation",
+        "lead": "Support to modernise your organisation step by step, with clear priorities and engaged teams.",
+        "needsDescription": "Digital transformation starts with a simple question: where do we start? Here are the most common situations.",
+        "needs": [
+          {
+            "title": "Take stock of what exists",
+            "text": "Understand your tools, your practices and your bottlenecks."
+          },
+          {
+            "title": "Set priorities",
+            "text": "Choose the initiatives that bring the most value."
+          },
+          {
+            "title": "Bring your teams on board",
+            "text": "Support the change so that new tools are adopted."
+          }
+        ],
+        "deliverTitle": "End-to-end support",
+        "deliverDescription": "From assessment to implementation, we move forward with you.",
+        "deliver": [
+          {
+            "title": "Assessment",
+            "text": "Analysis of processes, tools and practices."
+          },
+          {
+            "title": "Roadmap",
+            "text": "Prioritised initiatives and a realistic schedule."
+          },
+          {
+            "title": "Implementation",
+            "text": "Selection, deployment or development of solutions."
+          },
+          {
+            "title": "Support",
+            "text": "Onboarding and team follow-up."
+          }
+        ],
+        "benefitsTitle": "A controlled modernisation",
+        "benefitsDescription": "Moving step by step limits risk and makes results measurable.",
+        "benefits": [
+          "A clear vision and shared priorities",
+          "Better-targeted investments",
+          "Teams on board with the project",
+          "Tools that talk to each other"
+        ],
+        "steps": [
+          {
+            "title": "Listening",
+            "text": "Understand your organisation and your goals."
+          },
+          {
+            "title": "Assessment",
+            "text": "Analyse what exists and how it is used."
+          },
+          {
+            "title": "Roadmap",
+            "text": "Prioritise the initiatives."
+          },
+          {
+            "title": "Implementation",
+            "text": "Deploy the solutions step by step."
+          },
+          {
+            "title": "Follow-up",
+            "text": "Measure, adjust and support."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Where should a digital transformation start?",
+            "answer": "With an assessment of what exists: it identifies priorities before you invest."
+          },
+          {
+            "question": "Do we have to change everything at once?",
+            "answer": "No. We favour a gradual approach, one initiative at a time."
+          },
+          {
+            "question": "Do you work with our current tools?",
+            "answer": "Yes. We start from what exists and only replace a tool when it is useful."
+          }
+        ],
+        "ctaTitle": "Let’s talk about your digital transformation."
+      },
+      "ui-ux-design": {
+        "crumb": "UI/UX Design",
+        "title": "UI/UX Design & prototyping",
+        "lead": "Clear, pleasant interfaces, designed with your users and validated before development.",
+        "needsDescription": "Design comes in as soon as a product needs to be understood, used and enjoyed.",
+        "needs": [
+          {
+            "title": "Validate an idea",
+            "text": "Test a concept with a prototype before investing in development."
+          },
+          {
+            "title": "Simplify an existing product",
+            "text": "Make an application easier to get to grips with."
+          },
+          {
+            "title": "Harmonise your interfaces",
+            "text": "Create a consistent visual identity across all your screens."
+          }
+        ],
+        "deliverTitle": "From research to interactive prototype",
+        "deliverDescription": "We design user journeys and interfaces centred on real use.",
+        "deliver": [
+          {
+            "title": "User research",
+            "text": "Interviews, journeys and real needs."
+          },
+          {
+            "title": "Mock-ups",
+            "text": "Web and mobile screens, from wireframe to detailed design."
+          },
+          {
+            "title": "Prototypes",
+            "text": "Interactive journeys to test and present."
+          },
+          {
+            "title": "Design system",
+            "text": "Components and rules for consistent interfaces."
+          }
+        ],
+        "benefitsTitle": "Interfaces that make things easier",
+        "benefitsDescription": "Good design reduces errors, questions and back-and-forths.",
+        "benefits": [
+          "Clear, pleasant interfaces",
+          "Decisions validated before development",
+          "Fewer back-and-forths, more efficiency",
+          "Visual consistency across all your screens"
+        ],
+        "steps": [
+          {
+            "title": "Discovery",
+            "text": "Understand your users and their needs."
+          },
+          {
+            "title": "Journeys",
+            "text": "Organise screens and features."
+          },
+          {
+            "title": "Mock-ups",
+            "text": "Design the interfaces."
+          },
+          {
+            "title": "Prototype",
+            "text": "Test and adjust with users."
+          },
+          {
+            "title": "Handover",
+            "text": "Deliver mock-ups ready for development."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Can you work on an existing design?",
+            "answer": "Yes. We start from your current screens to improve or harmonise them."
+          },
+          {
+            "question": "What is a prototype for?",
+            "answer": "It lets you test a journey before development and avoid costly corrections."
+          },
+          {
+            "question": "Are the mock-ups ready for developers?",
+            "answer": "Yes. We deliver organised mock-ups, with the necessary components and rules."
+          }
+        ],
+        "ctaTitle": "Let’s talk about your interfaces."
+      },
+      "automatisation-integration": {
+        "crumb": "Automation",
+        "title": "Automation & integration",
+        "lead": "Automate repetitive tasks and connect your tools so your teams can focus on what matters.",
+        "needsDescription": "Automation is useful as soon as a task repeats itself or information has to be re-entered.",
+        "needs": [
+          {
+            "title": "Stop re-entering data",
+            "text": "Avoid copying the same information from one tool to another."
+          },
+          {
+            "title": "Connect your tools",
+            "text": "Make your software, forms and online services talk to each other."
+          },
+          {
+            "title": "Respond faster",
+            "text": "Trigger notifications, reminders and reports automatically."
+          }
+        ],
+        "deliverTitle": "Connected, automated processes",
+        "deliverDescription": "We identify the tasks to automate and set up reliable flows.",
+        "deliver": [
+          {
+            "title": "Process automation",
+            "text": "Approvals, reminders, document generation."
+          },
+          {
+            "title": "API integration",
+            "text": "Connections between your tools and third-party services."
+          },
+          {
+            "title": "Cloud services",
+            "text": "Online storage, synchronisation and processing."
+          },
+          {
+            "title": "Artificial intelligence",
+            "text": "When it is relevant to your need."
+          }
+        ],
+        "benefitsTitle": "Fewer manual tasks, more useful time",
+        "benefitsDescription": "Automated flows reduce errors and free up time for your teams.",
+        "benefits": [
+          "Less manual entry and fewer errors",
+          "Connected tools",
+          "Teams refocused on what matters",
+          "Monitored, traceable processes"
+        ],
+        "steps": [
+          {
+            "title": "Discovery",
+            "text": "Identify repetitive tasks."
+          },
+          {
+            "title": "Analysis",
+            "text": "Map tools and flows."
+          },
+          {
+            "title": "Design",
+            "text": "Define the priority automations."
+          },
+          {
+            "title": "Implementation",
+            "text": "Build, test and secure."
+          },
+          {
+            "title": "Follow-up",
+            "text": "Monitor and evolve the flows."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Which tasks can be automated?",
+            "answer": "Repetitive, well-defined tasks: data entry, reminders, notifications, reports or data transfers."
+          },
+          {
+            "question": "Is artificial intelligence necessary?",
+            "answer": "Not always. We only propose it when it brings a real benefit."
+          },
+          {
+            "question": "Can our current tools be connected?",
+            "answer": "Often, depending on each tool’s integration options. We check this during the analysis."
+          }
+        ],
+        "ctaTitle": "Let’s talk about your processes."
+      },
+      "conseil-architecture": {
+        "crumb": "Consulting & architecture",
+        "title": "Consulting, architecture & technical support",
+        "lead": "A technical eye to secure your choices, design a solid architecture and support your teams.",
+        "needsDescription": "Some technical decisions commit a project for a long time: it pays to prepare them.",
+        "needs": [
+          {
+            "title": "Choose a technology",
+            "text": "Compare the options before committing."
+          },
+          {
+            "title": "Design an architecture",
+            "text": "Prepare a solid foundation for a new product."
+          },
+          {
+            "title": "Strengthen your teams",
+            "text": "Provide occasional or regular technical support."
+          }
+        ],
+        "deliverTitle": "Tailored technical support",
+        "deliverDescription": "We step in before or during a project, depending on your needs.",
+        "deliver": [
+          {
+            "title": "Technology consulting",
+            "text": "Choice of solutions and technologies."
+          },
+          {
+            "title": "Architecture",
+            "text": "Software, data and cloud."
+          },
+          {
+            "title": "Technical review",
+            "text": "Analysis of what exists and recommendations."
+          },
+          {
+            "title": "Support",
+            "text": "Backing for your technical teams."
+          }
+        ],
+        "benefitsTitle": "Informed technical choices",
+        "benefitsDescription": "Making the right decisions at the right time avoids costly corrections.",
+        "benefits": [
+          "Informed decisions",
+          "A solid, scalable architecture",
+          "Technical risks under control",
+          "Teams supported in their choices"
+        ],
+        "steps": [
+          {
+            "title": "Listening",
+            "text": "Understand your context and your constraints."
+          },
+          {
+            "title": "Analysis",
+            "text": "Study what exists and the options."
+          },
+          {
+            "title": "Recommendations",
+            "text": "Propose well-argued choices."
+          },
+          {
+            "title": "Design",
+            "text": "Define the target architecture."
+          },
+          {
+            "title": "Support",
+            "text": "Follow the implementation."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Do you step in on projects already under way?",
+            "answer": "Yes. A technical review takes stock and proposes adjustments."
+          },
+          {
+            "question": "Do you work with our in-house teams?",
+            "answer": "Yes. We can support your teams without replacing them."
+          },
+          {
+            "question": "Do you offer one-off engagements?",
+            "answer": "Yes, depending on your need: an opinion on a specific decision or longer-term support."
+          }
+        ],
+        "ctaTitle": "Let’s talk about your technical choices."
+      },
+      "maintenance-evolution": {
+        "crumb": "Maintenance & evolution",
+        "title": "Maintenance, evolution & modernisation",
+        "lead": "Maintain, secure and evolve your applications so they stay reliable and fit your business.",
+        "needsDescription": "An application lives on after go-live: it must be monitored, fixed and improved.",
+        "needs": [
+          {
+            "title": "Ensure continuity",
+            "text": "Fix bugs and keep the service available."
+          },
+          {
+            "title": "Secure the application",
+            "text": "Apply updates and strengthen security."
+          },
+          {
+            "title": "Modernise what exists",
+            "text": "Evolve an application that has become hard to maintain."
+          }
+        ],
+        "deliverTitle": "Long-term follow-up",
+        "deliverDescription": "We take over your existing applications, including those built by another provider.",
+        "deliver": [
+          {
+            "title": "Corrective maintenance",
+            "text": "Diagnosis and bug fixing."
+          },
+          {
+            "title": "Updates and security",
+            "text": "Dependencies, patches and backups."
+          },
+          {
+            "title": "Improvements",
+            "text": "New features according to your needs."
+          },
+          {
+            "title": "Modernisation",
+            "text": "Technical overhaul of existing applications."
+          }
+        ],
+        "benefitsTitle": "An application that stays reliable",
+        "benefitsDescription": "Regular follow-up prevents outages and extends the life of your application.",
+        "benefits": [
+          "A product that stays reliable over time",
+          "Improvements at the pace of your needs",
+          "Technical debt under control",
+          "A contact who knows your application"
+        ],
+        "steps": [
+          {
+            "title": "Audit",
+            "text": "Take stock of the existing application."
+          },
+          {
+            "title": "Priorities",
+            "text": "Rank fixes and improvements."
+          },
+          {
+            "title": "Upgrade",
+            "text": "Secure and stabilise the application."
+          },
+          {
+            "title": "Improvements",
+            "text": "Add the planned features."
+          },
+          {
+            "title": "Follow-up",
+            "text": "Provide regular follow-up."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Can you take over an application built by another provider?",
+            "answer": "Yes. We start with an audit to understand the code and the state of the application."
+          },
+          {
+            "question": "How are bug-fix requests handled?",
+            "answer": "The follow-up terms are defined together during scoping, according to your needs."
+          },
+          {
+            "question": "Can we modernise without rebuilding everything?",
+            "answer": "Often, yes. We favour gradual modernisation whenever possible."
+          }
+        ],
+        "ctaTitle": "Let’s talk about your application’s follow-up."
+      }
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "About",
+      "description": "ZIIIILO, a technology company based in Douala, Cameroon: our story, our mission, our values and how we innovate."
+    },
+    "header": {
+      "eyebrow": "About ZIIIILO",
+      "title": "A technology company in the making, with a lasting vision",
+      "lead": "ZIIIILO was born from a conviction: technology should be accessible, useful and effective for everyone who wants to move forward.",
+      "leadShort": "ZIIIILO was born from a conviction: technology should be accessible, useful and effective.",
+      "primary": "Start a project",
+      "secondary": "Discover our solutions"
+    },
+    "story": {
+      "eyebrow": "Our story",
+      "title": "Turning ideas into tools that make everyday life simpler",
+      "paragraphs": [
+        "ZIIIILO is a technology start-up based in Douala, Cameroon, that designs digital solutions for businesses, organisations and individuals. We have two complementary activities: supporting our clients in their technology projects and developing our own products.",
+        "Our purpose is simple: start from concrete needs to create digital tools that bring time, clarity and value to the people who use them."
+      ],
+      "short": "ZIIIILO designs digital solutions for businesses, organisations and individuals, and develops its own products."
+    },
+    "mission": {
+      "eyebrow": "Our mission",
+      "text": "Make technology accessible, useful and effective for businesses, organisations and individuals."
+    },
+    "vision": {
+      "eyebrow": "Our vision",
+      "text": "Build a portfolio of digital solutions and products able to support our clients’ growth over the long term, at home and internationally."
+    },
+    "values": {
+      "eyebrow": "Our values",
+      "title": "What guides each of our decisions",
+      "titleShort": "What guides our decisions",
+      "items": [
+        {
+          "title": "Usefulness",
+          "text": "Create solutions that meet real needs, rather than unnecessary features.",
+          "short": "Solutions that meet real needs."
+        },
+        {
+          "title": "High standards",
+          "text": "Take care of design, code quality and user experience at every step.",
+          "short": "Care for design, code and experience."
+        },
+        {
+          "title": "Transparency",
+          "text": "Communicate clearly about choices, timelines, costs and progress.",
+          "short": "Clarity on choices, timelines and costs."
+        },
+        {
+          "title": "Commitment",
+          "text": "Get involved in the success of each project as if it were our own.",
+          "short": "Involved in the success of each project."
+        },
+        {
+          "title": "Curiosity",
+          "text": "Explore new approaches when they bring real value.",
+          "short": "New approaches when they bring value."
+        },
+        {
+          "title": "Sustainability",
+          "text": "Design maintainable, scalable solutions built to last.",
+          "short": "Maintainable, scalable solutions."
+        }
+      ]
+    },
+    "innovation": {
+      "eyebrow": "Innovation",
+      "title": "Innovating with method, not for the sake of fashion",
+      "description": "Innovation only makes sense if it serves a use. We test early, measure and adjust before going further.",
+      "steps": [
+        {
+          "title": "Observe",
+          "text": "Understand the uses, pain points and context of each project.",
+          "short": "Understand uses and context."
+        },
+        {
+          "title": "Prototype",
+          "text": "Quickly give shape to ideas to test them against reality.",
+          "short": "Quickly give shape to ideas."
+        },
+        {
+          "title": "Iterate",
+          "text": "Improve continuously based on feedback and usage data.",
+          "short": "Improve based on feedback."
+        }
+      ]
+    },
+    "ambitions": {
+      "eyebrow": "Our ambitions",
+      "title": "Growing with our clients and our products",
+      "items": [
+        {
+          "label": "Build a portfolio of useful SaaS products"
+        },
+        {
+          "label": "Support organisations of all sizes"
+        },
+        {
+          "label": "Take our solutions beyond our borders"
+        }
+      ]
+    },
+    "work": {
+      "eyebrow": "How we work",
+      "title": "A clear framework, from the first discussion to follow-up",
+      "items": [
+        {
+          "label": "Direct dialogue with the project team"
+        },
+        {
+          "label": "Regular milestones and concrete deliverables",
+          "short": "Milestones and concrete deliverables"
+        },
+        {
+          "label": "Support after go-live"
+        }
+      ]
+    },
+    "team": {
+      "eyebrow": "The team",
+      "title": "The people behind ZIIIILO"
+    },
+    "cta": {
+      "title": "Let’s build your next project together.",
+      "description": "An idea, a need, a question? Let’s simply talk about it.",
+      "descriptionShort": "An idea, a need, a question? Let’s talk.",
+      "primary": "Let’s discuss your project",
+      "secondary": "See our services"
+    }
+  },
+  "realisations": {
+    "meta": {
+      "title": "Our work",
+      "description": "Projects designed by ZIIIILO: in-house products, business solutions, websites and mobile apps."
+    },
+    "header": {
+      "eyebrow": "Our work",
+      "title": "Our projects and our products",
+      "lead": "Discover the projects designed by ZIIIILO: our in-house products and, soon, more projects delivered for our clients.",
+      "leadShort": "Our in-house products and, soon, more projects delivered for our clients."
+    },
+    "filters": {
+      "label": "Filter projects by category",
+      "tous": "All projects",
+      "produits-ziiiilo": "ZIIIILO products",
+      "sites-web": "Websites",
+      "applications-mobiles": "Mobile apps",
+      "solutions-metiers": "Business solutions",
+      "intelligence-artificielle": "Artificial intelligence",
+      "data-science": "Data Science",
+      "creativetech": "CreativeTech",
+      "saas": "SaaS"
+    },
+    "count": "{count, plural, =0 {No project shown} one {# project shown} other {# projects shown}}",
+    "others": "Other projects",
+    "empty": {
+      "title": "More client projects coming soon",
+      "text": "Projects carried out with our clients will be presented here, with their consent.",
+      "reset": "See all projects",
+      "cta": "Start a project with us"
+    },
+    "visit": "Visit the website",
+    "newTab": "new tab",
+    "cta": {
+      "title": "What if your project were the next one?",
+      "description": "Tell us what you need: we will be happy to discuss it with you.",
+      "descriptionShort": "Tell us what you need.",
+      "primary": "Let’s discuss your project",
+      "secondary": "See our services"
+    },
+    "items": {
+      "fleetrent": {
+        "title": "FleetRent: the vehicle rental ecosystem",
+        "featured": {
+          "badges": [
+            {
+              "label": "ZIIIILO product",
+              "tone": "product"
+            },
+            {
+              "label": "Web application",
+              "tone": "neutral"
+            },
+            {
+              "label": "Mobile app",
+              "tone": "neutral"
+            },
+            {
+              "label": "Business solution",
+              "tone": "neutral"
+            }
+          ],
+          "text": "SaaS platform for agencies, dedicated websites and a booking marketplace: a product designed and developed in-house by ZIIIILO.",
+          "sheet": [
+            {
+              "label": "Our role",
+              "value": "Product strategy, UX/UI, development"
+            },
+            {
+              "label": "Type",
+              "value": "ZIIIILO in-house product"
+            },
+            {
+              "label": "Status",
+              "value": "In development"
+            }
+          ],
+          "cta": "View the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "ZIIIILO product",
+              "tone": "product"
+            },
+            {
+              "label": "Web",
+              "tone": "neutral"
+            },
+            {
+              "label": "Mobile",
+              "tone": "neutral"
+            }
+          ],
+          "text": "Product designed and developed in-house by ZIIIILO. Role: product strategy, UX/UI, development. Status: in development.",
+          "cta": "View the project"
+        },
+        "coverAlt": "Concept mock-ups of FleetRent: an agency dashboard and the mobile booking app (fictitious data)."
+      },
+      "cocoatrack": {
+        "title": "CocoaTrack: traceability from plot to finished product",
+        "featured": {
+          "badges": [
+            {
+              "label": "Business solution",
+              "tone": "neutral"
+            },
+            {
+              "label": "AgriTech · GeoTech",
+              "tone": "neutral"
+            },
+            {
+              "label": "Traceability",
+              "tone": "neutral"
+            },
+            {
+              "label": "In-house use",
+              "tone": "neutral"
+            }
+          ],
+          "text": "STE-SCPB’s in-house business platform: farmers, plots, purchases with OCR reading, satellite analysis, factory module and lot passport.",
+          "sheet": [
+            {
+              "label": "Client",
+              "value": "STE-SCPB"
+            },
+            {
+              "label": "ZIIIILO’s role",
+              "value": "Design and development"
+            },
+            {
+              "label": "Category",
+              "value": "Business solutions · Data Science"
+            },
+            {
+              "label": "Status",
+              "value": "In-house business solution"
+            }
+          ],
+          "cta": "Discover the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "Business solution",
+              "tone": "neutral"
+            },
+            {
+              "label": "AgriTech · GeoTech",
+              "tone": "neutral"
+            },
+            {
+              "label": "Traceability",
+              "tone": "neutral"
+            },
+            {
+              "label": "In-house use",
+              "tone": "neutral"
+            }
+          ],
+          "text": "STE-SCPB’s in-house business platform: farmers, plots, purchases and OCR, satellite analysis, factory module and lot passport.",
+          "cta": "Discover the project"
+        },
+        "coverAlt": "Concept mock-ups of CocoaTrack: dashboard and lot passport (fictitious data)."
+      },
+      "ste-scpb": {
+        "title": "STE-SCPB: international corporate website",
+        "featured": {
+          "badges": [
+            {
+              "label": "Business solution",
+              "tone": "neutral"
+            },
+            {
+              "label": "Web application",
+              "tone": "neutral"
+            },
+            {
+              "label": "International corporate website",
+              "tone": "neutral"
+            },
+            {
+              "label": "In production",
+              "tone": "available"
+            }
+          ],
+          "text": "Design of a multilingual, immersive and conversion-focused corporate web platform for an international agricultural exporter.",
+          "sheet": [
+            {
+              "label": "Client",
+              "value": "STE-SCPB (agricultural products exporter)"
+            },
+            {
+              "label": "ZIIIILO’s role",
+              "value": "Web design and development"
+            },
+            {
+              "label": "Category",
+              "value": "Web Development · B2B · International"
+            },
+            {
+              "label": "Status",
+              "value": "In production"
+            }
+          ],
+          "cta": "Discover the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "Business solution",
+              "tone": "neutral"
+            },
+            {
+              "label": "Web application",
+              "tone": "neutral"
+            },
+            {
+              "label": "International corporate website",
+              "tone": "neutral"
+            },
+            {
+              "label": "In production",
+              "tone": "available"
+            }
+          ],
+          "text": "Design of a multilingual, immersive and conversion-focused corporate web platform for an international agricultural exporter.",
+          "cta": "Discover the project"
+        },
+        "coverAlt": "Real screenshots of the ste-scpb.com website: home page and Cocoa product sheet."
+      },
+      "ninety-one-foot-academy": {
+        "title": "Ninety One Foot Academy: web and mobile ecosystem",
+        "featured": {
+          "badges": [
+            {
+              "label": "Website",
+              "tone": "neutral"
+            },
+            {
+              "label": "Mobile app",
+              "tone": "neutral"
+            },
+            {
+              "label": "SportsTech",
+              "tone": "neutral"
+            },
+            {
+              "label": "Website in production",
+              "tone": "available"
+            }
+          ],
+          "text": "The club’s bilingual website, private area and N91 MatchLab on web and mobile: squad, evaluations, tactical board, offline entry and PDF reports.",
+          "sheet": [
+            {
+              "label": "Client",
+              "value": "Ninety One Foot Academy (Douala)"
+            },
+            {
+              "label": "ZIIIILO’s role",
+              "value": "Design and development"
+            },
+            {
+              "label": "Category",
+              "value": "Websites · Mobile apps"
+            },
+            {
+              "label": "Status",
+              "value": "Public website in production"
+            }
+          ],
+          "cta": "Discover the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "Business solution",
+              "tone": "neutral"
+            },
+            {
+              "label": "Web & mobile",
+              "tone": "neutral"
+            },
+            {
+              "label": "SportsTech",
+              "tone": "neutral"
+            },
+            {
+              "label": "Platform delivered",
+              "tone": "available"
+            }
+          ],
+          "text": "A digital ecosystem for a football academy, bringing together a bilingual website, club management, performance analysis and a mobile app.",
+          "cta": "Discover the project"
+        },
+        "coverAlt": "Real screenshot of the Ninety One Foot Academy website and mock-up of N91 MatchLab (fictitious data)."
+      },
+      "doccloud": {
+        "title": "DocCloud: finding and returning lost documents",
+        "card": {
+          "badge": {
+            "label": "ZIIIILO product",
+            "tone": "product"
+          },
+          "text": "A platform for reporting, searching for and returning lost documents, designed by ZIIIILO.",
+          "cta": "View the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "ZIIIILO product",
+              "tone": "product"
+            },
+            {
+              "label": "CivicTech",
+              "tone": "neutral"
+            },
+            {
+              "label": "In development",
+              "tone": "development"
+            }
+          ],
+          "text": "A digital platform to find and return lost documents securely. Product designed by ZIIIILO, in development.",
+          "cta": "Discover the project"
+        },
+        "coverAlt": "Concept visual of DocCloud: fictitious documents marked “specimen” and case tracking on mobile (fictitious data)."
+      },
+      "scpb-commercial": {
+        "title": "SCPB Commercial: structuring international B2B prospecting",
+        "card": {
+          "badge": {
+            "label": "Business solution · AI",
+            "tone": "neutral"
+          },
+          "text": "An intelligent international B2B prospecting platform, designed for the company SCPB.",
+          "cta": "View the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "Business solution",
+              "tone": "neutral"
+            },
+            {
+              "label": "Artificial intelligence",
+              "tone": "neutral"
+            },
+            {
+              "label": "Web application",
+              "tone": "neutral"
+            },
+            {
+              "label": "Status to be confirmed",
+              "tone": "neutral"
+            }
+          ],
+          "text": "An intelligent platform that automates international B2B prospecting, from identifying buyers to tracking replies. Client: SCPB · ZIIIILO’s role to be confirmed.",
+          "cta": "Discover the project"
+        },
+        "coverAlt": "Concept mock-up of the SCPB Commercial sales dashboard (fictitious data)."
+      },
+      "staftrack": {
+        "title": "StafTrack: HR time tracking on WhatsApp",
+        "card": {
+          "badge": {
+            "label": "Business solution · HR",
+            "tone": "neutral"
+          },
+          "text": "Employee time tracking on WhatsApp, verified by location, with an HR dashboard, designed for the company SCPB.",
+          "cta": "View the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "Business solution",
+              "tone": "neutral"
+            },
+            {
+              "label": "Human resources",
+              "tone": "neutral"
+            },
+            {
+              "label": "Web application",
+              "tone": "neutral"
+            },
+            {
+              "label": "Available",
+              "tone": "available"
+            }
+          ],
+          "text": "Employee time tracking on WhatsApp, verified by the phone’s location, and a live HR dashboard for late arrivals, absences, overtime, assignments and payroll reports. Client: SCPB · design and development: ZIIIILO.",
+          "cta": "Discover the project"
+        },
+        "coverAlt": "Concept mock-up of the StafTrack HR dashboard (fictitious data)."
+      },
+      "previsions-cacao-robusta": {
+        "title": "Cocoa & Robusta Forecasts: market intelligence",
+        "card": {
+          "badge": {
+            "label": "Business solution · Data Science · AI",
+            "tone": "neutral"
+          },
+          "text": "A market intelligence platform combining exchange data, predictive models and statistical evaluation to analyse cocoa and robusta coffee prices.",
+          "cta": "View the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "Business solution",
+              "tone": "neutral"
+            },
+            {
+              "label": "Data Science",
+              "tone": "neutral"
+            },
+            {
+              "label": "Artificial intelligence",
+              "tone": "neutral"
+            },
+            {
+              "label": "Live",
+              "tone": "available"
+            }
+          ],
+          "text": "A market intelligence platform combining exchange data, predictive models and statistical evaluation to analyse cocoa and robusta coffee prices.",
+          "cta": "Discover the project"
+        },
+        "coverAlt": "Concept mock-up of the cocoa market dashboard (fictitious data)."
+      },
+      "scpb-survey": {
+        "title": "SCPB Survey: field data collection, even without a network",
+        "card": {
+          "badge": {
+            "label": "Business solution · Mobile app",
+            "tone": "neutral"
+          },
+          "text": "An Android field data collection app for the cocoa sector: farmers, plots, consent and surveys, even without a network.",
+          "cta": "View the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "Business solution",
+              "tone": "neutral"
+            },
+            {
+              "label": "Mobile app",
+              "tone": "neutral"
+            },
+            {
+              "label": "Field data collection",
+              "tone": "neutral"
+            },
+            {
+              "label": "Pilot in preparation",
+              "tone": "development"
+            }
+          ],
+          "text": "An Android app to register farmers and plots, record consent and run household, schooling and farm surveys, with synchronisation once the network is back.",
+          "cta": "Discover the project"
+        },
+        "coverAlt": "Concept mock-ups of the SCPB Survey app screens (fictitious data)."
+      },
+      "golden-beans": {
+        "title": "Golden Beans SA: bilingual B2B web platform",
+        "card": {
+          "badge": {
+            "label": "B2B web platform · In production",
+            "tone": "neutral"
+          },
+          "text": "A bilingual B2B web platform for cocoa and coffee exports: catalogue, traceability, CMS and AI automations.",
+          "cta": "View the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "Business solution",
+              "tone": "neutral"
+            },
+            {
+              "label": "Web application",
+              "tone": "neutral"
+            },
+            {
+              "label": "Bilingual B2B platform",
+              "tone": "neutral"
+            },
+            {
+              "label": "In production",
+              "tone": "available"
+            }
+          ],
+          "text": "Design of a bilingual B2B web platform for cocoa and coffee exports, including a catalogue, traceability, content management and intelligent automations.",
+          "cta": "Discover the project"
+        },
+        "coverAlt": "Real screenshots of the Golden Beans SA website."
+      },
+      "agora-film-invest": {
+        "title": "Agora Film Invest: film showcase website",
+        "card": {
+          "badge": {
+            "label": "CreativeTech · Website redesign · In production",
+            "tone": "neutral"
+          },
+          "text": "Film production company (Guadeloupe): redesign of a one-page website, plum and sand identity.",
+          "cta": "View the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "Website",
+              "tone": "neutral"
+            },
+            {
+              "label": "ZIIIILO redesign",
+              "tone": "neutral"
+            },
+            {
+              "label": "CreativeTech",
+              "tone": "neutral"
+            },
+            {
+              "label": "In production",
+              "tone": "available"
+            }
+          ],
+          "text": "Redesign and enhancement of a cinematic web experience: visual identity, productions, corporate presentation and responsive design.",
+          "cta": "Discover the project"
+        },
+        "coverAlt": "Real screenshots of the Agora Film Invest website."
+      }
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Contact",
+      "description": "Tell us about your project: website, mobile app, custom software or digital transformation. ZIIIILO, Douala, Cameroon."
+    },
+    "header": {
+      "eyebrow": "Start a project",
+      "title": "Let’s talk about what we can build together.",
+      "lead": "Describe your project in a few lines. We will get back to you to discuss it and suggest a suitable approach.",
+      "leadShort": "Describe your project in a few lines: we will get back to you to discuss it."
+    },
+    "direct": {
+      "title": "Direct contact",
+      "email": "Email",
+      "write": "Write",
+      "phone": "Phone",
+      "call": "Call",
+      "whatsapp": "WhatsApp",
+      "note": "You can also email us at {email} or call us on {phone} (Cameroon, international dialling code +237)."
+    },
+    "next": {
+      "title": "What happens next",
+      "steps": [
+        "We review your request",
+        "We arrange a first discussion",
+        "We propose an approach and a quote"
+      ]
+    },
+    "form": {
+      "title": "Your project",
+      "required": "All fields are required unless marked “optional”.",
+      "optional": "(optional)",
+      "name": {
+        "label": "Full name",
+        "placeholder": "e.g. Jane Smith"
+      },
+      "company": {
+        "label": "Company / organisation",
+        "placeholder": "Name of your organisation"
+      },
+      "email": {
+        "label": "Email address",
+        "placeholder": "name@company.com"
+      },
+      "phone": {
+        "label": "Phone",
+        "placeholder": "Your number, with country code"
+      },
+      "projectTypes": {
+        "legend": "Project type",
+        "options": {
+          "web": "Website",
+          "mobile": "Mobile app",
+          "software": "Custom software",
+          "transformation": "Digital transformation",
+          "automation": "Automation",
+          "consulting": "Technology consulting",
+          "other": "Other"
+        }
+      },
+      "budget": {
+        "label": "Estimated budget",
+        "placeholder": "Select a range"
+      },
+      "timeline": {
+        "label": "Desired timeline",
+        "placeholder": "Select a timeline"
+      },
+      "message": {
+        "label": "Describe your need",
+        "placeholder": "Describe your project, your goals and your constraints…",
+        "help": "Context, target users, key features, any existing system…"
+      },
+      "consent": {
+        "before": "I agree that ZIIIILO may use this information to respond to my request, in accordance with the ",
+        "link": "privacy policy (in French)",
+        "after": "."
+      },
+      "honeypot": "Do not fill in this field",
+      "submit": "Send my request",
+      "sending": "Sending…",
+      "errors": {
+        "summaryTitle": "Some fields need to be completed",
+        "summaryText": "Check the fields marked in red before sending your request.",
+        "name": "Please enter your name.",
+        "email": "Please enter a valid email address.",
+        "phone": "Please enter a valid phone number in international format (e.g. +237…, +33…, +1…).",
+        "projectTypes": "Please select at least one project type.",
+        "timeline": "Please choose a timeline.",
+        "message": "Please describe your need (at least 20 characters).",
+        "consent": "Your consent is required to send the request.",
+        "network": "Your request could not be sent. Your information has been kept: try again in a moment or email us at {email}.",
+        "rateLimit": "You have sent several requests in a short time. Try again in a few minutes or email us at {email}."
+      }
+    },
+    "success": {
+      "title": "Thank you, your request has been sent",
+      "text": "We have received your message. Our team is reviewing it and will get back to you shortly to arrange a first discussion.",
+      "home": "Back to home",
+      "solutions": "Discover our solutions",
+      "close": "Close"
+    }
+  },
+  "faq": {
+    "meta": {
+      "title": "FAQ",
+      "description": "Answers to the questions we are asked most often: starting a project, how it runs, quotes, support after launch."
+    },
+    "header": {
+      "eyebrow": "FAQ",
+      "title": "Frequently asked questions",
+      "lead": "Answers to the questions we are asked most often. Can’t find yours? Write to us.",
+      "leadShort": "Answers to the questions we are asked most often."
+    },
+    "listLabel": "Questions and answers",
+    "items": [
+      {
+        "q": "How do I start a project with ZIIIILO?",
+        "a": "Describe your need via the contact form or by email. We get back to you to arrange a first discussion, understand your goals and propose a suitable approach."
+      },
+      {
+        "q": "How does development work?",
+        "a": "We work in five steps: discovery, scoping, design and prototyping, development and testing, then deployment and evolution. You are involved at every step through regular check-ins."
+      },
+      {
+        "q": "Can we ask for a fully custom solution?",
+        "a": "Yes. Our solutions are designed from your context, your processes and your users, with no imposed template."
+      },
+      {
+        "q": "How are quotes prepared?",
+        "a": "Each quote is prepared after a discussion about your need, based on the functional scope, the technical complexity and the desired timeline."
+      },
+      {
+        "q": "Do you offer support after launch?",
+        "a": "We offer support after go-live: maintenance, updates and improvements. The terms are defined with you, according to your needs."
+      },
+      {
+        "q": "Can an existing application be improved?",
+        "a": "Yes. We start by analysing what exists, then propose improvements or a gradual modernisation, adapted to your priorities."
+      }
+    ],
+    "help": {
+      "title": "Another question?",
+      "text": "Our team is happy to answer. Describe your situation, even if your project is not yet defined.",
+      "textShort": "Our team is happy to answer.",
+      "cta": "Contact us"
+    },
+    "cta": {
+      "title": "Ready to start your project?",
+      "description": "Tell us what you need: we help you clarify it and bring it to life.",
+      "primary": "Let’s discuss your project",
+      "secondary": "See our services"
+    }
+  },
+  "notFound": {
+    "meta": {
+      "title": "Page not found"
+    },
+    "eyebrow": "Error 404",
+    "title": "This page cannot be found",
+    "lead": "The link may be wrong, or the page may have moved. Here are a few ways to continue.",
+    "home": "Back to home",
+    "contact": "Contact us",
+    "usefulTitle": "Useful pages",
+    "access": "Open",
+    "links": {
+      "services": {
+        "title": "Our services",
+        "text": "Discover our expertise, from websites to custom software."
+      },
+      "solutions": {
+        "title": "Our solutions",
+        "text": "FleetRent and the products designed by ZIIIILO."
+      },
+      "realisations": {
+        "title": "Work",
+        "text": "Our projects and our products."
+      },
+      "faq": {
+        "title": "Frequently asked questions",
+        "text": "Answers to the most common questions."
+      }
+    }
+  },
+  "etude-cocoatrack": {
+    "hero": {
+      "crumb": "CocoaTrack",
+      "badges": [
+        {
+          "text": "AgriTech · GeoTech · Enterprise Software"
+        },
+        {
+          "text": "In-house business solution"
+        },
+        {
+          "text": "Concept mock-ups"
+        }
+      ],
+      "title": "From plot to finished product: a new dimension of agricultural traceability.",
+      "lead": "CocoaTrack is a platform developed by ZIIIILO for STE-SCPB to centralise agricultural data, map plots, monitor environmental risks and track products through to industrial operations.",
+      "leadShort": "CocoaTrack, developed by ZIIIILO for STE-SCPB, centralises agricultural data, maps plots, monitors environmental risks and tracks products through to the factory.",
+      "primary": "Discover the modules",
+      "secondary": "Talk about your project",
+      "note": "Private presentation: detailed case study of CocoaTrack, an in-house business solution of STE-SCPB. Publication and the level of public detail are subject to approval. Visuals: concept mock-ups, fictitious data.",
+      "noteShort": "Private presentation: in-house business solution of STE-SCPB. Publication subject to approval. Concept mock-ups, fictitious data.",
+      "chip": "Concept mock-ups: fictitious data",
+      "dashboardAlt": "Concept mock-up of the CocoaTrack dashboard, fictitious data",
+      "passportAlt": "Concept mock-up of the CocoaTrack lot passport, fictitious data",
+      "fieldAlt": "Concept mock-up of the offline field app, fictitious data",
+      "mockupCaption": "Concept mock-up: fictitious data"
+    },
+    "defi": {
+      "eyebrow": "The challenge",
+      "title": "Connecting a historically fragmented value chain.",
+      "description": "In the cocoa sector, information flows between cooperatives, field agents, buyers and the factory. It is often spread across paper records, spreadsheets and isolated surveys.",
+      "descriptionShort": "Information in the sector is often spread across paper records, spreadsheets and isolated surveys.",
+      "fragmented": {
+        "title": "Fragmented process",
+        "text": "Several data sources, manual transfers and disconnected information.",
+        "textShort": "Several sources, manual transfers, disconnected information.",
+        "sources": [
+          {
+            "text": "Collection notebooks"
+          },
+          {
+            "text": "Spreadsheets"
+          },
+          {
+            "text": "Farmer records"
+          },
+          {
+            "text": "GPS surveys"
+          },
+          {
+            "text": "Paper invoices"
+          },
+          {
+            "text": "Delivery notes",
+            "textShort": "Delivery notes"
+          },
+          {
+            "text": "Inspection documents"
+          },
+          {
+            "text": "Production registers"
+          },
+          {
+            "text": "Certification reports"
+          }
+        ]
+      },
+      "approach": {
+        "title": "The CocoaTrack approach",
+        "text": "A structured platform linking stakeholders, plots, transactions and industrial operations.",
+        "textShort": "A structured platform that links stakeholders, plots, transactions and industrial operations.",
+        "hub": "CocoaTrack",
+        "domains": ["Farmers", "Plots", "Purchases", "Satellite", "Factory", "Lots"]
+      },
+      "difficultiesTitle": "What fragmentation makes harder",
+      "difficulties": [
+        "Identifying the origin of lots",
+        "Verifying transactions",
+        "Monitoring environmental risks",
+        "Tracing processing steps",
+        "Preparing the files requested by buyers",
+        "Managing operations"
+      ],
+      "note": "Core message: a complex value chain deserves centralised, traceable information. No quantified gain is claimed.",
+      "noteShort": "A complex value chain deserves centralised, traceable information. No quantified gain is claimed."
+    },
+    "solution": {
+      "eyebrow": "The solution",
+      "title": "One platform, one continuous flow of information.",
+      "description": "Seven functional domains share the same reference data (farmers, plots, lots, documents) to keep the link between every step.",
+      "descriptionShort": "Seven domains share the same reference data: farmers, plots, lots and documents.",
+      "pillars": [
+        {
+          "title": "Farmer management",
+          "features": [
+            "Farmer registry",
+            "Cooperatives and lead farmers",
+            "Farmer profiles",
+            "Plot assignment",
+            "Delivery history",
+            "Follow-up alerts"
+          ],
+          "summary": "Farmer registry, cooperatives, lead farmers, profiles, plot assignment, delivery history, alerts."
+        },
+        {
+          "title": "Agricultural mapping",
+          "features": [
+            "Geolocated plots",
+            "GPS boundaries and areas",
+            "Interactive map",
+            "Geospatial file import",
+            "Farmer / plot association"
+          ],
+          "summary": "Geolocated plots, GPS boundaries, areas, interactive map, geospatial file import."
+        },
+        {
+          "title": "Purchases and documents",
+          "features": [
+            "Deliveries and weighing",
+            "Quality and prices",
+            "Receipts and invoices",
+            "OCR reading of receipts",
+            "Duplicate checks"
+          ],
+          "summary": "Deliveries, weighing, quality, prices, receipts, invoices, OCR, duplicate checks."
+        },
+        {
+          "title": "Satellite intelligence",
+          "features": [
+            "Plot monitoring",
+            "Vegetation cover changes",
+            "Vegetation indices",
+            "Water stress",
+            "Visit prioritisation"
+          ],
+          "summary": "Plot monitoring, vegetation cover, indices, water stress, visit prioritisation."
+        },
+        {
+          "title": "Traceability and EUDR preparation",
+          "features": [
+            "Geolocation",
+            "Deforestation risk analysis",
+            "Supporting documents",
+            "Lot history",
+            "Reports and exports"
+          ],
+          "summary": "Geolocation, deforestation risk, supporting documents, lot history, reports."
+        },
+        {
+          "title": "Industrial management",
+          "features": [
+            "Receiving and lots",
+            "Quality and stock",
+            "Production and tanks",
+            "Shipments",
+            "Lot genealogy"
+          ],
+          "summary": "Receiving, lots, quality, stock, production, tanks, shipments, lot genealogy."
+        },
+        {
+          "title": "Operational management",
+          "features": [
+            "Dashboards and reports",
+            "Users and roles",
+            "Alerts and exports",
+            "Audit log",
+            "Offline synchronisation"
+          ],
+          "summary": "Dashboards, reports, roles, alerts, exports, audit log, offline synchronisation."
+        }
+      ],
+      "thread": {
+        "title": "A common thread",
+        "text": "Farmer, plot and lot identifiers link collection, analysis and processing in a single history.",
+        "chips": ["Farmer", "Plot", "Delivery", "Lot"]
+      },
+      "note": "Features described from the project documentation; the deployment status of each module remains to be confirmed.",
+      "noteShort": "Features described from the project documentation; deployment status to be confirmed."
+    },
+    "planteurs": {
+      "eyebrow": "Farmers and cooperatives",
+      "title": "A single registry for each farmer and their plots.",
+      "description": "The “Farmer 360” record brings together the farmer’s identity, cooperative, lead farmer, plots, deliveries, alerts and how complete their information is.",
+      "descriptionShort": "The “Farmer 360” record brings together identity, cooperative, lead farmer, plots, deliveries, alerts and completeness.",
+      "hierarchyTitle": "Operational hierarchy",
+      "levels": ["Cooperative", "Lead farmer", "Farmer", "Plots and deliveries"],
+      "example": "Example structure. Fictitious profiles, names and identifiers.",
+      "mockupAlt": "Concept mock-up of the Farmer 360 record: fictitious farmer, cooperative, plots and deliveries",
+      "note": "No real personal data is used: the profile, cooperative and plots are fictitious.",
+      "noteShort": "Fictitious profile, cooperative and plots. No real personal data."
+    },
+    "cartographie": {
+      "eyebrow": "Mapping",
+      "title": "Every plot has a geographic identity.",
+      "description": "GPS boundaries, areas and monitoring statuses are linked to the farmer on an interactive map. Field surveys can be imported from several formats.",
+      "descriptionShort": "GPS boundaries, areas and monitoring statuses linked to the farmer on an interactive map.",
+      "mockupAlt": "Concept mock-up of the interactive map: fictitious plots and boundaries, one plot under alert",
+      "formatsTitle": "Supported survey formats",
+      "formats": ["KML", "KMZ", "Shapefile", "GeoJSON", "CSV"],
+      "features": ["Farmer / plot association", "Area calculation", "Monitoring status per plot"],
+      "note": "Fictitious map and boundaries: no real plot coordinates are shown.",
+      "noteShort": "Fictitious map and boundaries: no real coordinates."
+    },
+    "achats": {
+      "eyebrow": "Purchases and documents",
+      "title": "Making operations reliable from collection onwards.",
+      "description": "Deliveries, weighing, quality, receipts and invoices are centralised. Automatic receipt reading speeds up data entry, under the control of a supervisor.",
+      "descriptionShort": "Deliveries, weighing, quality, receipts and invoices are centralised; automatic receipt reading speeds up data entry.",
+      "steps": [
+        {
+          "title": "Scanned document",
+          "text": "The receipt is photographed or scanned."
+        },
+        {
+          "title": "OCR extraction",
+          "text": "Number, date, seller, buyer, location and payment method are suggested.",
+          "textShort": "Number, date, seller, buyer, location, payment method."
+        },
+        {
+          "title": "Human check",
+          "text": "A supervisor confirms or corrects each field."
+        },
+        {
+          "title": "Recording",
+          "text": "The receipt is linked to the delivery and the farmer; duplicates are flagged.",
+          "textShort": "Receipt linked to the delivery; duplicates flagged."
+        }
+      ],
+      "dataTitle": "Delivery data",
+      "data": ["Farmer", "Origin", "Weight", "Moisture", "Grade", "Price per kg", "Date", "Reference"],
+      "mockupAlt": "Concept mock-up of receipt reading: extracted fields to check, fictitious document and data",
+      "note": "OCR (AWS Textract) assists data entry; it does not guarantee accuracy: every extraction is checked before validation.",
+      "noteShort": "OCR (AWS Textract) assists data entry; it does not guarantee data accuracy."
+    },
+    "satellite": {
+      "eyebrow": "Satellite intelligence",
+      "title": "Observing plots beyond field visits.",
+      "description": "CocoaTrack uses Sentinel-2 data processed with Google Earth Engine, weather data and vegetation indices to track how plots evolve and prioritise inspections.",
+      "descriptionShort": "Sentinel-2 data processed with Google Earth Engine, weather data and vegetation indices.",
+      "mockupAlt": "Concept mock-up of satellite monitoring: fictitious plots, simulated vegetation indices",
+      "indices": [
+        {
+          "name": "NDVI",
+          "text": "Vegetation index"
+        },
+        {
+          "name": "EVI",
+          "text": "Enhanced vegetation index"
+        },
+        {
+          "name": "NDRE",
+          "text": "Related to certain vegetation characteristics"
+        },
+        {
+          "name": "NDMI",
+          "text": "Vegetation moisture"
+        },
+        {
+          "name": "NDWI",
+          "text": "Water or moisture, depending on the formulation"
+        },
+        {
+          "name": "SAVI",
+          "text": "Soil-adjusted vegetation"
+        }
+      ],
+      "analyzeTitle": "What the data helps to analyse",
+      "analyze": [
+        "Vegetation trends",
+        "Seasonal variations",
+        "Water stress risks",
+        "Suspicious changes",
+        "Field inspection priorities"
+      ],
+      "analyzeShort": "Vegetation trends, seasonal variations, water stress risks, suspicious changes, field inspection priorities.",
+      "reference": {
+        "title": "Reference date: 31 December 2020",
+        "text": "The platform is designed to compare geospatial information with this reference date. A satellite alert is not, on its own, legal proof of deforestation or of EUDR compliance: it identifies a plot to be checked.",
+        "textShort": "A satellite alert is not, on its own, legal proof of deforestation or of EUDR compliance: it identifies a plot to be checked."
+      },
+      "note": "Imagery and results simulated for illustration: no real analysis is shown.",
+      "noteShort": "Imagery and results simulated for illustration."
+    },
+    "eudr": {
+      "eyebrow": "EUDR traceability",
+      "title": "Structuring traceability evidence and checks.",
+      "description": "Structured data to strengthen transparency and due diligence, in the context of the European regulation on deforestation.",
+      "descriptionShort": "Structured data to strengthen transparency and due diligence.",
+      "functions": [
+        "Product origin",
+        "Geolocated plots",
+        "Environmental data",
+        "Delivery history",
+        "Lot chain",
+        "Reports per plot",
+        "Exports",
+        "Verification statuses"
+      ],
+      "caution": {
+        "title": "What CocoaTrack does not promise",
+        "text": "The platform provides data, analyses and documentation tools. It does not automatically guarantee EUDR compliance: that also depends on the reliability of the data, the necessary checks, the applicable obligations and each operator’s procedures.",
+        "textShort": "The platform provides data, analyses and documentation tools. It does not automatically guarantee EUDR compliance, which also depends on the data, the checks, the applicable obligations and each operator’s procedures."
+      }
+    },
+    "usine": {
+      "eyebrow": "Factory module",
+      "title": "Extending traceability through to industrial processing.",
+      "description": "CocoaTrack does not stop at the cocoa purchase: the factory module tracks products from receiving to shipment, keeping the link with their origin.",
+      "descriptionShort": "The factory module tracks products from receiving to shipment, keeping the link with their origin.",
+      "agriLabel": "Agricultural traceability",
+      "indusLabel": "Industrial traceability",
+      "chain": [
+        "Plot",
+        "Farmer",
+        "Delivery",
+        "Factory receiving",
+        "Stock",
+        "Processing",
+        "Finished product",
+        "Shipment"
+      ],
+      "chainNote": "The system keeps the identifiers (farmer, plot, delivery, lot) at every step to link the shipped product to its origin.",
+      "modules": [
+        {
+          "title": "Receiving",
+          "text": "Deliveries received and assigned to lots."
+        },
+        {
+          "title": "Quality",
+          "text": "Grade, moisture, decisions, history and lot release."
+        },
+        {
+          "title": "Stock",
+          "text": "Beans, zones, locations, packaging and movements."
+        },
+        {
+          "title": "Production",
+          "text": "Recipes, production orders, inputs, outputs, parameters and losses."
+        },
+        {
+          "title": "Tanks",
+          "text": "Contents and movements of intermediate products."
+        },
+        {
+          "title": "Shipments",
+          "text": "Preparation and tracking of shipped lots."
+        }
+      ],
+      "mockupAlt": "Concept mock-up of the factory module: fictitious lots, tanks and production orders",
+      "note": "Fictitious lots, tanks, quantities and production orders. No strategic production information is shown.",
+      "noteShort": "Fictitious lots, tanks and quantities.",
+      "chainShort": [
+        "Plot",
+        "Farmer",
+        "Delivery: agricultural traceability",
+        "Factory receiving: industrial traceability",
+        "Stock",
+        "Processing",
+        "Finished product",
+        "Shipment"
+      ]
+    },
+    "passeport": {
+      "eyebrow": "Lot passport",
+      "title": "Tracing a product’s history from its lot.",
+      "description": "A central record brings together the origin, plots, deliveries, quality, processing, packaging and the documentary and environmental statuses.",
+      "descriptionShort": "Origin, plots, deliveries, quality, processing, packaging and statuses in one record.",
+      "mockupAlt": "Concept mock-up of the lot passport: fictitious genealogy, references and statuses",
+      "statusAlt": "Cropped detail of the lot passport’s documentary and environmental statuses, fictitious data",
+      "chips": [
+        "Origin",
+        "Plots",
+        "Deliveries",
+        "Quality",
+        "Processing",
+        "Packaging",
+        "Documentary statuses",
+        "Environmental statuses"
+      ],
+      "note": "Fictitious genealogy, references and statuses."
+    },
+    "terrain": {
+      "eyebrow": "Field app",
+      "title": "A platform designed to work even without a network.",
+      "description": "In areas where connectivity is limited, some operations can be carried out from a phone or tablet, then synchronised when the network returns.",
+      "descriptionShort": "Some operations can be carried out offline, then synchronised when the network returns.",
+      "functions": [
+        "Installable as a web app",
+        "Access to locally available data",
+        "Offline data entry",
+        "Queued operations",
+        "Synchronisation when the network returns",
+        "Conflict detection"
+      ],
+      "functionsShort": [
+        "Installable as a web app",
+        "Access to locally available data",
+        "Offline entry and queuing",
+        "Synchronisation when the network returns",
+        "Conflict detection"
+      ],
+      "offline": "State 1: offline",
+      "offlineShort": "Offline",
+      "online": "State 2: connection restored",
+      "onlineShort": "Connection restored",
+      "offlineAlt": "Concept mock-up of the field app offline: new delivery saved on the device, fictitious data",
+      "onlineAlt": "Concept mock-up of the field app on reconnection: synchronisation and a conflict to resolve, fictitious data",
+      "note": "Concept mobile screens and demo data."
+    },
+    "pilotage": {
+      "eyebrow": "Management and analytics",
+      "title": "Turning operations into management information.",
+      "description": "Dashboards, reports, alerts and exports give an overview of agricultural and industrial activities, according to each user’s permissions.",
+      "descriptionShort": "Dashboards, reports, alerts and exports, according to each user’s permissions.",
+      "indicators": [
+        "Volumes",
+        "Deliveries",
+        "Plots",
+        "Alerts",
+        "Documentary statuses",
+        "Factory activities"
+      ],
+      "mockupAlt": "Concept mock-up of the CocoaTrack dashboard: sample indicators, fictitious data",
+      "note": "Concept dashboard: no real internal statistics are used.",
+      "noteShort": "Concept dashboard: no real internal statistics."
+    },
+    "architecture": {
+      "eyebrow": "Architecture",
+      "title": "An architecture connecting business operations and geospatial data.",
+      "description": "Main building blocks described in the project documentation. No undocumented component is added.",
+      "descriptionShort": "Main building blocks described in the project documentation.",
+      "branches": [
+        {
+          "label": "Application core",
+          "blocks": [
+            {
+              "title": "Web and field apps",
+              "text": "Next.js · React · responsive interface · offline PWA"
+            },
+            {
+              "title": "Backend and application services",
+              "text": "Cloud services · geospatial calculations · caching of costly operations · monitoring"
+            },
+            {
+              "title": "Database",
+              "text": "PostgreSQL · Supabase · permissions enforced at data level · secure document storage"
+            }
+          ],
+          "summary": "Web and field apps (Next.js, React, PWA) → application services (cloud, geospatial calculations, caching, monitoring) → database (PostgreSQL, Supabase, data-level permissions)."
+        },
+        {
+          "label": "Satellite branch",
+          "blocks": [
+            {
+              "title": "Satellite data",
+              "text": "Sentinel-2 · Google Earth Engine · weather data"
+            },
+            {
+              "title": "Geospatial analysis",
+              "text": "Vegetation indices · comparison with the 31/12/2020 reference"
+            },
+            {
+              "title": "Plots and alerts",
+              "text": "Vigilance statuses · visit priorities"
+            }
+          ],
+          "summary": "Sentinel-2 and Google Earth Engine → geospatial analysis → plots and alerts."
+        },
+        {
+          "label": "Document branch",
+          "blocks": [
+            {
+              "title": "Scanned documents",
+              "text": "Receipts and invoices"
+            },
+            {
+              "title": "OCR",
+              "text": "AWS Textract"
+            },
+            {
+              "title": "Human validation",
+              "text": "Checked by a supervisor"
+            },
+            {
+              "title": "Purchases and invoices",
+              "text": "Recorded deliveries"
+            }
+          ],
+          "summary": "Scanned documents → OCR (AWS Textract) → human validation → purchases and invoices."
+        },
+        {
+          "label": "Continuity",
+          "blocks": [
+            {
+              "title": "Agricultural data",
+              "text": "Farmers · plots · deliveries"
+            },
+            {
+              "title": "Factory module",
+              "text": "Receiving · stock · production · shipments"
+            },
+            {
+              "title": "Lot passport",
+              "text": "Genealogy and statuses"
+            }
+          ],
+          "summary": "Agricultural data → factory module → lot passport."
+        }
+      ],
+      "branchNote": "The satellite and document branches feed the same database as the application core.",
+      "techs": [
+        "Next.js",
+        "React",
+        "PWA",
+        "PostgreSQL",
+        "Supabase",
+        "Google Earth Engine",
+        "Sentinel-2",
+        "AWS Textract"
+      ]
+    },
+    "securite": {
+      "eyebrow": "Security",
+      "title": "Sensitive data protected at every step.",
+      "description": "Users only access the features and data they are authorised to use. Mechanisms are presented at a non-confidential level.",
+      "descriptionShort": "Each user only accesses the features and data they are authorised to use.",
+      "mechanisms": [
+        "Named authentication",
+        "Role control",
+        "Cooperative isolation",
+        "Data-level permissions",
+        "Encrypted connections",
+        "Temporary document access",
+        "Change tracking",
+        "Error monitoring",
+        "Application checks",
+        "Software testing"
+      ],
+      "rolesTitle": "Roles",
+      "roles": [
+        {
+          "title": "Administrator",
+          "text": "Configuration and access management"
+        },
+        {
+          "title": "Supervisor",
+          "text": "Validation and management"
+        },
+        {
+          "title": "Agent",
+          "text": "Field data entry and collection"
+        },
+        {
+          "title": "Reader",
+          "text": "Read-only access according to permissions"
+        }
+      ],
+      "rolesNote": "Role distribution given as an example.",
+      "note": "For this portfolio, no real farmer name, document number, GPS coordinate, purchase price, internal volume, plot identifier or screenshot of an authenticated session is published.",
+      "noteShort": "No real name, document number, GPS coordinate, price, internal volume or authenticated screenshot is published."
+    },
+    "associees": {
+      "eyebrow": "Same business context",
+      "title": "Related projects for STE-SCPB",
+      "description": "These projects address the same business context. They are not presented as technically interconnected.",
+      "descriptionShort": "Projects from the same business context, with no technical interconnection claimed.",
+      "links": [
+        {
+          "slug": "ste-scpb",
+          "category": "Web Engineering · B2B Export",
+          "title": "STE-SCPB",
+          "text": "International corporate website",
+          "textShort": "International corporate website · Web Engineering"
+        },
+        {
+          "slug": "previsions-cacao-robusta",
+          "category": "Data Science · AgriTech",
+          "title": "Cocoa & Robusta Forecasts",
+          "text": "Market intelligence and forecasting",
+          "textShort": "Data Science · AgriTech"
+        },
+        {
+          "slug": "scpb-commercial",
+          "category": "SalesTech · AI",
+          "title": "SCPB Commercial",
+          "text": "AI-assisted B2B sales prospecting",
+          "textShort": "AI-assisted B2B prospecting"
+        }
+      ],
+      "linkLabel": "View the project (in French)",
+      "mentions": "Client: STE-SCPB · Built by: ZIIIILO SARL · Status: in-house business solution · Visuals: concept mock-ups, fictitious data.",
+      "mentionsShort": "Client: STE-SCPB · Built by: ZIIIILO SARL · In-house business solution · Concept mock-ups, fictitious data.",
+      "serviceLink": "Related service: custom software and business management solutions"
+    },
+    "cta": {
+      "title": "Digital engineering in the service of agricultural traceability.",
+      "description": "CocoaTrack illustrates ZIIIILO’s ability to design complex business platforms that combine operational management, geographic data, document automation and industrial tracking.",
+      "primary": "See our work",
+      "secondary": "Talk about your project with ZIIIILO"
+    }
   }
 }

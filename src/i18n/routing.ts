@@ -11,8 +11,9 @@ export const routing = defineRouting({
   localePrefix: "as-needed",
   // Français à la racine pour tout le monde : pas de redirection selon le navigateur.
   localeDetection: false,
-  // Pas d'en-tête hreflang vers /en tant que la traduction n'est pas publiée.
-  alternateLinks: site.features.showEnglish,
+  // Pas d'en-tête Link hreflang : l'anglais ne couvre qu'une partie des pages, les alternances
+  // sont donc émises page par page dans le HTML et le sitemap (src/i18n/pages.ts).
+  alternateLinks: false,
   pathnames: {
     "/": "/",
     "/services": "/services",

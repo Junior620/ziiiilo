@@ -1,31 +1,54 @@
 import { site } from "@/config/site";
+import type { Locale } from "@/i18n/routing";
 import { siteUrl } from "@/lib/seo";
 
-/** JSON-LD Organization (toutes les pages) : coordonnées réelles de `site.ts` uniquement. */
-export function OrganizationJsonLd() {
+/**
+ * JSON-LD de l'accueil : l'entreprise (Organization + ProfessionalService, bureau réel à Douala)
+ * et le site (WebSite). Uniquement des faits publiés dans `site.ts` et les mentions légales :
+ * pas d'horaires, d'avis, de note ni de zone desservie non confirmée.
+ */
+export function OrganizationJsonLd({ locale }: { locale: Locale }) {
   const sameAs = Object.values(site.social as Record<string, string>).filter(Boolean);
+  const home = new URL("/", siteUrl).toString();
+  const orgId = `${home}#organisation`;
+  const logo = new URL("/brand/ziiiilo-logo-couleur-2536px.png", siteUrl).toString();
   const data = {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    name: site.legal.companyName,
-    alternateName: site.name,
-    url: siteUrl,
-    logo: new URL("/brand/ziiiilo-logo-couleur-2536px.png", siteUrl).toString(),
-    email: site.contact.email,
-    telephone: site.contact.phone.replace(/\s/g, ""),
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Bonamoussadi – Rond-point Maetur",
-      postOfficeBoxNumber: "8283",
-      addressLocality: "Douala",
-      addressCountry: "CM",
-    },
-    ...(sameAs.length ? { sameAs } : {}),
+    "@graph": [
+      {
+        "@type": ["Organization", "ProfessionalService"],
+        "@id": orgId,
+        name: site.name,
+        legalName: site.legal.companyName,
+        url: home,
+        logo,
+        image: logo,
+        email: site.contact.email,
+        telephone: site.contact.phone.replace(/\s/g, ""),
+        taxID: site.legal.niu,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "Bonamoussadi – Rond-point Maetur",
+          postOfficeBoxNumber: "8283",
+          addressLocality: "Douala",
+          addressCountry: "CM",
+        },
+        ...(sameAs.length ? { sameAs } : {}),
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${home}#site`,
+        name: site.name,
+        url: home,
+        inLanguage: locale === "fr" ? "fr-FR" : "en",
+        publisher: { "@id": orgId },
+      },
+    ],
   };
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\u003c") }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
     />
   );
 }

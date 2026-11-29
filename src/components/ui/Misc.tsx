@@ -1,6 +1,9 @@
 import { ChevronRight, CircleAlert, CircleCheck, Info, TriangleAlert } from "lucide-react";
+import { useLocale } from "next-intl";
 import type { ComponentProps, ReactNode } from "react";
-import { Link } from "@/i18n/navigation";
+import { site } from "@/config/site";
+import { getPathname, Link } from "@/i18n/navigation";
+import type { Locale } from "@/i18n/routing";
 import { cn } from "@/lib/cn";
 
 /* --- Squelette (§8, Figma 385:122) : reflet, statique en mouvement réduit --- */
@@ -66,8 +69,27 @@ export function Breadcrumb({
 }) {
   const muted = theme === "dark" ? "text-text-inverse-muted" : "text-text-muted";
   const current = theme === "dark" ? "text-text-inverse" : "text-text-primary";
+  const locale = useLocale() as Locale;
+  // Même parcours en JSON-LD BreadcrumbList ; la page courante (dernier élément) n’a pas d’URL.
+  const origin = process.env.NEXT_PUBLIC_SITE_URL ?? site.url;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.label,
+      ...(item.href && i < items.length - 1
+        ? { item: new URL(getPathname({ href: item.href as Parameters<typeof getPathname>[0]["href"], locale }), origin).toString() }
+        : {}),
+    })),
+  };
   return (
     <nav aria-label={label} className={className}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+      />
       <ol className={cn("flex flex-wrap items-center gap-8 text-body-s", muted)}>
         {items.map((item, i) => {
           const last = i === items.length - 1;

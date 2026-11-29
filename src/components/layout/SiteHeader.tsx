@@ -10,6 +10,7 @@ import { site } from "@/config/site";
 import { MAIN_NAV, activeSection } from "@/config/navigation";
 import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
+import { LanguageSwitch } from "./LanguageSwitch";
 
 /**
  * Header flottant : Figma Header/Desktop 5:69, Header/Mobile 5:121, Menu mobile 5:122.
@@ -122,6 +123,7 @@ export function SiteHeader() {
           </nav>
 
           <div className="flex items-center gap-8">
+            <LanguageSwitch tone={dark ? "dark" : "light"} className="hidden desktop:block" />
             <Button href="/contact" size="M" className="hidden desktop:inline-flex">
               {t("startProject")}
             </Button>
@@ -262,6 +264,7 @@ function MobileMenu({
               {site.contact.phone}
             </a>
           </div>
+          <LanguageSwitch tone="dark" variant="full" className="relative px-24 pt-32" />
         </motion.div>
       )}
     </AnimatePresence>

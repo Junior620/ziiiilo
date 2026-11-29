@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -15,7 +15,9 @@ import { DETAIL_ICONS } from "@/components/sections/services/detail-icons";
 import { Button } from "@/components/ui/Button";
 import { Accordion } from "@/components/ui/Interactive";
 import { Breadcrumb } from "@/components/ui/Misc";
-import { getService, getServicesWithDetail } from "@/data/services";
+import { getRealisation } from "@/data/realisations";
+import { getService, getServicesWithDetail, SERVICE_REALISATIONS } from "@/data/services";
+import { Link } from "@/i18n/navigation";
 import { buildMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -64,6 +66,16 @@ export default async function ServiceDetailPage({ params }: Props) {
     title: s.title,
     text: s.text,
   }));
+  const tr = await getTranslations("realisations");
+  const related = (SERVICE_REALISATIONS[slug] ?? [])
+    .map((s) => getRealisation(s))
+    .filter((r) => r?.published)
+    .map((r) => ({
+      slug: r!.slug,
+      route: r!.route,
+      title: tr(`items.${r!.slug}.title`),
+      text: tr(`items.${r!.slug}.mobile.text`),
+    }));
   const faq = (t.raw(`${key}.faq`) as Faq[]).map((f, i) => ({
     id: `q${i + 1}`,
     question: f.question,
@@ -207,6 +219,43 @@ export default async function ServiceDetailPage({ params }: Props) {
         </div>
       </section>
 
+      {/* Réalisations associées : la preuve du service, liens vers les études de cas */}
+      {related.length > 0 && (
+        <section aria-labelledby="realisations-title" className="py-64 desktop:py-120">
+          <div className="container flex flex-col gap-32 desktop:gap-48">
+            <SectionHeader id="realisations-title" eyebrow={t("relatedEyebrow")} title={t("relatedTitle")} />
+            <ul className="grid gap-16 tablet:grid-cols-3 desktop:gap-24">
+              {related.map((r, i) => (
+                <Reveal as="li" key={r.slug} delay={i * 80}>
+                  <Link
+                    href={r.route}
+                    className="group flex h-full flex-col gap-12 rounded-lg border border-border-default bg-surface-default p-20 transition-[border-color,box-shadow] duration-200 hover:border-primary-brand hover:shadow-md tablet:p-24"
+                  >
+                    <span className="text-text-primary text-h5">{r.title}</span>
+                    <span className="text-text-secondary text-body-s">{r.text}</span>
+                    <span className="mt-auto flex items-center gap-6 pt-8 font-medium text-text-link text-label-m">
+                      {t("relatedLink")}
+                      <ArrowRight
+                        aria-hidden
+                        size={16}
+                        strokeWidth={1.75}
+                        className="transition-transform group-hover:translate-x-2"
+                      />
+                    </span>
+                  </Link>
+                </Reveal>
+              ))}
+            </ul>
+            <Link
+              href="/realisations"
+              className="w-fit font-medium text-text-link text-label-m hover:underline"
+            >
+              {t("relatedAll")}
+            </Link>
+          </div>
+        </section>
+      )}
+
       {/* Questions fréquentes */}
       <section aria-labelledby="faq-title" className="py-64 desktop:py-120">
         <div className="container flex flex-col gap-32 desktop:gap-48">
@@ -224,7 +273,7 @@ export default async function ServiceDetailPage({ params }: Props) {
       <CtaSection
         title={t(`${key}.ctaTitle`)}
         description={t("ctaDescription")}
-        primary={{ label: t("ctaPrimary"), href: "/contact" }}
+        primary={{ label: t("ctaPrimary"), href: { pathname: "/contact", query: { service: slug } } }}
         secondary={{ label: t("ctaSecondary"), href: "/services" }}
       />
     </>

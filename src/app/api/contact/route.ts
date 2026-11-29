@@ -49,7 +49,7 @@ const labels = fr.contact.form;
 const escape = (s: string) =>
   s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 
-function render(data: ContactData) {
+function render(data: ContactData, locale: string) {
   const types = data.projectTypes.map((t) => labels.projectTypes.options[t]).join(", ");
   const rows: [string, string | undefined][] = [
     [labels.name.label, data.name],
@@ -65,7 +65,9 @@ function render(data: ContactData) {
   const html = `<table cellpadding="6">${filled
     .map(([k, v]) => `<tr><th align="left">${escape(k)}</th><td>${escape(v)}</td></tr>`)
     .join("")}</table><p style="white-space:pre-wrap">${escape(data.message)}</p>`;
-  return { text, html, subject: `Nouvelle demande de projet : ${data.name}` };
+  // Langue de la page d'envoi : une demande venue de /en appelle une réponse en anglais.
+  const tag = locale === "en" ? " [EN]" : "";
+  return { text, html, subject: `Nouvelle demande de projet${tag} : ${data.name}` };
 }
 
 export async function POST(request: Request) {
@@ -98,7 +100,8 @@ export async function POST(request: Request) {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.CONTACT_FROM_EMAIL;
   const to = process.env.CONTACT_TO_EMAIL || site.contact.email;
-  const mail = render(parsed.data);
+  const locale = (body as { locale?: unknown }).locale === "en" ? "en" : "fr";
+  const mail = render(parsed.data, locale);
 
   if (!apiKey || !from) {
     if (process.env.NODE_ENV !== "production" || process.env.CONTACT_SIMULATE === "1") {

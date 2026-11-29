@@ -3,6 +3,7 @@
 import { Globe, Layers, LayoutDashboard } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
+import { Link } from "@/i18n/navigation";
 import { HeroVisual } from "@/components/brand/HeroVisual";
 import { TechMarquee } from "@/components/motion/effects";
 import { DecodeText, RevealLines } from "@/components/motion/text";
@@ -96,19 +97,22 @@ export function HomeHero() {
           </div>
 
           <ul className="hidden flex-wrap gap-x-28 gap-y-12 pt-8 tablet:flex">
+            {/* Marqueurs = liens descriptifs vers la prestation correspondante */}
             {(
               [
-                [Globe, "web"],
-                [Layers, "software"],
-                [LayoutDashboard, "saas"],
+                [Globe, "web", "/services"],
+                [Layers, "software", { pathname: "/services/[slug]", params: { slug: "logiciels-sur-mesure" } }],
+                [LayoutDashboard, "saas", "/solutions"],
               ] as const
-            ).map(([Icon, key], i) => (
-              <li
-                key={key}
-                className={`hero-in hero-in--marker-${i + 1} flex items-center gap-8 font-medium text-text-inverse-muted text-body-s`}
-              >
-                <Icon aria-hidden size={18} strokeWidth={1.75} className="text-accent-cyan" />
-                {t(`markers.${key}`)}
+            ).map(([Icon, key, href], i) => (
+              <li key={key} className={`hero-in hero-in--marker-${i + 1}`}>
+                <Link
+                  href={href}
+                  className="flex items-center gap-8 font-medium text-text-inverse-muted text-body-s transition-colors hover:text-text-inverse hover:underline"
+                >
+                  <Icon aria-hidden size={18} strokeWidth={1.75} className="text-accent-cyan" />
+                  {t(`markers.${key}`)}
+                </Link>
               </li>
             ))}
           </ul>

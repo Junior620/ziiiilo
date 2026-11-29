@@ -5,6 +5,79 @@
     "defaultTitle": "ZIIIILO | Studio tech à Douala",
     "defaultDescription": "ZIIIILO, studio tech à Douala : développement d’applications web et mobiles, solutions SaaS, intelligence artificielle et transformation digitale pour les entreprises."
   },
+  "seo": {
+    "_note": "Balises title et meta description (moteurs de recherche). Le titre visible (H1) reste celui de Figma. Le title est complet : le gabarit « | ZIIIILO » ne s’y ajoute pas.",
+    "accueil": {
+      "title": "ZIIIILO | Développement logiciel et applications à Douala",
+      "description": "ZIIIILO, entreprise technologique à Douala (Cameroun) : sites web, applications mobiles, logiciels sur mesure et transformation digitale pour les entreprises."
+    },
+    "services": {
+      "title": "Services numériques à Douala : web, mobile, logiciels | ZIIIILO",
+      "description": "Sites web, applications mobiles, logiciels sur mesure, automatisation, design et maintenance : les services de ZIIIILO pour les entreprises, depuis Douala."
+    },
+    "service-sites-web": {
+      "title": "Création de sites web et plateformes web à Douala | ZIIIILO",
+      "description": "Des sites et des plateformes web rapides, clairs et faciles à faire évoluer, pensés pour présenter votre activité et générer des demandes. ZIIIILO, Douala."
+    },
+    "service-applications-mobiles": {
+      "title": "Applications mobiles Android et iOS au Cameroun | ZIIIILO",
+      "description": "Des applications fluides et fiables pour rester proche de vos clients et équiper vos équipes sur le terrain. Conception et développement par ZIIIILO, à Douala."
+    },
+    "service-logiciels-sur-mesure": {
+      "title": "Logiciels sur mesure et de gestion au Cameroun | ZIIIILO",
+      "description": "Logiciels métiers, ERP, CRM et tableaux de bord conçus autour de vos processus pour centraliser vos données. Développement sur mesure par ZIIIILO, à Douala."
+    },
+    "service-transformation-digitale": {
+      "title": "Transformation digitale des entreprises au Cameroun | ZIIIILO",
+      "description": "Un accompagnement pour moderniser votre organisation étape par étape, avec des priorités claires et des équipes impliquées. ZIIIILO, Douala."
+    },
+    "service-ui-ux-design": {
+      "title": "Design UI/UX et prototypage d’applications | ZIIIILO",
+      "description": "Des interfaces claires et agréables, conçues avec vos utilisateurs et validées avant le développement. ZIIIILO, Douala."
+    },
+    "service-automatisation-integration": {
+      "title": "Automatisation des processus et intégration d’outils | ZIIIILO",
+      "description": "Automatiser les tâches répétitives et connecter vos outils pour que vos équipes se concentrent sur l’essentiel. ZIIIILO, Douala."
+    },
+    "service-conseil-architecture": {
+      "title": "Conseil technique et architecture logicielle | ZIIIILO",
+      "description": "Un regard technique pour sécuriser vos choix, concevoir une architecture solide et accompagner vos équipes. ZIIIILO, Douala."
+    },
+    "service-maintenance-evolution": {
+      "title": "Maintenance et modernisation d’applications | ZIIIILO",
+      "description": "Maintenir, sécuriser et faire évoluer vos applications pour qu’elles restent fiables et adaptées à votre activité. ZIIIILO, Douala."
+    },
+    "realisations": {
+      "title": "Réalisations : sites, applications et logiciels métiers | ZIIIILO",
+      "description": "Études de cas des projets conçus par ZIIIILO : produits internes, solutions métiers (traçabilité, prospection, pointage RH), sites web et applications mobiles."
+    },
+    "etude-cocoatrack": {
+      "title": "CocoaTrack, logiciel de traçabilité du cacao | ZIIIILO",
+      "description": "Solution métier interne de STE-SCPB : producteurs, parcelles, achats et OCR, analyse satellite, module usine et passeport lot, de la parcelle au produit fini."
+    },
+    "contact": {
+      "title": "Contact et demande de devis | ZIIIILO, Douala",
+      "description": "Décrivez votre projet de site web, d’application mobile, de logiciel sur mesure ou de transformation digitale. ZIIIILO, Bonamoussadi, Douala : +237 695 607 089."
+    },
+    "a-propos": {
+      "title": "À propos de ZIIIILO, entreprise technologique à Douala",
+      "description": "ZIIIILO SARL, entreprise technologique basée à Douala : notre histoire, notre mission, nos valeurs et notre manière de concevoir des solutions numériques."
+    },
+    "faq": {
+      "title": "FAQ : démarrer un projet web, mobile ou logiciel | ZIIIILO",
+      "description": "Démarrage d’un projet, étapes de développement, devis, solution sur mesure, accompagnement après le lancement : les réponses de ZIIIILO, à Douala."
+    },
+    "solutions": {
+      "title": "Produits SaaS ZIIIILO : FleetRent et DocCloud | ZIIIILO",
+      "description": "Les produits numériques conçus et développés par ZIIIILO à Douala : FleetRent pour la location de véhicules, DocCloud pour les documents perdus et retrouvés."
+    },
+    "produit-fleetrent": {
+      "title": "FleetRent, logiciel de gestion de location de véhicules | ZIIIILO"
+    },
+    "produit-doccloud": {
+      "title": "DocCloud, plateforme des documents perdus et retrouvés | ZIIIILO"
+    }
+  },
   "og": {
     "tagline": "Applications · SaaS · IA · Transformation digitale",
     "alt": "{title} | ZIIIILO"
@@ -134,7 +207,7 @@
       "badge": "Transformation digitale · Produits numériques",
       "badgeShort": "Transformation digitale · Produits",
       "title": "Nous imaginons et construisons les solutions numériques de demain.",
-      "subtitle": "ZIIIILO accompagne les entreprises dans leur transformation digitale et conçoit des applications, plateformes et produits technologiques qui transforment les idées en solutions concrètes.",
+      "subtitle": "Depuis Douala, ZIIIILO accompagne les entreprises dans leur transformation digitale et conçoit des sites web, applications mobiles et logiciels sur mesure qui transforment les idées en solutions concrètes.",
       "primary": "Parlons de votre projet",
       "secondary": "Découvrir nos solutions",
       "markers": {
@@ -656,6 +729,10 @@
     "benefitsEyebrow": "Vos bénéfices",
     "methodEyebrow": "Notre démarche",
     "methodTitle": "Cinq étapes pour avancer sereinement",
+    "relatedEyebrow": "Réalisations",
+    "relatedTitle": "Des projets qui illustrent ce service",
+    "relatedLink": "Voir le projet",
+    "relatedAll": "Voir toutes les réalisations",
     "faqEyebrow": "Questions fréquentes",
     "faqTitle": "Vos questions sur ce service",
     "ctaDescription": "Décrivez votre projet : nous revenons vers vous pour un premier échange et une proposition adaptée.",
@@ -15310,7 +15387,8 @@
       ],
       "linkLabel": "Voir la réalisation",
       "mentions": "Client : STE-SCPB · Réalisation : ZIIIILO SARL · Statut : solution métier interne · Visuels : maquettes conceptuelles, données fictives.",
-      "mentionsShort": "Client : STE-SCPB · Réalisation : ZIIIILO SARL · Solution métier interne · Maquettes conceptuelles, données fictives."
+      "mentionsShort": "Client : STE-SCPB · Réalisation : ZIIIILO SARL · Solution métier interne · Maquettes conceptuelles, données fictives.",
+      "serviceLink": "Service associé : logiciels et solutions de gestion sur mesure"
     },
     "cta": {
       "title": "L’ingénierie numérique au service de la traçabilité agricole.",

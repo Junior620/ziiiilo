@@ -54,7 +54,7 @@ Vérification automatique de toutes les pages Desktop (35 écrans), Mobile (35) 
 - ⏳ STE-SCPB : 3 captures mobiles à fournir (accueil, catalogue, demande de devis). Le site interdit l’affichage en cadre et sa version mobile ne s’affiche correctement qu’avec JavaScript dans une fenêtre de 390 px : captures à prendre sur téléphone, puis à insérer dans les composants « Placeholder/STE-SCPB — Capture mobile à insérer » (231:134, 231:140, 231:146).
 - ✅ Corrigé — SCPB Commercial : prospect fictif renommé « Distributeur fictif A ».
 - ✅ Complété — Tablette (834 px) : Accueil et Contact, plus Services, Solutions, À propos, Réalisations, FAQ, Mentions légales, Politique de confidentialité et 404, déclinés depuis le mobile (une colonne élargie, marges de 40 px). Pages produit, détails de service et études de réalisation : appliquer les règles responsives du §5.
-- Version anglaise : prévue (routes `/en/…`), aucun écran traduit.
+- Version anglaise : parcours prioritaire publié le 29/11/2026 sans relecture préalable (voir §10), aucun écran Figma traduit.
 
 ### À ne pas coder
 
@@ -1559,8 +1559,10 @@ Avec `prefers-reduced-motion: reduce` : aucun défilement de caractères, aucun 
 | --- | --- |
 | Langue par défaut | Français, `/fr/…` (ou racine sans préfixe selon le choix d’hébergement) |
 | Anglais | `/en/…` avec slugs traduits (`/en/about`, `/en/work`, etc.) |
-| Contenus | Seul le français est rédigé dans Figma. La version anglaise est à traduire et à faire relire par ZIIIILO avant mise en ligne ; en attendant, ne pas publier `/en`. |
-| Sélecteur | Bouton « FR » du header : bascule vers la même page dans l’autre langue. |
+| Contenus | Seul le français est rédigé dans Figma. **Dérogation du 29/11/2026 (décision du propriétaire, mission SEO)** : `/en` est publié avant relecture, limité au parcours prioritaire (liste ci-dessous). Les autres pages anglaises répondent 404 et les liens anglais vers elles ouvrent la page française (`hrefLang="fr"`). |
+| Pages anglaises publiées | Source unique : `src/i18n/pages.ts`. Accueil `/en`, `/en/services` et ses 8 détails, `/en/work` (liste), `/en/work/cocoatrack` (si `publication.cocoatrack`), `/en/about`, `/en/faq`, `/en/contact`. Restent en français : Solutions, FleetRent, DocCloud, les autres études, les 4 pages légales. |
+| Relecture à faire par ZIIIILO | Toutes les pages ci-dessus (`src/content/en.json`), en priorité : accueil, `/en/services/logiciels-sur-mesure`, `/en/contact` (messages d’erreur et confirmation compris), `/en/work/cocoatrack`. |
+| Sélecteur | `LanguageSwitch` : « FR · EN » dans le header desktop, « Français · English » dans le menu mobile. Vrais liens vers la même page dans l’autre langue (`lang`, `hrefLang`), affichés seulement si la page existe dans les deux langues. |
 | Balisage | `<html lang>` dynamique, balises `hreflang` alternées, `og:locale`. |
 | Textes longs | Prévoir environ 15 % de longueur en plus pour l’anglais dans les boutons et les titres (pas de largeur fixe). |
 
