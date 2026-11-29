@@ -1,6 +1,6 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 import { getTranslations } from "next-intl/server";
-import type { ComponentProps, ReactNode } from "react";
+import { Fragment, type ComponentProps, type ReactNode } from "react";
 import { Logo } from "@/components/brand/Logo";
 import { CookieSettingsLink } from "@/components/cookies/CookieSettingsLink";
 import { Button } from "@/components/ui/Button";
@@ -47,14 +47,21 @@ export async function SiteFooter() {
             {/* Mobile : Services (4 + tous) | Entreprise */}
             <div className="grid grid-cols-2 gap-16 desktop:contents">
               <FooterColumn title={t("columns.services")}>
+                {/* Offre IA (v3.2) : en tête en desktop, après « Transformation digitale » en mobile. */}
+                <FooterLink href="/services/ia-automatisation" className="hidden desktop:block">
+                  {t("services.ia")}
+                </FooterLink>
                 {services.map((s, i) => (
-                  <FooterLink
-                    key={s.label}
-                    href={s.href}
-                    className={i >= 4 ? "hidden desktop:block" : undefined}
-                  >
-                    {s.label}
-                  </FooterLink>
+                  <Fragment key={s.label}>
+                    <FooterLink href={s.href} className={i >= 4 ? "hidden desktop:block" : undefined}>
+                      {s.label}
+                    </FooterLink>
+                    {i === 3 && (
+                      <FooterLink href="/services/ia-automatisation" className="desktop:hidden">
+                        {t("services.ia")}
+                      </FooterLink>
+                    )}
+                  </Fragment>
                 ))}
                 <FooterLink href="/services" className="desktop:hidden">
                   {t("seeAllServices")}

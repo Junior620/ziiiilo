@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { ETUDES } from "@/components/etudes/registry";
+import { IaEtudeLink } from "@/components/sections/ia/IaEtudeLink";
+import { IA_LINKED_ETUDES } from "@/data/ia";
 import { getEtudes } from "@/data/realisations";
 import { buildMetadata } from "@/lib/seo";
 
@@ -27,10 +29,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
-/** Étude de réalisation : une page par slug (registre `components/etudes`), 404 sinon. */
+const iaLinked = (slug: string): slug is (typeof IA_LINKED_ETUDES)[number] =>
+  (IA_LINKED_ETUDES as readonly string[]).includes(slug);
+
+/**
+ * Étude de réalisation : une page par slug (registre `components/etudes`), 404 sinon. Les études
+ * qui relèvent de l'IA se terminent par le lien vers l'offre IA & Automatisation (v3.2).
+ */
 export default async function EtudeRoute({ params }: Props) {
   const { slug } = await params;
   if (!isEtude(slug)) notFound();
   const { default: EtudePage } = await ETUDES[slug]();
-  return <EtudePage />;
+  return (
+    <>
+      <EtudePage />
+      {iaLinked(slug) && <IaEtudeLink slug={slug} />}
+    </>
+  );
 }

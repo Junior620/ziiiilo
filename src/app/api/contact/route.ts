@@ -1,13 +1,21 @@
 import { Resend } from "resend";
 import { site } from "@/config/site";
-import { contactSchema, type ContactData } from "@/lib/contact";
+import {
+  contactSchema,
+  IA_PROJECT_TYPE,
+  iaProjectSchema,
+  type ContactData,
+  type IaProjectData,
+} from "@/lib/contact";
 import fr from "@/content/fr.json";
 
 /**
  * POST /api/contact : envoi du formulaire de contact (docs/DESIGN.md §9).
  * Validation zod (même schéma que le formulaire), champ piège, limite de débit (Upstash Redis
  * si configuré, sinon mémoire du serveur), envoi via Resend (RESEND_API_KEY, CONTACT_TO_EMAIL,
- * CONTACT_FROM_EMAIL). Réponses : 200 { ok } · 400 { error: "invalid", fields } · 429 · 503 · 502.
+ * CONTACT_FROM_EMAIL). Le formulaire Projet IA de /services/ia-automatisation envoie
+ * `type: "projet-ia"` (schéma `iaProjectSchema` : secteur, besoin, outils).
+ * Réponses : 200 { ok } · 400 { error: "invalid", fields } · 429 · 503 · 502.
  */
 
 const WINDOW_S = 600;
@@ -49,9 +57,23 @@ const labels = fr.contact.form;
 const escape = (s: string) =>
   s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 
+type Row = [string, string | undefined];
+
+function mail(rows: Row[], message: string, subject: string) {
+  const filled = rows.filter((r): r is [string, string] => !!r[1]);
+  const text = [...filled.map(([k, v]) => `${k} : ${v}`), "", message].join("\n");
+  const html = `<table cellpadding="6">${filled
+    .map(([k, v]) => `<tr><th align="left">${escape(k)}</th><td>${escape(v)}</td></tr>`)
+    .join("")}</table><p style="white-space:pre-wrap">${escape(message)}</p>`;
+  return { text, html, subject };
+}
+
+/** Langue de la page d'envoi : une demande venue de /en appelle une réponse en anglais. */
+const tagOf = (locale: string) => (locale === "en" ? " [EN]" : "");
+
 function render(data: ContactData, locale: string) {
   const types = data.projectTypes.map((t) => labels.projectTypes.options[t]).join(", ");
-  const rows: [string, string | undefined][] = [
+  const rows: Row[] = [
     [labels.name.label, data.name],
     [labels.company.label, data.company],
     [labels.email.label, data.email],
@@ -60,14 +82,24 @@ function render(data: ContactData, locale: string) {
     [labels.budget.label, data.budget],
     [labels.timeline.label, data.timeline],
   ];
-  const filled = rows.filter((r): r is [string, string] => !!r[1]);
-  const text = [...filled.map(([k, v]) => `${k} : ${v}`), "", data.message].join("\n");
-  const html = `<table cellpadding="6">${filled
-    .map(([k, v]) => `<tr><th align="left">${escape(k)}</th><td>${escape(v)}</td></tr>`)
-    .join("")}</table><p style="white-space:pre-wrap">${escape(data.message)}</p>`;
-  // Langue de la page d'envoi : une demande venue de /en appelle une réponse en anglais.
-  const tag = locale === "en" ? " [EN]" : "";
-  return { text, html, subject: `Nouvelle demande de projet${tag} : ${data.name}` };
+  return mail(rows, data.message, `Nouvelle demande de projet${tagOf(locale)} : ${data.name}`);
+}
+
+const ia = fr.ia;
+
+function renderIa(data: IaProjectData, locale: string) {
+  const rows: Row[] = [
+    [ia.form.name.label, data.name],
+    [ia.form.company.label, data.company],
+    [ia.form.email.label, data.email],
+    [ia.form.phone.label, data.phone],
+    [ia.form.sector.label, ia.sectors.items[data.sector].label],
+    [ia.form.need.legend, ia.form.need.options[data.need]],
+    [ia.form.tools.label, data.tools],
+    [ia.form.budget.label, data.budget],
+    [ia.form.timeline.label, data.timeline],
+  ];
+  return mail(rows, data.description, `Nouvelle demande Projet IA${tagOf(locale)} : ${data.name}`);
 }
 
 export async function POST(request: Request) {
@@ -83,7 +115,8 @@ export async function POST(request: Request) {
     return Response.json({ ok: true });
   }
 
-  const parsed = contactSchema.safeParse(body);
+  const isIa = (body as { type?: unknown } | null)?.type === IA_PROJECT_TYPE;
+  const parsed = isIa ? iaProjectSchema.safeParse(body) : contactSchema.safeParse(body);
   if (!parsed.success) {
     const fields = [...new Set(parsed.error.issues.map((i) => String(i.path[0])))];
     return Response.json({ error: "invalid", fields }, { status: 400 });
@@ -101,12 +134,14 @@ export async function POST(request: Request) {
   const from = process.env.CONTACT_FROM_EMAIL;
   const to = process.env.CONTACT_TO_EMAIL || site.contact.email;
   const locale = (body as { locale?: unknown }).locale === "en" ? "en" : "fr";
-  const mail = render(parsed.data, locale);
+  const message = isIa
+    ? renderIa(parsed.data as IaProjectData, locale)
+    : render(parsed.data as ContactData, locale);
 
   if (!apiKey || !from) {
     if (process.env.NODE_ENV !== "production" || process.env.CONTACT_SIMULATE === "1") {
       // Développement et tests (CONTACT_SIMULATE=1) sans service d'e-mail : demande journalisée.
-      console.info("[contact] Envoi simulé (RESEND_API_KEY / CONTACT_FROM_EMAIL absents)\n" + mail.text);
+      console.info("[contact] Envoi simulé (RESEND_API_KEY / CONTACT_FROM_EMAIL absents)\n" + message.text);
       return Response.json({ ok: true, simulated: true });
     }
     return Response.json({ error: "not_configured" }, { status: 503 });
@@ -117,9 +152,9 @@ export async function POST(request: Request) {
     from,
     to,
     replyTo: parsed.data.email,
-    subject: mail.subject,
-    text: mail.text,
-    html: mail.html,
+    subject: message.subject,
+    text: message.text,
+    html: message.html,
   });
   if (error) {
     console.error("[contact] Resend :", error.name);

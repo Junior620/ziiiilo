@@ -12,6 +12,7 @@ export type PageHref = string | { pathname: string; params?: Record<string, unkn
 const ENGLISH_STATIC: ReadonlySet<Pathname> = new Set<Pathname>([
   "/",
   "/services",
+  "/services/ia-automatisation",
   "/realisations",
   "/a-propos",
   "/faq",

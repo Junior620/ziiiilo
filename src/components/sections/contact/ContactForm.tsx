@@ -8,6 +8,7 @@ import {
   MoreHorizontal,
   RefreshCw,
   Smartphone,
+  Sparkles,
   Workflow,
   type LucideIcon,
 } from "lucide-react";
@@ -37,6 +38,7 @@ const TYPE_ICONS: Record<ProjectType, LucideIcon> = {
   software: Layers,
   transformation: RefreshCw,
   automation: Workflow,
+  ai: Sparkles,
   consulting: Compass,
   other: MoreHorizontal,
 };

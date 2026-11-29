@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { CtaSection } from "@/components/layout/CtaSection";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { ServicesList } from "@/components/sections/services/ServicesList";
+import { IaOfferBlock } from "@/components/sections/ia/IaOfferBlock";
 import { ServicesNav } from "@/components/sections/services/ServicesNav";
 import { Button } from "@/components/ui/Button";
 import { SERVICES } from "@/data/services";
@@ -15,7 +16,8 @@ export async function generateMetadata(): Promise<Metadata> {
 
 /**
  * Services : Figma 13:861 (desktop), 23:760 (mobile), 378:2099 (tablette) : en-tête, accès rapide,
- * 10 services (blocs alternés en desktop, accordéons en mobile) avec leurs exemples, CTA.
+ * bloc de l'offre IA (v3.2), 10 services (blocs alternés en desktop, accordéons en mobile) avec
+ * leurs exemples, CTA.
  */
 export default async function ServicesPage() {
   const t = await getTranslations("services");
@@ -47,9 +49,14 @@ export default async function ServicesPage() {
               {t("header.secondary")}
             </Button>
           </div>
-          <ServicesNav label={t("nav.label")} items={nav} />
+          <ServicesNav
+            label={t("nav.label")}
+            items={nav}
+            lead={{ href: "/services/ia-automatisation", label: t("nav.ia") }}
+          />
         </div>
       </PageHeader>
+      <IaOfferBlock variant="services" />
       <ServicesList />
       <CtaSection
         title={t("cta.title")}

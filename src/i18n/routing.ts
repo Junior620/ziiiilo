@@ -17,6 +17,8 @@ export const routing = defineRouting({
   pathnames: {
     "/": "/",
     "/services": "/services",
+    // Offre IA (v3.2) : page statique, prioritaire sur le gabarit de détail ; adresse anglaise traduite.
+    "/services/ia-automatisation": { fr: "/services/ia-automatisation", en: "/services/ai-automation" },
     "/services/[slug]": "/services/[slug]",
     "/solutions": "/solutions",
     "/solutions/fleetrent": "/solutions/fleetrent",

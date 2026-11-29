@@ -20,10 +20,11 @@ const hiddenPrefixes = routing.locales
  */
 const knownSlugs: Record<string, ReadonlySet<string>> = {
   realisations: new Set(getEtudes().map((r) => r.slug)),
-  services: new Set(getServicesWithDetail().map((s) => s.slug)),
+  // « ia-automatisation » est une page statique (prioritaire sur `[slug]`), pas un service détaillé.
+  services: new Set([...getServicesWithDetail().map((s) => s.slug), "ia-automatisation"]),
 };
 const englishPublished = englishPaths();
-const dynamicRoute =new RegExp(`^(?:/${routing.defaultLocale})?/(realisations|services)/([^/]+)/?$`);
+const dynamicRoute = new RegExp(`^(?:/${routing.defaultLocale})?/(realisations|services)/([^/]+)/?$`);
 
 /** Page introuvable (404) sans redirection : la route attrape-tout appelle notFound(). */
 function notFoundRewrite(request: NextRequest) {

@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronRight, Mail, Menu, Phone, X } from "lucide-react";
+import { ChevronRight, Mail, Menu, Phone, Sparkles, X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
@@ -171,6 +171,7 @@ function MobileMenu({
   const a11y = useTranslations("a11y");
   const reduce = useReducedMotion();
   const panel = useRef<HTMLDivElement>(null);
+  const iaActive = usePathname() === "/services/ia-automatisation";
 
   useEffect(() => {
     if (!open) return;
@@ -238,6 +239,23 @@ function MobileMenu({
                     {t(item.key)}
                     <ChevronRight aria-hidden size={20} strokeWidth={1.75} />
                   </Link>
+                  {/* Sous-lien de l'offre IA (v3.2, 525:9890), en retrait sous Services. */}
+                  {item.key === "services" && (
+                    <Link
+                      href="/services/ia-automatisation"
+                      onClick={onClose}
+                      aria-current={iaActive ? "page" : undefined}
+                      className={cn(
+                        "flex min-h-touch items-center gap-10 border-b border-border-inverse py-10 pl-20 text-body-l",
+                        iaActive
+                          ? "text-text-accent-on-dark"
+                          : "text-text-inverse-muted hover:text-text-inverse",
+                      )}
+                    >
+                      <Sparkles aria-hidden size={18} strokeWidth={1.75} className="text-accent-cyan" />
+                      {t("ia")}
+                    </Link>
+                  )}
                 </motion.li>
               ))}
             </ul>

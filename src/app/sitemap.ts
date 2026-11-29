@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const hrefs: Href[] = [
     "/",
     "/services",
+    "/services/ia-automatisation",
     ...getServicesWithDetail().map(({ slug }) => ({
       pathname: "/services/[slug]" as const,
       params: { slug },

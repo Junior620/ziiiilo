@@ -23,6 +23,7 @@ function ogIdFor(href: Href): string {
   if (pathname === "/") return "accueil";
   if (pathname === "/realisations/[slug]") return `etude-${slug}`;
   if (pathname === "/services/[slug]") return `service-${slug}`;
+  if (pathname === "/services/ia-automatisation") return "service-ia-automatisation";
   if (pathname.startsWith("/solutions/")) return `produit-${pathname.slice("/solutions/".length)}`;
   return pathname.slice(1);
 }

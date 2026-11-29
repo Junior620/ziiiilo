@@ -65,6 +65,10 @@
     "faq": {
       "title": "FAQ: starting a web, mobile or software project | ZIIIILO",
       "description": "Starting a project, development steps, quotes, custom solutions and support after launch: answers from ZIIIILO, a software company in Douala, Cameroon."
+    },
+    "service-ia-automatisation": {
+      "title": "AI and process automation for businesses in Cameroon | ZIIIILO",
+      "description": "AI assistants, task automation, document processing and AI integration in your software: ZIIIILO studies your need, with human control over sensitive steps."
     }
   },
   "og": {
@@ -103,7 +107,8 @@
       "en": "English"
     },
     "contactDirect": "Direct contact",
-    "language": "Language"
+    "language": "Language",
+    "ia": "AI & Automation"
   },
   "footer": {
     "columns": {
@@ -114,6 +119,7 @@
       "follow": "Follow us"
     },
     "services": {
+      "ia": "AI & Automation",
       "sites-web": "Web development",
       "applications-mobiles": "Mobile apps",
       "logiciels-sur-mesure": "Custom software",
@@ -446,7 +452,8 @@
       "secondary": "Discover our method"
     },
     "nav": {
-      "label": "Quick access to services"
+      "label": "Quick access to services",
+      "ia": "AI & Automation"
     },
     "listTitle": "Our services",
     "hint": "Tap a service to show the details.",
@@ -459,7 +466,8 @@
       "detail": "See the service details",
       "example": "Example project",
       "skills": "Skills involved:",
-      "seeRealisation": "View the project"
+      "seeRealisation": "View the project",
+      "iaOffer": "Discover the AI offer"
     },
     "items": {
       "sites-web": {
@@ -1402,6 +1410,747 @@
       }
     }
   },
+  "ia": {
+    "breadcrumb": "AI & Automation",
+    "hero": {
+      "badge": "New offer · ZIIIILO AI & Automation",
+      "badgeShort": "ZIIIILO AI & Automation",
+      "title": "What if artificial intelligence worked for your business too?",
+      "lead": "Automate repetitive tasks, simplify your operations and work more efficiently with artificial intelligence solutions designed around your needs.",
+      "leadShort": "Automate repetitive tasks, simplify your operations and work more efficiently with AI solutions designed around your needs.",
+      "primary": "Discuss my AI project",
+      "secondary": "Explore the possibilities",
+      "note": "You do not need to know how AI works to get started. Tell us what you need, and we help you identify and build the right solution.",
+      "noteShort": "No need to know how AI works to get started: tell us what you need, and we help you build the right solution."
+    },
+    "ecosystem": {
+      "label": "Illustration: documents, messaging, CRM and workflows connected to the ZIIIILO AI engine, which feeds a shared dashboard.",
+      "engine": "AI engine · ZIIIILO",
+      "nodes": {
+        "documents": {
+          "title": "Documents",
+          "text": "Invoices · contracts"
+        },
+        "messages": {
+          "title": "Messaging",
+          "text": "Incoming requests"
+        },
+        "crm": {
+          "title": "CRM",
+          "text": "Prospects · clients"
+        },
+        "workflows": {
+          "title": "Workflows",
+          "text": "Steps · approvals"
+        }
+      }
+    },
+    "constat": {
+      "eyebrow": "The problem",
+      "title": "Does your team spend too much time on repetitive tasks?",
+      "description": "In many companies, the same operations come back every day and take up valuable time.",
+      "descriptionShort": "In many companies, the same operations come back every day.",
+      "quote": "Your people should spend more time on important decisions than on repetitive tasks.",
+      "tasksLabel": "Common repetitive tasks",
+      "tasks": {
+        "copy": "Copying information between several software tools",
+        "invoices": "Entering invoices by hand",
+        "questions": "Answering the same customer questions",
+        "reports": "Preparing recurring reports",
+        "search": "Searching for information across dozens of documents",
+        "appointments": "Scheduling appointments and follow-ups",
+        "emails": "Sorting emails",
+        "excel": "Consolidating several Excel files",
+        "prospects": "Tracking prospects by hand",
+        "documents": "Producing the same documents again and again"
+      },
+      "tasksShort": {
+        "search": "Searching across dozens of documents",
+        "appointments": "Scheduling appointments and follow-ups",
+        "documents": "Producing the same documents"
+      },
+      "conceptual": "Conceptual illustration",
+      "before": {
+        "badge": "Before",
+        "text": "Scattered tasks, multiple files, manual data entry and time-consuming processes.",
+        "files": [
+          "Invoice_0412.pdf",
+          "Sales_v3_FINAL.xlsx",
+          "Re: Re: quote?",
+          "CRM_export (2).csv",
+          "Customer follow-up: to do",
+          "Monthly report: copy/paste"
+        ]
+      },
+      "after": {
+        "badge": "With the right automation",
+        "text": "Centralised processes, synchronised data, targeted human approvals and simpler tracking.",
+        "sources": {
+          "title": "Sources",
+          "text": "Emails, documents, forms",
+          "items": ["Emails", "Documents", "Forms"]
+        },
+        "steps": {
+          "process": {
+            "title": "Automated processing",
+            "text": "Extraction, sorting, synchronisation"
+          },
+          "human": {
+            "title": "Human approval",
+            "text": "Sensitive cases are checked"
+          },
+          "tracking": {
+            "title": "Central tracking",
+            "text": "A shared dashboard"
+          }
+        },
+        "statuses": ["Received", "Processed", "To approve", "Approved"]
+      }
+    },
+    "profiles": {
+      "eyebrow": "Who is it for?",
+      "title": "Wherever you are starting from, we help you move forward.",
+      "description": "No need to be an expert: we start from your business, not from the technology.",
+      "descriptionShort": "We start from your business, not from the technology.",
+      "items": {
+        "diagnostic": {
+          "title": "You are losing time, without knowing which technology to choose",
+          "text": "Together we identify the tasks to automate and the realistic options, before any development spending.",
+          "textShort": "Together we identify the tasks to automate and the realistic options.",
+          "cta": "Request an assessment"
+        },
+        "software": {
+          "title": "You already use software",
+          "text": "We look at adding AI features to your website, business software, ERP, CRM or app, without necessarily rebuilding everything.",
+          "textShort": "We look at adding AI features to your tools, without necessarily rebuilding everything.",
+          "cta": "Add AI to my application"
+        },
+        "idea": {
+          "title": "You have an idea for an intelligent application",
+          "text": "We work on the design, prototype, development and integration of your product.",
+          "textShort": "We work from design to prototype, development and integration.",
+          "cta": "Present my idea"
+        }
+      }
+    },
+    "solutions": {
+      "eyebrow": "Our solutions",
+      "title": "Our artificial intelligence solutions",
+      "description": "AI can support many processes, as soon as a relevant, technically feasible and economically justified use case is identified.",
+      "descriptionShort": "AI can support many processes, as soon as a relevant, feasible and economically justified use case is identified.",
+      "scrollHint": "Scroll through the 8 solutions",
+      "examples": "Examples",
+      "cta": "Discuss this solution",
+      "items": {
+        "assistants": {
+          "title": "Custom AI assistants",
+          "text": "Assistants designed for your organisation, relying only on the information you authorise.",
+          "examples": [
+            "Internal assistant for your staff",
+            "Document search assistant",
+            "Sales, HR or IT support assistant",
+            "Querying the company information you authorise"
+          ]
+        },
+        "chatbots": {
+          "title": "Chatbots & customer service",
+          "text": "Conversational assistants for your websites, apps and compatible communication channels.",
+          "examples": [
+            "Answers to frequently asked questions",
+            "Routing and qualifying requests",
+            "Collecting the information needed for an intervention",
+            "Handing over to a human advisor"
+          ]
+        },
+        "workflows": {
+          "title": "Task and workflow automation",
+          "text": "We connect your tools to automate the operations that come back every day.",
+          "examples": [
+            "Logging customer requests",
+            "Synchronising data between tools",
+            "Automatic notifications and reports",
+            "Approval and hand-off between departments"
+          ]
+        },
+        "documents": {
+          "title": "Intelligent document management",
+          "text": "Fewer manual operations on your files, with human approval for sensitive information.",
+          "examples": [
+            "Automated invoice reading",
+            "Extracting and filing information",
+            "Searching contracts",
+            "Spotting missing fields"
+          ]
+        },
+        "commercial": {
+          "title": "Sales & marketing automation",
+          "text": "Tools for your sales teams, under human control and in line with the rules that apply to prospecting.",
+          "examples": [
+            "Prospect qualification and segmentation",
+            "Drafting personalised emails",
+            "Tracking opportunities",
+            "Conversation summaries"
+          ]
+        },
+        "donnees": {
+          "title": "Data analysis & predictive AI",
+          "text": "Analytics platforms to understand your business. Results always show their limits and their level of validation.",
+          "examples": [
+            "Dashboards and sales analysis",
+            "Demand forecasting",
+            "Anomaly detection",
+            "Time series analysis"
+          ]
+        },
+        "agents": {
+          "title": "AI agents & orchestration",
+          "text": "Systems that carry out defined steps of a workflow, under appropriate control, never fully autonomous.",
+          "examples": [
+            "Collecting information and preparing a file",
+            "Querying authorised tools",
+            "Producing a summary and suggesting an action",
+            "Triggering a process after approval"
+          ]
+        },
+        "integration": {
+          "title": "AI integration in your applications",
+          "text": "Already have a website, business software, an ERP, a CRM or an app? We look at adding AI features without necessarily rebuilding everything.",
+          "examples": [
+            "Smart search and automatic summaries",
+            "Contextual assistant",
+            "Document generation and file analysis",
+            "Recommendations and procedure automation"
+          ],
+          "cta": "Add AI to my application"
+        }
+      },
+      "integration": {
+        "eyebrow": "Integration with what you have",
+        "title": "Already have software? Let’s add intelligence to it.",
+        "text": "Website, business software, mobile app, ERP, CRM or SaaS platform: ZIIIILO looks at adding AI features to your current tools, without necessarily rebuilding your whole application.",
+        "textShort": "Website, business software, mobile app, ERP, CRM or SaaS: we look at adding AI features without necessarily rebuilding everything.",
+        "points": [
+          "Prior review of your APIs, data and infrastructure",
+          "Gradual integration, one feature at a time",
+          "Human control over sensitive actions"
+        ],
+        "pointsShort": [
+          "Prior review of your APIs, data and infrastructure",
+          "Gradual integration",
+          "Human control over sensitive actions"
+        ],
+        "cta": "Add AI to my application",
+        "visual": {
+          "label": "Illustration: an AI module connected through a secure API to existing business software.",
+          "app": "Your business software",
+          "assistant": "Contextual assistant",
+          "suggestion": "Suggestion to approve",
+          "ask": "Ask a question…",
+          "api": "Secure API",
+          "module": "AI module",
+          "features": [
+            "Smart search",
+            "Automatic summary",
+            "Document generation",
+            "Recommendations",
+            "Procedure automation"
+          ],
+          "platforms": ["Website", "Business software", "Mobile app", "ERP", "CRM", "SaaS platform"]
+        }
+      }
+    },
+    "sectors": {
+      "eyebrow": "By sector",
+      "title": "Whatever your sector, let’s explore what AI can improve.",
+      "description": "Select your field to discover three possible use cases.",
+      "descriptionShort": "Scroll through the sectors and pick yours.",
+      "listLabel": "Business sectors",
+      "useCases": "Possible use cases",
+      "warning": "These use cases are leads: their feasibility is confirmed after an audit of your processes, data and tools.",
+      "cta": "Study my case",
+      "items": {
+        "commerce": {
+          "label": "Retail and distribution",
+          "cases": ["Sales analysis", "Assistant to answer customers", "Managing and qualifying requests"]
+        },
+        "services": {
+          "label": "Services and administration",
+          "cases": [
+            "Sorting and routing incoming requests",
+            "Preparing standard letters and documents",
+            "Tracking files and follow-ups"
+          ]
+        },
+        "finance": {
+          "label": "Finance and accounting",
+          "cases": ["Extracting invoice data", "Preparing reconciliations", "Detecting certain anomalies"]
+        },
+        "rh": {
+          "label": "Human resources",
+          "cases": ["Organising applications", "Searching internal procedures", "Document preparation"]
+        },
+        "sante": {
+          "label": "Health and professional services",
+          "cases": [
+            "Appointment booking and reminders",
+            "Searching internal documentation",
+            "Preparing reports for a professional to approve"
+          ]
+        },
+        "agriculture": {
+          "label": "Agriculture and agribusiness",
+          "cases": ["Processing field data", "Geospatial analysis", "Help with tracking operations"]
+        },
+        "logistique": {
+          "label": "Logistics and transport",
+          "cases": [
+            "Shipment tracking and notifications",
+            "Reading transport documents",
+            "Consolidating fleet data"
+          ]
+        },
+        "immobilier": {
+          "label": "Real estate",
+          "cases": ["Qualifying viewing requests", "Preparing tenant files", "Searching contracts and leases"]
+        },
+        "education": {
+          "label": "Education and training",
+          "cases": [
+            "Assistant for frequently asked questions",
+            "Preparing materials from your content",
+            "Tracking enrolments"
+          ]
+        },
+        "industrie": {
+          "label": "Industry",
+          "cases": [
+            "Consolidating production reports",
+            "Searching procedures and technical sheets",
+            "Detecting discrepancies in readings"
+          ]
+        },
+        "marketing": {
+          "label": "Marketing and communication",
+          "cases": ["Preparing content for approval", "Monitoring and summaries", "Contact segmentation"]
+        },
+        "autres": {
+          "label": "Other activities",
+          "cases": [
+            "Assessing your processes",
+            "Identifying repetitive tasks",
+            "Proposing a first automation"
+          ]
+        }
+      }
+    },
+    "demos": {
+      "eyebrow": "Concrete examples",
+      "title": "See what automation can change day to day.",
+      "description": "Four conceptual demonstrations. At every sensitive step, a person stays in control.",
+      "descriptionShort": "At every sensitive step, a person stays in control.",
+      "tabsLabel": "Demonstrations",
+      "system": "The system",
+      "human": "Human approval",
+      "fictive": "Fictitious data",
+      "note": "Conceptual demonstration with fictitious data: an example of a solution we could propose, not a product already delivered.",
+      "items": {
+        "factures": {
+          "title": "Invoice processing",
+          "trigger": "An invoice arrives by email.",
+          "steps": [
+            "Retrieves the document",
+            "Extracts its information",
+            "Identifies the fields",
+            "Prepares an entry or a record",
+            "Submits the information for checking",
+            "Saves after approval"
+          ],
+          "mockup": {
+            "invoice": "Invoice",
+            "supplier": "Supplier Alpha (fictitious)",
+            "number": "No. F-2026-0142",
+            "date": "Date: 12/11/2026",
+            "total": "Total incl. tax: 1,250,000 FCFA",
+            "due": "Due date: missing",
+            "sheet": "Automatically prepared record",
+            "fields": [
+              {
+                "label": "Supplier",
+                "value": "Supplier Alpha (fictitious)"
+              },
+              {
+                "label": "Invoice no.",
+                "value": "F-2026-0142"
+              },
+              {
+                "label": "Date",
+                "value": "12/11/2026"
+              },
+              {
+                "label": "Total incl. tax",
+                "value": "1,250,000 FCFA"
+              }
+            ],
+            "dueLabel": "Due date",
+            "dueValue": "Not found, to complete",
+            "check": "1 field to check",
+            "fix": "Correct",
+            "validate": "Approve and save"
+          }
+        },
+        "assistant": {
+          "title": "Document assistant",
+          "trigger": "A staff member asks a question.",
+          "steps": [
+            "Searches the authorised documents",
+            "Identifies the relevant passages",
+            "Prepares an answer",
+            "Shows the sources",
+            "Flags when information is insufficient"
+          ],
+          "mockup": {
+            "question": "What is the procedure for a purchase request?",
+            "answer": "According to the internal “Purchasing” procedure (v2), a request must be approved by the head of department before it is sent to the purchasing team.",
+            "sources": "Sources",
+            "sourceItems": ["Purchasing procedure v2 · p. 3", "Internal memo (fictitious)"],
+            "question2": "What is the ceiling for urgent purchases?",
+            "answer2": "Insufficient information: I could not find this figure in the authorised documents. Please contact the purchasing team."
+          }
+        },
+        "prospects": {
+          "title": "Prospect management",
+          "trigger": "A sales enquiry arrives.",
+          "steps": [
+            "Logs the prospect",
+            "Structures the information",
+            "Prepares a reply",
+            "Submits the message to the salesperson",
+            "Updates the tracking after approval"
+          ],
+          "mockup": {
+            "company": "Company Beta (fictitious)",
+            "fields": [
+              {
+                "label": "Source",
+                "value": "Website form"
+              },
+              {
+                "label": "Sector",
+                "value": "Distribution"
+              },
+              {
+                "label": "Need",
+                "value": "Quote for stock management software"
+              },
+              {
+                "label": "Priority",
+                "value": "To be confirmed by the salesperson"
+              }
+            ],
+            "reply": "Prepared reply",
+            "draft": "Draft to approve",
+            "message": [
+              "Hello,",
+              "Thank you for your enquiry about managing your stock. So that we can suggest a suitable solution, could we have a 30-minute call this week about how you work today?",
+              "Kind regards,"
+            ],
+            "edit": "Edit",
+            "send": "Approve and send"
+          }
+        },
+        "reporting": {
+          "title": "Automated reporting",
+          "trigger": "Data from several tools is collected and consolidated.",
+          "steps": [
+            "Collects data from the connected tools",
+            "Consolidates and checks discrepancies",
+            "Prepares indicators and alerts",
+            "Writes a summary",
+            "Produces the periodic report, to review"
+          ],
+          "mockup": {
+            "kpis": [
+              {
+                "label": "Requests handled",
+                "value": "128"
+              },
+              {
+                "label": "Average lead time",
+                "value": "2.4 d"
+              },
+              {
+                "label": "Pending files",
+                "value": "9"
+              },
+              {
+                "label": "Follow-up rate",
+                "value": "n/a"
+              }
+            ],
+            "chart": "Consolidated activity (4 tools)",
+            "alerts": "Alerts",
+            "alertItems": [
+              "Discrepancy found in a reading",
+              "3 files are past their deadline",
+              "Weekly summary ready"
+            ],
+            "report": "Monthly report",
+            "review": "Review the report"
+          }
+        }
+      }
+    },
+    "method": {
+      "eyebrow": "How we support you",
+      "title": "You have a need. We build the solution.",
+      "description": "A six-step method, from the first conversation to the follow-up of your solution.",
+      "descriptionShort": "Six steps, from the first conversation to follow-up.",
+      "steps": {
+        "exchange": {
+          "title": "First conversation",
+          "text": "Understanding your business and your difficulties."
+        },
+        "diagnosis": {
+          "title": "Process assessment",
+          "text": "Identifying repetitive operations and the opportunities for automation."
+        },
+        "feasibility": {
+          "title": "Feasibility study",
+          "text": "Review of the data, existing tools, budget, risks and relevance of AI."
+        },
+        "prototype": {
+          "title": "Design and prototype",
+          "text": "Presentation of a suitable solution, testable before development."
+        },
+        "build": {
+          "title": "Development and integration",
+          "text": "Building the features and connecting them to the tools involved."
+        },
+        "follow": {
+          "title": "Testing, support and evolution",
+          "text": "Approval, training and follow-up on the terms agreed."
+        }
+      }
+    },
+    "tech": {
+      "eyebrow": "Our technologies",
+      "title": "The right technologies for the right needs.",
+      "description": "We choose tools based on your needs, constraints and budget, never the other way round.",
+      "descriptionShort": "Tools are chosen based on your needs, constraints and budget.",
+      "families": {
+        "generative": {
+          "title": "Generative AI",
+          "tools": ["OpenAI", "Anthropic Claude", "Google Gemini", "Suitable open source models"]
+        },
+        "automation": {
+          "title": "Automation",
+          "tools": ["n8n", "APIs", "Webhooks", "Custom workflows"]
+        },
+        "data": {
+          "title": "Data and search",
+          "tools": ["PostgreSQL", "Supabase", "Semantic search", "Vector databases", "RAG"]
+        },
+        "development": {
+          "title": "Development",
+          "tools": ["Next.js", "React", "Python", "FastAPI", "Cloud and containers"]
+        },
+        "documents": {
+          "title": "Document processing",
+          "tools": ["OCR", "Structured extraction", "Document analysis"]
+        }
+      },
+      "note": "These tools are used depending on the project, after a technical review. The brands mentioned belong to their owners: they are not official partners of ZIIIILO."
+    },
+    "realisations": {
+      "eyebrow": "Our AI-related work",
+      "title": "Concrete projects, each with the right technology.",
+      "description": "Automation, machine learning, OCR or generative AI: we state clearly what each project uses.",
+      "descriptionShort": "Automation, machine learning, OCR or generative AI: we state what each project uses.",
+      "all": "Explore our work",
+      "cta": "Read the case study",
+      "restricted": "Presentation subject to approval",
+      "imageAlt": "Preview of {title}",
+      "items": {
+        "scpb-commercial": {
+          "tags": ["Generative AI", "Automation"],
+          "title": "SCPB Commercial",
+          "meta": "Business solution · SCPB",
+          "text": "B2B sales prospecting platform: buyer research, prospect qualification and personalised emails drafted by AI and approved by a person before sending."
+        },
+        "golden-beans": {
+          "tags": ["n8n workflows", "AI-assisted writing"],
+          "title": "Golden Beans SA",
+          "meta": "Web platform · Golden Beans SA",
+          "text": "Bilingual website whose market monitoring and content publishing rely on n8n workflows and AI-assisted writing, with automatic checks before publication."
+        },
+        "previsions-cacao-robusta": {
+          "tags": ["Machine learning", "Time series"],
+          "title": "Cocoa & Robusta Forecasts",
+          "meta": "Data science · SCPB",
+          "text": "Platform comparing several forecasting models. A model that does not beat the benchmarks is never presented as validated."
+        },
+        "cocoatrack": {
+          "tags": ["OCR", "Geospatial data"],
+          "title": "CocoaTrack",
+          "meta": "Business solution · STE-SCPB",
+          "text": "Traceability solution that includes OCR reading of receipts and geospatial data processing. No internal data is shown."
+        }
+      }
+    },
+    "trust": {
+      "eyebrow": "Trust, security and control",
+      "eyebrowShort": "Trust and control",
+      "title": "Artificial intelligence that is useful, controlled and suited to your requirements.",
+      "principles": {
+        "privacy": {
+          "title": "Confidentiality",
+          "text": "We review your data protection needs before any integration."
+        },
+        "human": {
+          "title": "Human control",
+          "text": "Approvals are built in for sensitive operations."
+        },
+        "transparency": {
+          "title": "Transparency",
+          "text": "Verified results are kept separate from AI-generated suggestions."
+        },
+        "integration": {
+          "title": "Controlled integration",
+          "text": "We study the constraints of your applications, APIs and infrastructure."
+        },
+        "value": {
+          "title": "Measuring value",
+          "text": "We assess the observable benefits, the recurring costs and the limits."
+        }
+      },
+      "notPromised": {
+        "eyebrow": "What we do not promise",
+        "title": "Credible solutions rather than spectacular promises.",
+        "items": [
+          "Guaranteed 100% automation",
+          "Removing every error",
+          "Automatic GDPR compliance",
+          "Ten times the productivity",
+          "Replacing your people"
+        ]
+      }
+    },
+    "cta": {
+      "eyebrow": "Let’s take action",
+      "title": "What if your next productivity gain started here?",
+      "text": "Do you have a repetitive task, a complex process or an idea for an intelligent application? Tell us what you need. We will explore the possibilities together.",
+      "textShort": "A repetitive task, a complex process or an idea for an intelligent application? Tell us what you need: we will explore the possibilities together.",
+      "primary": "Discuss my AI project",
+      "secondary": "Explore our work",
+      "quote": "You do not need to know how artificial intelligence works to get started. Tell us what you need, and we help you identify and build the right solution.",
+      "contact": "Direct contact"
+    },
+    "form": {
+      "title": "Your AI project",
+      "intro": "Describe your situation simply: we help you identify the right solution.",
+      "optional": "(optional)",
+      "name": {
+        "label": "Name",
+        "placeholder": "Your name"
+      },
+      "company": {
+        "label": "Company",
+        "placeholder": "Name of your organisation"
+      },
+      "email": {
+        "label": "Work email",
+        "placeholder": "name@company.com"
+      },
+      "phone": {
+        "label": "Phone",
+        "placeholder": "Your number"
+      },
+      "sector": {
+        "label": "Business sector",
+        "placeholder": "Select your sector"
+      },
+      "need": {
+        "legend": "Type of need",
+        "options": {
+          "automate": "I want to automate tasks",
+          "integrate": "I want to add AI to my software",
+          "assistant": "I want to create an AI assistant",
+          "data": "I want to make use of my data",
+          "app": "I want to build an AI application",
+          "unsure": "I don’t know which solution to choose yet",
+          "other": "Other"
+        }
+      },
+      "tools": {
+        "label": "Tools you currently use",
+        "placeholder": "E.g. Excel, accounting software, CRM, WhatsApp…"
+      },
+      "description": {
+        "label": "Process you want to improve",
+        "placeholder": "Which task takes up your time? Who does it, how often, with which tools?"
+      },
+      "budget": {
+        "label": "Indicative budget",
+        "placeholder": "Choose a range"
+      },
+      "timeline": {
+        "label": "Preferred timeline",
+        "placeholder": "Select a timeline"
+      },
+      "consent": {
+        "before": "I agree that ZIIIILO may use this information to respond to my request, in accordance with the ",
+        "link": "privacy policy",
+        "after": "."
+      },
+      "honeypot": "Do not fill in this field",
+      "submit": "Send my request",
+      "sending": "Sending…",
+      "errors": {
+        "summaryTitle": "Some fields are incomplete",
+        "summaryText": "Check the fields marked in red to send your request.",
+        "name": "Please enter your name.",
+        "email": "Enter a valid email address, for example name@domain.com.",
+        "phone": "Please enter a valid phone number (international format, e.g. +237…).",
+        "sector": "Select your business sector.",
+        "need": "Choose the option that fits you, even “I don’t know yet”.",
+        "description": "Please describe your need (at least 20 characters).",
+        "timeline": "Please choose a timeline.",
+        "consent": "Your consent is required to send the request.",
+        "network": "Your request could not be sent. Your information has been kept: try again in a moment or email us at {email}.",
+        "rateLimit": "You have sent several requests in a short time. Try again in a few minutes or email us at {email}."
+      },
+      "success": {
+        "title": "Thank you, your request has been sent.",
+        "text": "We will study your need and get back to you for a first conversation. You do not need to prepare anything technical.",
+        "cta": "Explore our work"
+      }
+    },
+    "offer": {
+      "chips": ["AI assistants", "Automation", "Documents", "Data", "Integration"],
+      "home": {
+        "eyebrow": "New · AI & Automation",
+        "title": "Speed up your transformation with artificial intelligence.",
+        "text": "From task automation to adding intelligent assistants to your applications, ZIIIILO helps you adopt technologies suited to your business.",
+        "cta": "Explore our AI solutions"
+      },
+      "services": {
+        "eyebrow": "New offer",
+        "title": "AI & Automation",
+        "text": "We design solutions to automate your processes, make use of your data and bring artificial intelligence into your operations.",
+        "cta": "Discover our expertise"
+      }
+    },
+    "etudeLink": {
+      "intro": {
+        "scpb-commercial": "This project combines generative AI and sales automation.",
+        "golden-beans": "This project relies on n8n workflows and AI-assisted writing.",
+        "previsions-cacao-robusta": "This project is a data science and machine learning project.",
+        "cocoatrack": "This project includes OCR reading and geospatial data processing."
+      },
+      "text": "Have a similar need? Discover our AI & Automation offer.",
+      "cta": "Discover the AI offer"
+    }
+  },
   "about": {
     "meta": {
       "title": "About",
@@ -2124,7 +2873,8 @@
           "transformation": "Digital transformation",
           "automation": "Automation",
           "consulting": "Technology consulting",
-          "other": "Other"
+          "other": "Other",
+          "ai": "AI & automation"
         }
       },
       "budget": {

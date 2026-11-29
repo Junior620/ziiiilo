@@ -1,0 +1,48 @@
+<svg width="282" height="150" viewBox="0 0 282 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g clip-path="url(#clip0_2_2)">
+<g>
+<g clip-path="url(#clip1_2_2)">
+<rect width="282" height="150" rx="14" fill="url(#paint0_linear_2_2)"/>
+<g filter="url(#filter0_f_2_2)">
+<circle cx="250" cy="40" r="100" fill="#1996CE" fill-opacity="0.25"/>
+</g>
+<rect x="20" y="16" width="242" height="118" rx="10" fill="white" fill-opacity="0.92"/>
+<rect x="20" y="16" width="242" height="16" fill="#E3E9F2"/>
+<circle cx="30.5" cy="23.5" r="2.5" fill="#A9B8D0"/>
+<circle cx="38.5" cy="23.5" r="2.5" fill="#A9B8D0"/>
+<circle cx="46.5" cy="23.5" r="2.5" fill="#A9B8D0"/>
+<rect x="32" y="42" width="90" height="8" rx="3" fill="#0B1630" fill-opacity="0.8"/>
+<rect x="32" y="56" width="120" height="5" rx="2.5" fill="#A9B8D0"/>
+<rect x="32" y="66" width="100" height="5" rx="2.5" fill="#A9B8D0"/>
+<rect x="32" y="84" width="60" height="16" rx="8" fill="#0E74B0"/>
+<rect x="150" y="48" width="100" height="70" rx="10" fill="#06123F"/>
+<rect x="158" y="58" width="70" height="14" rx="7" fill="white" fill-opacity="0.15"/>
+<rect x="172" y="78" width="70" height="14" rx="7" fill="#2EBCE4" fill-opacity="0.8"/>
+<rect x="158" y="98" width="50" height="12" rx="6" fill="white" fill-opacity="0.15"/>
+<circle cx="244" cy="116" r="12" fill="#0E74B0"/>
+<g>
+<path d="M241.608 120.663C242.722 121.235 244.002 121.389 245.22 121.1C246.437 120.81 247.511 120.095 248.248 119.084C248.985 118.073 249.336 116.831 249.239 115.584C249.141 114.336 248.602 113.165 247.717 112.28C246.832 111.395 245.66 110.855 244.413 110.758C243.165 110.661 241.924 111.012 240.913 111.749C239.902 112.486 239.187 113.56 238.897 114.777C238.607 115.994 238.762 117.275 239.333 118.388L238.167 121.83L241.608 120.663Z" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_2_2" x="90" y="-120" width="320" height="320" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="30" result="effect1_foregroundBlur_2_2"/>
+</filter>
+<linearGradient id="paint0_linear_2_2" x1="-33.84" y1="24" x2="84.1279" y2="190.335" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0A1D66"/>
+<stop offset="1" stop-color="#06123F"/>
+</linearGradient>
+<clipPath id="clip0_2_2">
+<rect width="1260" height="324" fill="white" transform="translate(-306)"/>
+</clipPath>
+<clipPath id="clip1_2_2">
+<rect width="282" height="150" rx="14" fill="white"/>
+</clipPath>
+</defs>
+</svg>

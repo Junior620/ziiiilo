@@ -43,6 +43,8 @@ function ServiceSection({ service, index, t }: { service: Service; index: number
   const realisation = example && getRealisation(example.realisation);
   const quoteHref = { pathname: "/contact" as const, query: { service: slug } };
   const detailHref = { pathname: "/services/[slug]" as const, params: { slug } };
+  // Service 09 (v3.2) : son bouton principal mène à la page de l'offre IA & Automatisation.
+  const iaOffer = slug === "data-science-ia";
 
   return (
     <section
@@ -75,7 +77,12 @@ function ServiceSection({ service, index, t }: { service: Service; index: number
             <Reveal delay={250} className="flex flex-col gap-24">
               <ServiceBody t={t} slug={slug} variant="block" />
               <div className="flex items-center gap-12">
-                <Button href={quoteHref} size="M">
+                {iaOffer && (
+                  <Button href="/services/ia-automatisation" size="M">
+                    {t("labels.iaOffer")}
+                  </Button>
+                )}
+                <Button href={quoteHref} size="M" variant={iaOffer ? "ghost" : "primary"}>
                   {t("labels.quote")}
                 </Button>
                 {service.hasDetail && (
@@ -109,13 +116,23 @@ function ServiceSection({ service, index, t }: { service: Service; index: number
         >
           <ServiceBody t={t} slug={slug} variant="compact" />
           <div className="flex flex-col gap-8">
+            {iaOffer && (
+              <Button href="/services/ia-automatisation" size="M" block>
+                {t("labels.iaOffer")}
+              </Button>
+            )}
             {service.hasDetail && (
               <Button href={detailHref} size="M" block>
                 {t("labels.detail")}
                 <span className="sr-only">, {title}</span>
               </Button>
             )}
-            <Button href={quoteHref} size="M" block variant={service.hasDetail ? "ghost" : "primary"}>
+            <Button
+              href={quoteHref}
+              size="M"
+              block
+              variant={service.hasDetail || iaOffer ? "ghost" : "primary"}
+            >
               {t("labels.quote")}
             </Button>
           </div>

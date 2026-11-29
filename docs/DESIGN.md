@@ -238,6 +238,10 @@ Agora Film Invest (Guadeloupe) : site one-page de production cinématographique 
 
 CocoaTrack (client STE-SCPB) : plateforme métier **interne** de traçabilité du cacao, de la parcelle au produit fini. Une seule étude détaillée, marquée « présentation privée » : desktop `319:1014`, mobile `325:1796` (15 sections + réalisations associées). Visuels : **maquettes conceptuelles à données fictives**, aucune capture réelle. Statut des modules : « à confirmer », porté par des annotations internes (Dev Mode) invisibles dans le rendu. Accueil restructuré : 4 réalisations mises en avant (FleetRent, CocoaTrack, STE-SCPB, Ninety One Foot Academy) puis un aperçu compact des 7 autres ; les anciens blocs sont archivés à gauche de chaque page. Portfolio : 2 produits ZIIIILO et 9 réalisations clients (11 au total).
 
+### Écrans IA & Automatisation (v3.2)
+
+Offre de services « ZIIIILO AI & Automation » (pas un produit SaaS) : page `/services/ia-automatisation` desktop `508:32074` et mobile `523:26110` (11 sections), planche de composants « DS — IA & Automatisation » `507:7860` (page 01), bloc d’offre `525:322` (desktop `525:87`, mobile `525:213`), illustrations des 8 solutions `526:2022`. Pas de maquette tablette : version mobile élargie (§7).
+
 ## 3. Stack recommandée et architecture
 
 Recommandation à confirmer par ZIIIILO : Next.js (App Router) + TypeScript + Tailwind CSS alimenté par les variables CSS de la section 4. Ce choix couvre le rendu serveur (référencement), le bilingue et les animations sans bibliothèque lourde.
@@ -807,6 +811,20 @@ Planche : « DS — Agora Film Invest (captures du site en production) » (`295:
 
 Identité secondaire CocoaTrack, à utiliser avec modération dans les maquettes et les accents : vert forêt `#1F5E3B`, vert végétation `#4F9A45`, brun cacao `#6B4226`, orange d’alerte `#E8742A`. Elle ne remplace pas la charte ZIIIILO.
 
+### Composants IA & Automatisation (v3.2)
+
+Planche `507:7860`. Implémentation dans `src/components/sections/ia/` :
+
+- `Visuel/IA — Écosystème connecté` (`507:7863`) → `IaEcosystem` (SVG aux tokens, boucle douce coupée en mouvement réduit ; variante `compact` pour le bloc d’offre).
+- `Visuel/IA — Avant / Après` (`510:87`) et `Visuel/IA — Intégration dans une application existante` (`515:99`) → `IaVisuals` (`BeforeAfter`, `IntegrationVisual`), étiquetés « Illustration conceptuelle ».
+- `Carte/Solution IA` (`513:87`, 8 cartes, illustrations exportées en SVG dans `public/illustrations/ia/`).
+- `Sélecteur/Secteur IA` (`516:2711`) → `IaSectorSelector` (onglets ARIA, flèches, Début, Fin).
+- `Démonstration/IA` (`518:900`) et `Mockup/IA — A à D` (`517:87`, `517:141`, `517:166`, `517:198`) → `IaDemos` (maquettes HTML, badge « Données fictives »).
+- `Frise/Accompagnement IA` (`520:179`) → section `IaMethod`.
+- `Formulaire/Projet IA` (`521:1132`) → `IaProjectForm` (états Normal, Erreur, Chargement, Confirmation).
+- `Bloc/Offre IA & Automatisation` (`525:322`) → `IaOfferBlock` (variantes `home` et `services`).
+- Lien offre IA des études → `IaEtudeLink`.
+
 ## 7. Pages et sections
 
 Chaque page est une suite de sections pleine largeur, dans l’ordre exact des calques Figma. Les noms de calques (« Section — … ») servent d’identifiants : garder le même découpage en composants de section (`sections/home/Hero.tsx`, etc.). Tous les textes sont déjà rédigés en français dans Figma : les reprendre tels quels dans `content/fr.json`, sans en inventer.
@@ -997,6 +1015,28 @@ Ordre : 01 Hero · 02 Le défi · 03 La solution (7 piliers) · 04 Planteurs et 
 - Ne jamais présenter CocoaTrack comme garantissant la conformité EUDR ; une alerte satellite n’est pas une preuve ; l’OCR est une assistance à la saisie, vérifiée par un responsable.
 - Toutes les données sont fictives (producteurs, parcelles, références, poids, lots) ; aucun prix d’achat, volume interne ni coordonnée réelle.
 - Mobile : les maquettes sont montrées en vues recadrées pour rester lisibles ; légendes et indicateurs empilés.
+
+### IA & Automatisation — `/services/ia-automatisation` (v3.2 ; Desktop `508:32074`, Mobile `523:26110`)
+
+Offre de services « ZIIIILO AI & Automation », affichée en français « Intelligence artificielle & Automatisation des processus ». Ce n’est pas un produit SaaS : la page est un service, à côté des 10 services existants. Composants sur la planche « DS — IA & Automatisation » (`507:7860`, page 01).
+
+Ordre des sections :
+
+1. Hero (fond bleu nuit) : fil d’Ariane, surtitre, titre « Et si l’intelligence artificielle travaillait aussi pour votre entreprise ? », sous-titre, CTA « Parler de mon projet IA » (défile jusqu’au formulaire) et « Découvrir les possibilités » (défile jusqu’aux solutions), encadré du message clé. Visuel `Visuel/IA — Écosystème connecté` (`507:7863`).
+2. Le constat : 10 tâches répétitives, phrase forte, visuel `Visuel/IA — Avant / Après` (`510:87`). Sur mobile, version simplifiée en deux cartes empilées dont un flux vertical.
+3. Pour qui ? : trois profils (dirigeant non technique, entreprise déjà équipée, porteur d’idée) avec un CTA chacun.
+4. Nos solutions (fond sombre, ancre `#solutions`) : 8 cartes `Carte/Solution IA` (`513:87`) avec illustration, icône, numéro, titre, description, 3 ou 4 exemples, bouton « Discuter de cette solution » (ouvre le formulaire avec la catégorie présélectionnée). Bandeau « Intégration dans l’existant » avec `Visuel/IA — Intégration dans une application existante` (`515:99`) et le CTA « Ajouter l’IA à mon application ». Sur mobile : carrousel horizontal à défilement aimanté.
+5. Par secteur : `Sélecteur/Secteur IA` (`516:2711`), 12 secteurs × 3 cas d’usage, desktop et mobile. Clic sur un secteur = changement de variante. Mention obligatoire : les cas d’usage se confirment après audit.
+6. Exemples concrets : `Démonstration/IA` (`518:900`), onglets A à D (factures, assistant documentaire, prospects, reporting), étapes avec l’étape de validation humaine en orange, mockups `Mockup/IA — A à D` marqués « Données fictives ». Ce sont des exemples de solutions, pas des produits livrés.
+7. Notre accompagnement (fond sombre) : `Frise/Accompagnement IA` (`520:179`), 6 étapes.
+8. Nos technologies : 5 familles d’outils, avec la mention : outils mobilisés selon les projets, marques non partenaires.
+9. Nos réalisations liées à l’IA : SCPB Commercial (IA générative + automatisation), Golden Beans SA (workflows n8n + rédaction assistée par IA), Prévisions Cacao & Robusta (Machine Learning, séries temporelles), CocoaTrack (OCR + données géospatiales, étiquette « Présentation soumise à autorisation », carte affichée seulement si `publication.cocoatrack`). Chaque carte mène à son étude de cas.
+10. Confiance, sécurité et contrôle (fond sombre) : 5 principes et l’encadré « Ce que nous ne promettons pas ».
+11. CTA commercial + formulaire : `Formulaire/Projet IA` (`521:1132`), états Normal, Erreur, Chargement, Confirmation, desktop et mobile ; contact direct (tél., e-mail).
+
+- Règles de contenu : aucun pourcentage de productivité, aucune promesse d’automatisation totale ni de conformité automatique, agents jamais présentés comme autonomes, prévisions toujours accompagnées de leurs limites, aucune donnée interne de SCPB. Données des mockups : fictives et signalées comme telles.
+- Tablette (834 px) : pas de maquette dédiée. Reprendre la version mobile élargie avec des marges de 40 px ; grilles en 2 colonnes pour les tâches, les profils, les technologies, les principes et les réalisations ; solutions en carrousel de cartes de 320 px ; sélecteur de secteur et démonstrations en variante Mobile, étirée à la largeur.
+- Bloc d’offre (`525:322`) : après « Nos expertises » sur l’accueil et après l’en-tête de la page Services.
 
 ## 8. Animations et motion
 
@@ -1355,6 +1395,12 @@ const contactSchema = z.object({
 
 Contact direct (v2.7) : bloc **Téléphone** (bouton « Appeler », lien `tel:+237695607089`) et bloc **E-mail** (`mailto:christian.momo@ziiiilo.tech`). Un bloc WhatsApp (`https://wa.me/<numéro sans + ni espaces>`) ne sera ajouté que si un numéro WhatsApp est confirmé. Les valeurs viennent de la configuration (§12).
 
+### Formulaire Projet IA (v3.2, `521:1132`)
+
+Champs : nom, entreprise (facultatif), e-mail professionnel, téléphone (facultatif), secteur (12 valeurs), nature du besoin (7 choix, un seul, dont « Je ne sais pas encore quelle solution choisir » et « Autre »), outils actuels (facultatif), description du processus (20 caractères au moins), budget et délais (facultatifs, masqués tant que `site.form` ne les définit pas), consentement, champ piège. Envoi par `/api/contact` avec `type: "projet-ia"` et les champs `sector`, `need`, `tools` (schéma `iaProjectSchema`, `src/lib/contact.ts`) ; objet de l’e-mail « Nouvelle demande Projet IA : nom ». Les boutons des profils, des solutions et des secteurs présélectionnent le besoin ou le secteur et font défiler jusqu’au formulaire (ancre `#projet-ia`). Le prototype Figma simule seulement l’envoi.
+
+Option « IA & automatisation » ajoutée aux types de projet de tous les formulaires de contact (v3.2).
+
 ### Interactions ajoutées en v1.3
 
 - **Formulaire de contact** : Envoyer → écran « envoi en cours » (`76:17467`, bouton en état Chargement, libellé « Envoi en cours… ») → confirmation au bout de 1,6 s dans le prototype. En code, l’état de chargement dure le temps réel de la requête.
@@ -1486,6 +1532,7 @@ Couches au-dessus des pages : bandeau cookies (1re visite) · modale Préférenc
 | Accueil | `/` | `/en` | `11:2` |
 | Services | `/services` | `/en/services` | `13:861` |
 | Détail service | `/services/[slug]` | `/en/services/[slug]` | `13:2161`, `68:6024`, `68:6541`, `69:7091`, `69:7641`, `69:8170`, `70:8236`, `70:8772` |
+| IA & Automatisation | `/services/ia-automatisation` | `/en/services/ai-automation` | `508:32074` (mobile `523:26110`) |
 | Solutions | `/solutions` | `/en/solutions` | `14:2193` |
 | FleetRent | `/solutions/fleetrent` | `/en/solutions/fleetrent` | `15:2676` |
 | DocCloud | `/solutions/doccloud` | `/en/solutions/doccloud` | `90:11552` |
@@ -1510,6 +1557,8 @@ Les cadres mobile et tablette portent le même nom sur les pages « 03 - Site Mo
 - **Footer mobile** : Services (4 services + « Voir tous les services ») ; Entreprise (Solutions, Réalisations, À propos, FAQ, Contact) ; Contact ; Suivez-nous.
 - **Barre légale** (desktop et mobile) : Mentions légales · Politique de confidentialité · Gestion des cookies (ouvre la modale, pas une page) · Politique de cookies · Conditions d’utilisation.
 - Le lien actif du header correspond à la rubrique : une étude de réalisation active « Réalisations », un détail service active « Services », FleetRent et DocCloud activent « Solutions ».
+
+- **Ajouts v3.2 — IA & Automatisation** : lien « IA & Automatisation » en tête de la colonne Services des deux footers (en mobile, après « Transformation digitale ») ; sous-lien indenté sous « Services » dans le menu mobile ; filtre « IA & Automatisation » en premier dans l’accès rapide de la page Services (vrai lien vers la page) ; bloc `Bloc/Offre IA & Automatisation` (`525:322`) après « Nos expertises » sur l’accueil et après l’en-tête de la page Services ; bouton du service 09 « Data Science & Intelligence artificielle » vers la page IA ; lien vers l’offre en fin des études SCPB Commercial, Golden Beans, Prévisions et CocoaTrack. Le header desktop n’a pas de sous-menu : l’entrée passe par la page Services, le footer et le menu mobile. Un méga-menu Services pourra être ajouté plus tard si besoin.
 
 ### Liens entre les pages
 
@@ -1560,8 +1609,8 @@ Avec `prefers-reduced-motion: reduce` : aucun défilement de caractères, aucun 
 | Langue par défaut | Français, `/fr/…` (ou racine sans préfixe selon le choix d’hébergement) |
 | Anglais | `/en/…` avec slugs traduits (`/en/about`, `/en/work`, etc.) |
 | Contenus | Seul le français est rédigé dans Figma. **Dérogation du 29/11/2026 (décision du propriétaire, mission SEO)** : `/en` est publié avant relecture, limité au parcours prioritaire (liste ci-dessous). Les autres pages anglaises répondent 404 et les liens anglais vers elles ouvrent la page française (`hrefLang="fr"`). |
-| Pages anglaises publiées | Source unique : `src/i18n/pages.ts`. Accueil `/en`, `/en/services` et ses 8 détails, `/en/work` (liste), `/en/work/cocoatrack` (si `publication.cocoatrack`), `/en/about`, `/en/faq`, `/en/contact`. Restent en français : Solutions, FleetRent, DocCloud, les autres études, les 4 pages légales. |
-| Relecture à faire par ZIIIILO | Toutes les pages ci-dessus (`src/content/en.json`), en priorité : accueil, `/en/services/logiciels-sur-mesure`, `/en/contact` (messages d’erreur et confirmation compris), `/en/work/cocoatrack`. |
+| Pages anglaises publiées | Source unique : `src/i18n/pages.ts`. Accueil `/en`, `/en/services` et ses 8 détails, `/en/services/ai-automation` (v3.2), `/en/work` (liste), `/en/work/cocoatrack` (si `publication.cocoatrack`), `/en/about`, `/en/faq`, `/en/contact`. Restent en français : Solutions, FleetRent, DocCloud, les autres études, les 4 pages légales. |
+| Relecture à faire par ZIIIILO | Toutes les pages ci-dessus (`src/content/en.json`), en priorité : accueil, `/en/services/ai-automation`, `/en/services/logiciels-sur-mesure`, `/en/contact` (messages d’erreur et confirmation compris), `/en/work/cocoatrack`. |
 | Sélecteur | `LanguageSwitch` : « FR · EN » dans le header desktop, « Français · English » dans le menu mobile. Vrais liens vers la même page dans l’autre langue (`lang`, `hrefLang`), affichés seulement si la page existe dans les deux langues. |
 | Balisage | `<html lang>` dynamique, balises `hreflang` alternées, `og:locale`. |
 | Textes longs | Prévoir environ 15 % de longueur en plus pour l’anglais dans les boutons et les titres (pas de largeur fixe). |
@@ -1783,6 +1832,7 @@ Ce journal est mis à jour à chaque modification du design. Pour Claude Code : 
 | v2.9 / Guide 2.8 | 23/11/2026 | Splash rallongé (≈ 13,8 s). Nouvelle page « 08 - Animations et micro-interactions » : 13 animations (en-tête compact, barre de lecture, haut de page, anneau du hero, captures inclinées, avant/après, défilement automatique, frise de la méthode, champs, confirmation, bouton d’appel flottant, 404, liens). Composants : Lien/Animé, Effet/Capture inclinée, Comparateur/Avant-après, Effet/Défilement automatique, Bouton flottant/Appeler (ajouté sur 4 écrans mobiles). | §8, §13 |
 | v3.0 / Guide 2.9 | 2026-11-23 | 7 animations en boucle (planches 14 à 20, page 08) ; bouton d’appel mobile remplacé par la version qui pulse sur 4 écrans ; indicateur de défilement sur l’accueil desktop ; pages Politique de cookies et CGU (desktop, mobile, tablette) ; liens ajoutés au pied de page et au bandeau cookies. | §8 Animations en boucle, §8 Pages juridiques, §13 |
 | Guide 3.0 | 2026-11-23 | Ajout du plan de navigation : arborescence du site, tableau des routes FR / EN avec maquettes, menus (header, menu mobile, footers, barre légale), liens entre les pages, parcours du prototype. Routes anglaises des études harmonisées sous /en/work/. Mentions légales : capital, NIU, directeur de la publication et hébergeurs renseignés. | §3, §9, §9 bis, §1 bis, §13 |
+| v3.2 / Guide 3.1 | 2026-11-29 | Nouvelle offre « IA & Automatisation » : page complète desktop et mobile (11 sections), 14 composants (planche `507:7860`), bloc de mise en avant sur l’accueil et la page Services (desktop, mobile, tablette), entrée dans le footer, le menu mobile et l’accès rapide des Services, option « IA & automatisation » dans tous les formulaires de contact, lien vers l’offre dans les études SCPB Commercial, Golden Beans, Prévisions et CocoaTrack, bouton du service 09 relié à la page, parcours prototype « 15 · Découverte IA & Automatisation ». Logo du footer passé en monochrome blanc (v3.1). Page publiée aussi en anglais (`/en/services/ai-automation`, à relire). | §2, §6, §7, §9, §9 bis, §10, §11, §13 |
 
 Limites connues : dans le prototype mobile, seul le bouton « Voir le détail » du premier accordéon est relié (Figma ne conserve pas un lien posé sur un calque qui n’existe que dans la variante ouverte) ; l’écran « envoi en cours » n’existe qu’en desktop ; la tablette ne couvre que l’Accueil et le Contact ; les textes des 7 nouvelles pages de détail service restent à valider.
 

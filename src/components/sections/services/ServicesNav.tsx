@@ -1,6 +1,8 @@
 "use client";
 
+import { Sparkles } from "lucide-react";
 import { useEffect, useRef, useState, type MouseEvent } from "react";
+import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
 import { OPEN_SERVICE_EVENT } from "./ServiceAccordion";
 
@@ -8,13 +10,17 @@ import { OPEN_SERVICE_EVENT } from "./ServiceAccordion";
  * Accès rapide aux services (Figma 13:924 desktop, 23:793 mobile) : pastilles-ancres vers chaque
  * service ; la pastille du service visible est mise en avant (fond secondary-dark).
  * Mobile et tablette : rangée défilante ; un clic ouvre aussi l'accordéon du service.
+ * v3.2 : la première pastille, « IA & Automatisation », est un vrai lien vers la page de l'offre.
  */
 export function ServicesNav({
   label,
   items,
+  lead,
 }: {
   label: string;
   items: readonly { slug: string; label: string; labelShort: string }[];
+  /** Pastille de tête vers une page (offre IA), hors du suivi des ancres. */
+  lead?: { href: "/services/ia-automatisation"; label: string };
 }) {
   const [active, setActive] = useState(items[0]?.slug);
   const row = useRef<HTMLUListElement>(null);
@@ -71,6 +77,17 @@ export function ServicesNav({
         ref={row}
         className="scrollbar-none flex gap-10 overflow-x-auto max-desktop:px-(--container-gutter) desktop:flex-wrap"
       >
+        {lead && (
+          <li className="shrink-0">
+            <Link
+              href={lead.href}
+              className="inline-flex h-44 items-center gap-8 rounded-full border border-primary-brand bg-primary-subtle px-20 whitespace-nowrap text-primary-default transition-colors duration-200 ease-ui text-label-m hover:bg-primary-soft"
+            >
+              <Sparkles aria-hidden size={16} strokeWidth={1.75} />
+              {lead.label}
+            </Link>
+          </li>
+        )}
         {items.map((item) => {
           const isActive = item.slug === active;
           return (

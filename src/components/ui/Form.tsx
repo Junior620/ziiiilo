@@ -243,15 +243,17 @@ export function Checkbox({
 }
 
 /**
- * Option de choix : Figma 10:398. Choix multiple du type de projet (§9) :
- * case à cocher native stylisée (le groupe est un fieldset/legend).
+ * Option de choix : Figma 10:398. Choix multiple du type de projet (§9) : case à cocher native
+ * stylisée ; choix unique de la nature du besoin (Projet IA, 521:1132) : bouton radio natif.
+ * Le groupe est un fieldset/legend.
  */
 export function ChoiceCard({
   label,
   icon: Icon,
+  type = "checkbox",
   className,
   ...input
-}: { label: string; icon: LucideIcon; className?: string } & Omit<
+}: { label: string; icon: LucideIcon; type?: "checkbox" | "radio"; className?: string } & Omit<
   ComponentProps<"input">,
   "type" | "className"
 >) {
@@ -265,7 +267,7 @@ export function ChoiceCard({
         className,
       )}
     >
-      <input type="checkbox" className="peer sr-only" {...input} />
+      <input type={type} className="peer sr-only" {...input} />
       <Icon
         aria-hidden
         size={20}

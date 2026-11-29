@@ -8,6 +8,7 @@ import { HomeMethod } from "@/components/sections/home/Method";
 import { HomePresentation } from "@/components/sections/home/Presentation";
 import { HomeRealisations } from "@/components/sections/home/Realisations";
 import { HomeWhy } from "@/components/sections/home/Why";
+import { IaOfferBlock } from "@/components/sections/ia/IaOfferBlock";
 import type { Locale } from "@/i18n/routing";
 import { buildMetadata } from "@/lib/seo";
 
@@ -32,6 +33,7 @@ export default async function HomePage() {
       <HomeHero />
       <HomePresentation />
       <HomeExpertises />
+      <IaOfferBlock variant="home" />
       <HomeRealisations />
       <HomeWhy />
       <HomeMethod />

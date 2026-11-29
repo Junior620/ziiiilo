@@ -42,6 +42,7 @@ export function ogIds(): string[] {
   return [
     "accueil",
     ...Object.keys(HEADER_PAGES),
+    "service-ia-automatisation",
     ...getServicesWithDetail().map((s) => `service-${s.slug}`),
     "produit-fleetrent",
     "produit-doccloud",
@@ -84,6 +85,11 @@ export async function getOgPage(locale: Locale, id: string): Promise<OgPage | nu
     const key = id as keyof typeof HEADER_PAGES;
     const t = await getTranslations({ locale, namespace: `${HEADER_PAGES[key]}.header` as "faq.header" });
     return { eyebrow: t("eyebrow"), title: t("title"), image: HEADER_IMAGES[key] };
+  }
+
+  if (id === "service-ia-automatisation") {
+    const t = await getTranslations({ locale, namespace: "ia.hero" });
+    return { eyebrow: t("badge"), title: t("title") };
   }
 
   if (id.startsWith("service-")) {

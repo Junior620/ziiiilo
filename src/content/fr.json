@@ -76,6 +76,10 @@
     },
     "produit-doccloud": {
       "title": "DocCloud, plateforme des documents perdus et retrouvés | ZIIIILO"
+    },
+    "service-ia-automatisation": {
+      "title": "IA et automatisation des processus pour entreprises au Cameroun | ZIIIILO",
+      "description": "Assistants IA, automatisation des tâches, traitement de documents et intégration de l’IA dans vos logiciels : ZIIIILO étudie votre besoin, avec un contrôle humain sur les étapes sensibles."
     }
   },
   "og": {
@@ -114,7 +118,8 @@
       "en": "English"
     },
     "contactDirect": "Contact direct",
-    "language": "Langue"
+    "language": "Langue",
+    "ia": "IA & Automatisation"
   },
   "footer": {
     "columns": {
@@ -125,6 +130,7 @@
       "follow": "Suivez-nous"
     },
     "services": {
+      "ia": "IA & Automatisation",
       "sites-web": "Développement web",
       "applications-mobiles": "Applications mobiles",
       "logiciels-sur-mesure": "Logiciels sur mesure",
@@ -457,7 +463,8 @@
       "secondary": "Découvrir notre méthode"
     },
     "nav": {
-      "label": "Accès rapide aux services"
+      "label": "Accès rapide aux services",
+      "ia": "IA & Automatisation"
     },
     "listTitle": "Nos services",
     "hint": "Touchez un service pour afficher le détail.",
@@ -470,7 +477,8 @@
       "detail": "Voir le détail du service",
       "example": "Exemple de réalisation",
       "skills": "Savoir-faire mobilisés :",
-      "seeRealisation": "Voir la réalisation"
+      "seeRealisation": "Voir la réalisation",
+      "iaOffer": "Découvrir l’offre IA"
     },
     "items": {
       "sites-web": {
@@ -1419,6 +1427,763 @@
         ],
         "ctaTitle": "Parlons du suivi de votre application."
       }
+    }
+  },
+  "ia": {
+    "breadcrumb": "IA & Automatisation",
+    "hero": {
+      "badge": "Nouvelle offre · ZIIIILO AI & Automation",
+      "badgeShort": "ZIIIILO AI & Automation",
+      "title": "Et si l’intelligence artificielle travaillait aussi pour votre entreprise ?",
+      "lead": "Automatisez vos tâches répétitives, simplifiez vos opérations et gagnez en efficacité grâce à des solutions d’intelligence artificielle conçues autour de vos besoins.",
+      "leadShort": "Automatisez vos tâches répétitives, simplifiez vos opérations et gagnez en efficacité grâce à des solutions d’IA conçues autour de vos besoins.",
+      "primary": "Parler de mon projet IA",
+      "secondary": "Découvrir les possibilités",
+      "note": "Vous n’avez pas besoin de savoir comment fonctionne l’IA pour commencer. Expliquez-nous vos besoins, nous vous aidons à identifier et construire la solution adaptée.",
+      "noteShort": "Pas besoin de savoir comment fonctionne l’IA pour commencer : expliquez-nous vos besoins, nous vous aidons à construire la solution adaptée."
+    },
+    "ecosystem": {
+      "label": "Illustration : documents, messagerie, CRM et workflows reliés au moteur IA de ZIIIILO, qui alimente un tableau de bord partagé.",
+      "engine": "Moteur IA · ZIIIILO",
+      "nodes": {
+        "documents": {
+          "title": "Documents",
+          "text": "Factures · contrats"
+        },
+        "messages": {
+          "title": "Messagerie",
+          "text": "Demandes entrantes"
+        },
+        "crm": {
+          "title": "CRM",
+          "text": "Prospects · clients"
+        },
+        "workflows": {
+          "title": "Workflows",
+          "text": "Étapes · validations"
+        }
+      }
+    },
+    "constat": {
+      "eyebrow": "Le constat",
+      "title": "Votre équipe passe-t-elle trop de temps sur des tâches répétitives ?",
+      "description": "Dans beaucoup d’entreprises, les mêmes opérations reviennent chaque jour et mobilisent un temps précieux.",
+      "descriptionShort": "Dans beaucoup d’entreprises, les mêmes opérations reviennent chaque jour.",
+      "quote": "Vos collaborateurs devraient consacrer davantage de temps aux décisions importantes qu’aux tâches répétitives.",
+      "tasksLabel": "Tâches répétitives fréquentes",
+      "tasks": {
+        "copy": "Recopier des informations entre plusieurs logiciels",
+        "invoices": "Saisir manuellement des factures",
+        "questions": "Répondre aux mêmes questions clients",
+        "reports": "Préparer des rapports répétitifs",
+        "search": "Rechercher des informations dans des dizaines de documents",
+        "appointments": "Organiser des rendez-vous et des relances",
+        "emails": "Trier des e-mails",
+        "excel": "Consolider plusieurs fichiers Excel",
+        "prospects": "Suivre manuellement des prospects",
+        "documents": "Produire régulièrement les mêmes documents"
+      },
+      "tasksShort": {
+        "search": "Chercher dans des dizaines de documents",
+        "appointments": "Organiser rendez-vous et relances",
+        "documents": "Produire les mêmes documents"
+      },
+      "conceptual": "Illustration conceptuelle",
+      "before": {
+        "badge": "Avant",
+        "text": "Tâches dispersées, fichiers multiples, saisies manuelles et processus chronophages.",
+        "files": [
+          "Facture_0412.pdf",
+          "Ventes_v3_FINAL.xlsx",
+          "Re: Re: devis ?",
+          "Export_CRM (2).csv",
+          "Relance client : à faire",
+          "Rapport mensuel : copier/coller"
+        ]
+      },
+      "after": {
+        "badge": "Avec une automatisation adaptée",
+        "text": "Processus centralisés, données synchronisées, validations humaines ciblées et suivi simplifié.",
+        "sources": {
+          "title": "Sources",
+          "text": "E-mails, documents, formulaires",
+          "items": ["E-mails", "Documents", "Formulaires"]
+        },
+        "steps": {
+          "process": {
+            "title": "Traitement automatisé",
+            "text": "Extraction, tri, synchronisation"
+          },
+          "human": {
+            "title": "Validation humaine",
+            "text": "Les cas sensibles sont vérifiés"
+          },
+          "tracking": {
+            "title": "Suivi centralisé",
+            "text": "Un tableau de bord partagé"
+          }
+        },
+        "statuses": ["Reçu", "Traité", "À valider", "Validé"]
+      }
+    },
+    "profiles": {
+      "eyebrow": "Pour qui ?",
+      "title": "Quel que soit votre point de départ, nous vous aidons à avancer.",
+      "description": "Pas besoin d’être expert : nous partons de votre activité, pas de la technologie.",
+      "descriptionShort": "Nous partons de votre activité, pas de la technologie.",
+      "items": {
+        "diagnostic": {
+          "title": "Vous perdez du temps, sans savoir quelle technologie choisir",
+          "text": "Nous identifions avec vous les tâches à automatiser et les possibilités réalistes, avant toute dépense de développement.",
+          "textShort": "Nous identifions avec vous les tâches à automatiser et les possibilités réalistes.",
+          "cta": "Demander un diagnostic"
+        },
+        "software": {
+          "title": "Vous utilisez déjà des logiciels",
+          "text": "Nous étudions l’ajout de fonctionnalités IA à votre site, logiciel métier, ERP, CRM ou application, sans forcément tout reconstruire.",
+          "textShort": "Nous étudions l’ajout de fonctionnalités IA à vos outils, sans forcément tout reconstruire.",
+          "cta": "Ajouter l’IA à mon application"
+        },
+        "idea": {
+          "title": "Vous avez une idée d’application intelligente",
+          "text": "Nous intervenons sur la conception, le prototype, le développement et l’intégration de votre produit.",
+          "textShort": "Nous intervenons de la conception au prototype, au développement et à l’intégration.",
+          "cta": "Présenter mon idée"
+        }
+      }
+    },
+    "solutions": {
+      "eyebrow": "Nos solutions",
+      "title": "Nos solutions d’intelligence artificielle",
+      "description": "L’IA peut intervenir dans de nombreux processus, dès lors qu’un cas d’usage pertinent, techniquement réalisable et économiquement justifié est identifié.",
+      "descriptionShort": "L’IA peut intervenir dans de nombreux processus, dès qu’un cas d’usage pertinent, réalisable et économiquement justifié est identifié.",
+      "scrollHint": "Faites défiler les 8 solutions",
+      "examples": "Exemples",
+      "cta": "Discuter de cette solution",
+      "items": {
+        "assistants": {
+          "title": "Assistants IA personnalisés",
+          "text": "Des assistants conçus pour votre organisation, qui s’appuient uniquement sur les informations que vous autorisez.",
+          "examples": [
+            "Assistant interne pour les collaborateurs",
+            "Assistant de recherche documentaire",
+            "Assistant commercial, RH ou support informatique",
+            "Interrogation des informations autorisées de l’entreprise"
+          ]
+        },
+        "chatbots": {
+          "title": "Chatbots & service client",
+          "text": "Des assistants conversationnels pour vos sites web, applications et canaux de communication compatibles.",
+          "examples": [
+            "Réponses aux questions fréquentes",
+            "Orientation et qualification des demandes",
+            "Collecte des informations utiles à une intervention",
+            "Transmission à un conseiller humain"
+          ]
+        },
+        "workflows": {
+          "title": "Automatisation des tâches et workflows",
+          "text": "Nous connectons vos outils pour automatiser les opérations qui reviennent chaque jour.",
+          "examples": [
+            "Enregistrement des demandes clients",
+            "Synchronisation des données entre outils",
+            "Notifications et rapports automatiques",
+            "Validation et transmission entre services"
+          ]
+        },
+        "documents": {
+          "title": "Gestion intelligente des documents",
+          "text": "Moins d’opérations manuelles sur vos fichiers, avec une validation humaine pour les informations sensibles.",
+          "examples": [
+            "Lecture automatisée de factures",
+            "Extraction et classement des informations",
+            "Recherche dans les contrats",
+            "Repérage des champs manquants"
+          ]
+        },
+        "commercial": {
+          "title": "Automatisation commerciale & marketing",
+          "text": "Des outils pour vos équipes commerciales, sous contrôle humain et dans le respect des règles applicables à la prospection.",
+          "examples": [
+            "Qualification et segmentation de prospects",
+            "Préparation d’e-mails personnalisés",
+            "Suivi des opportunités",
+            "Résumés de conversations"
+          ]
+        },
+        "donnees": {
+          "title": "Analyse des données & IA prédictive",
+          "text": "Des plateformes d’analyse pour comprendre votre activité. Les résultats affichent toujours leurs limites et leur niveau de validation.",
+          "examples": [
+            "Tableaux de bord et analyses commerciales",
+            "Prévisions de demande",
+            "Détection d’anomalies",
+            "Analyse de séries temporelles"
+          ]
+        },
+        "agents": {
+          "title": "Agents IA & orchestration",
+          "text": "Des systèmes qui exécutent des étapes définies d’un workflow, sous contrôle approprié, jamais totalement autonomes.",
+          "examples": [
+            "Collecter des informations et préparer un dossier",
+            "Interroger des outils autorisés",
+            "Produire une synthèse et proposer une action",
+            "Déclencher un processus après autorisation"
+          ]
+        },
+        "integration": {
+          "title": "Intégration IA dans vos applications",
+          "text": "Vous avez déjà un site, un logiciel métier, un ERP, un CRM ou une application ? Nous étudions l’ajout de fonctionnalités IA sans forcément tout reconstruire.",
+          "examples": [
+            "Recherche intelligente et résumé automatique",
+            "Assistant contextuel",
+            "Génération de documents et analyse de fichiers",
+            "Recommandations et automatisation de procédures"
+          ],
+          "cta": "Ajouter l’IA à mon application"
+        }
+      },
+      "integration": {
+        "eyebrow": "Intégration dans l’existant",
+        "title": "Vous avez déjà un logiciel ? Ajoutons-y de l’intelligence.",
+        "text": "Site web, logiciel métier, application mobile, ERP, CRM ou plateforme SaaS : ZIIIILO étudie l’ajout de fonctionnalités IA à vos outils actuels, sans forcément reconstruire toute votre application.",
+        "textShort": "Site web, logiciel métier, application mobile, ERP, CRM ou SaaS : nous étudions l’ajout de fonctionnalités IA sans forcément tout reconstruire.",
+        "points": [
+          "Étude préalable de vos API, de vos données et de votre infrastructure",
+          "Intégration progressive, fonctionnalité par fonctionnalité",
+          "Contrôle humain sur les actions sensibles"
+        ],
+        "pointsShort": [
+          "Étude préalable de vos API, données et infrastructure",
+          "Intégration progressive",
+          "Contrôle humain sur les actions sensibles"
+        ],
+        "cta": "Ajouter l’IA à mon application",
+        "visual": {
+          "label": "Illustration : un module IA relié par une API sécurisée à un logiciel métier existant.",
+          "app": "Votre logiciel métier",
+          "assistant": "Assistant contextuel",
+          "suggestion": "Suggestion à valider",
+          "ask": "Posez une question…",
+          "api": "API sécurisée",
+          "module": "Module IA",
+          "features": [
+            "Recherche intelligente",
+            "Résumé automatique",
+            "Génération de documents",
+            "Recommandations",
+            "Automatisation de procédures"
+          ],
+          "platforms": ["Site web", "Logiciel métier", "Application mobile", "ERP", "CRM", "Plateforme SaaS"]
+        }
+      }
+    },
+    "sectors": {
+      "eyebrow": "Par secteur",
+      "title": "Quel que soit votre secteur, explorons ce que l’IA peut améliorer.",
+      "description": "Sélectionnez votre domaine pour découvrir trois cas d’usage possibles.",
+      "descriptionShort": "Faites défiler les secteurs et choisissez le vôtre.",
+      "listLabel": "Secteurs d’activité",
+      "useCases": "Cas d’usage possibles",
+      "warning": "Ces cas d’usage sont des pistes : leur faisabilité se confirme après un audit de vos processus, de vos données et de vos outils.",
+      "cta": "Étudier mon cas",
+      "items": {
+        "commerce": {
+          "label": "Commerce et distribution",
+          "cases": [
+            "Analyse des ventes",
+            "Assistant pour répondre aux clients",
+            "Gestion et qualification des demandes"
+          ]
+        },
+        "services": {
+          "label": "Services et administration",
+          "cases": [
+            "Tri et orientation des demandes entrantes",
+            "Préparation de courriers et documents types",
+            "Suivi des dossiers et relances"
+          ]
+        },
+        "finance": {
+          "label": "Finance et comptabilité",
+          "cases": [
+            "Extraction de données de factures",
+            "Préparation des rapprochements",
+            "Détection de certaines anomalies"
+          ]
+        },
+        "rh": {
+          "label": "Ressources humaines",
+          "cases": [
+            "Organisation des candidatures",
+            "Recherche dans les procédures internes",
+            "Préparation documentaire"
+          ]
+        },
+        "sante": {
+          "label": "Santé et services professionnels",
+          "cases": [
+            "Prise de rendez-vous et rappels",
+            "Recherche dans la documentation interne",
+            "Préparation de comptes rendus à valider par un professionnel"
+          ]
+        },
+        "agriculture": {
+          "label": "Agriculture et agro-industrie",
+          "cases": ["Traitement des données terrain", "Analyse géospatiale", "Aide au suivi des opérations"]
+        },
+        "logistique": {
+          "label": "Logistique et transport",
+          "cases": [
+            "Suivi des expéditions et notifications",
+            "Lecture des documents de transport",
+            "Consolidation des données de flotte"
+          ]
+        },
+        "immobilier": {
+          "label": "Immobilier",
+          "cases": [
+            "Qualification des demandes de visite",
+            "Préparation des dossiers locataires",
+            "Recherche dans les contrats et baux"
+          ]
+        },
+        "education": {
+          "label": "Éducation et formation",
+          "cases": [
+            "Assistant pour les questions fréquentes",
+            "Préparation de supports à partir de vos contenus",
+            "Suivi des inscriptions"
+          ]
+        },
+        "industrie": {
+          "label": "Industrie",
+          "cases": [
+            "Consolidation des rapports de production",
+            "Recherche dans les procédures et fiches techniques",
+            "Détection d’écarts dans les relevés"
+          ]
+        },
+        "marketing": {
+          "label": "Marketing et communication",
+          "cases": ["Préparation de contenus à valider", "Veille et synthèse", "Segmentation des contacts"]
+        },
+        "autres": {
+          "label": "Autres activités",
+          "cases": [
+            "Diagnostic de vos processus",
+            "Identification des tâches répétitives",
+            "Proposition d’une première automatisation"
+          ]
+        }
+      }
+    },
+    "demos": {
+      "eyebrow": "Exemples concrets",
+      "title": "Découvrez ce que l’automatisation peut changer au quotidien.",
+      "description": "Quatre démonstrations conceptuelles. À chaque étape sensible, une personne garde la main.",
+      "descriptionShort": "À chaque étape sensible, une personne garde la main.",
+      "tabsLabel": "Démonstrations",
+      "system": "Le système",
+      "human": "Validation humaine",
+      "fictive": "Données fictives",
+      "note": "Démonstration conceptuelle, données fictives : un exemple de solution pouvant être proposée, pas un produit déjà livré.",
+      "items": {
+        "factures": {
+          "title": "Traitement de factures",
+          "trigger": "Une facture arrive par e-mail.",
+          "steps": [
+            "Récupère le document",
+            "Extrait ses informations",
+            "Identifie les champs",
+            "Prépare une écriture ou une fiche",
+            "Soumet les informations pour vérification",
+            "Enregistre après validation"
+          ],
+          "mockup": {
+            "invoice": "Facture",
+            "supplier": "Fournisseur Alpha (fictif)",
+            "number": "N° F-2026-0142",
+            "date": "Date : 12/11/2026",
+            "total": "Total TTC : 1 250 000 FCFA",
+            "due": "Échéance : absente",
+            "sheet": "Fiche préparée automatiquement",
+            "fields": [
+              {
+                "label": "Fournisseur",
+                "value": "Fournisseur Alpha (fictif)"
+              },
+              {
+                "label": "N° de facture",
+                "value": "F-2026-0142"
+              },
+              {
+                "label": "Date",
+                "value": "12/11/2026"
+              },
+              {
+                "label": "Total TTC",
+                "value": "1 250 000 FCFA"
+              }
+            ],
+            "dueLabel": "Échéance",
+            "dueValue": "Non trouvée, à compléter",
+            "check": "1 champ à vérifier",
+            "fix": "Corriger",
+            "validate": "Valider et enregistrer"
+          }
+        },
+        "assistant": {
+          "title": "Assistant documentaire",
+          "trigger": "Un collaborateur pose une question.",
+          "steps": [
+            "Recherche dans les documents autorisés",
+            "Identifie les passages pertinents",
+            "Prépare une réponse",
+            "Affiche les sources",
+            "Signale quand les informations sont insuffisantes"
+          ],
+          "mockup": {
+            "question": "Quelle est la procédure pour une demande d’achat ?",
+            "answer": "D’après la procédure interne « Achats » (v2), une demande doit être validée par le responsable de service avant son envoi au service achats.",
+            "sources": "Sources",
+            "sourceItems": ["Procédure Achats v2 · p. 3", "Note de service (fictive)"],
+            "question2": "Quel est le plafond des achats urgents ?",
+            "answer2": "Information insuffisante : je n’ai pas trouvé cette donnée dans les documents autorisés. Contactez le service achats."
+          }
+        },
+        "prospects": {
+          "title": "Gestion des prospects",
+          "trigger": "Une demande commerciale arrive.",
+          "steps": [
+            "Enregistre le prospect",
+            "Structure les informations",
+            "Prépare une réponse",
+            "Soumet le message au commercial",
+            "Met à jour le suivi après validation"
+          ],
+          "mockup": {
+            "company": "Entreprise Bêta (fictive)",
+            "fields": [
+              {
+                "label": "Origine",
+                "value": "Formulaire du site"
+              },
+              {
+                "label": "Secteur",
+                "value": "Distribution"
+              },
+              {
+                "label": "Besoin",
+                "value": "Devis pour un logiciel de gestion des stocks"
+              },
+              {
+                "label": "Priorité",
+                "value": "À confirmer par le commercial"
+              }
+            ],
+            "reply": "Réponse préparée",
+            "draft": "Brouillon à valider",
+            "message": [
+              "Bonjour,",
+              "Merci pour votre demande concernant la gestion de vos stocks. Afin de vous proposer une solution adaptée, pourrions-nous échanger 30 minutes cette semaine sur votre organisation actuelle ?",
+              "Bien cordialement,"
+            ],
+            "edit": "Modifier",
+            "send": "Valider et envoyer"
+          }
+        },
+        "reporting": {
+          "title": "Reporting automatisé",
+          "trigger": "Les données de plusieurs outils sont collectées et consolidées.",
+          "steps": [
+            "Collecte les données des outils connectés",
+            "Consolide et contrôle les écarts",
+            "Prépare indicateurs et alertes",
+            "Rédige une synthèse",
+            "Produit le rapport périodique, à relire"
+          ],
+          "mockup": {
+            "kpis": [
+              {
+                "label": "Demandes traitées",
+                "value": "128"
+              },
+              {
+                "label": "Délai moyen",
+                "value": "2,4 j"
+              },
+              {
+                "label": "Dossiers en attente",
+                "value": "9"
+              },
+              {
+                "label": "Taux de relance",
+                "value": "n. d."
+              }
+            ],
+            "chart": "Activité consolidée (4 outils)",
+            "alerts": "Alertes",
+            "alertItems": [
+              "Écart détecté sur un relevé",
+              "3 dossiers dépassent le délai",
+              "Synthèse hebdomadaire prête"
+            ],
+            "report": "Rapport mensuel",
+            "review": "Relire le rapport"
+          }
+        }
+      }
+    },
+    "method": {
+      "eyebrow": "Notre accompagnement",
+      "title": "Vous avez un besoin. Nous construisons la solution.",
+      "description": "Une méthode en six étapes, de la première discussion au suivi de votre solution.",
+      "descriptionShort": "Six étapes, de la première discussion au suivi.",
+      "steps": {
+        "exchange": {
+          "title": "Échange initial",
+          "text": "Compréhension de votre activité et de vos difficultés."
+        },
+        "diagnosis": {
+          "title": "Diagnostic des processus",
+          "text": "Identification des opérations répétitives et des possibilités d’automatisation."
+        },
+        "feasibility": {
+          "title": "Étude de faisabilité",
+          "text": "Analyse des données, des outils existants, du budget, des risques et de la pertinence de l’IA."
+        },
+        "prototype": {
+          "title": "Conception et prototype",
+          "text": "Présentation d’une solution adaptée, testable avant développement."
+        },
+        "build": {
+          "title": "Développement et intégration",
+          "text": "Création des fonctionnalités et connexion aux outils concernés."
+        },
+        "follow": {
+          "title": "Tests, accompagnement et évolution",
+          "text": "Validation, formation et suivi selon les modalités convenues."
+        }
+      }
+    },
+    "tech": {
+      "eyebrow": "Nos technologies",
+      "title": "Les bonnes technologies, pour les bons besoins.",
+      "description": "Nous choisissons les outils selon votre besoin, vos contraintes et votre budget, jamais l’inverse.",
+      "descriptionShort": "Les outils sont choisis selon votre besoin, vos contraintes et votre budget.",
+      "families": {
+        "generative": {
+          "title": "IA générative",
+          "tools": ["OpenAI", "Anthropic Claude", "Google Gemini", "Modèles open source adaptés"]
+        },
+        "automation": {
+          "title": "Automatisation",
+          "tools": ["n8n", "API", "Webhooks", "Workflows personnalisés"]
+        },
+        "data": {
+          "title": "Données et recherche",
+          "tools": ["PostgreSQL", "Supabase", "Recherche sémantique", "Bases vectorielles", "RAG"]
+        },
+        "development": {
+          "title": "Développement",
+          "tools": ["Next.js", "React", "Python", "FastAPI", "Cloud et conteneurs"]
+        },
+        "documents": {
+          "title": "Traitement documentaire",
+          "tools": ["OCR", "Extraction structurée", "Analyse de documents"]
+        }
+      },
+      "note": "Ces outils sont mobilisés selon les projets, après étude technique. Les marques citées appartiennent à leurs propriétaires : elles ne sont pas des partenaires officiels de ZIIIILO."
+    },
+    "realisations": {
+      "eyebrow": "Nos réalisations liées à l’IA",
+      "title": "Des projets concrets, chacun avec la technologie adaptée.",
+      "description": "Automatisation, Machine Learning, OCR ou IA générative : nous distinguons clairement ce que chaque projet utilise.",
+      "descriptionShort": "Automatisation, Machine Learning, OCR ou IA générative : nous distinguons ce que chaque projet utilise.",
+      "all": "Explorer nos réalisations",
+      "cta": "Voir l’étude de cas",
+      "restricted": "Présentation soumise à autorisation",
+      "imageAlt": "Aperçu de {title}",
+      "items": {
+        "scpb-commercial": {
+          "tags": ["IA générative", "Automatisation"],
+          "title": "SCPB Commercial",
+          "meta": "Solution métier · SCPB",
+          "text": "Plateforme de prospection commerciale B2B : recherche d’acheteurs, qualification des prospects, e-mails personnalisés rédigés par l’IA et validés par une personne avant envoi."
+        },
+        "golden-beans": {
+          "tags": ["Workflows n8n", "Rédaction assistée par IA"],
+          "title": "Golden Beans SA",
+          "meta": "Plateforme web · Golden Beans SA",
+          "text": "Site bilingue dont la veille marché et la publication de contenus s’appuient sur des workflows n8n et une rédaction assistée par IA, avec des contrôles automatiques avant publication."
+        },
+        "previsions-cacao-robusta": {
+          "tags": ["Machine Learning", "Séries temporelles"],
+          "title": "Prévisions Cacao & Robusta",
+          "meta": "Data Science · SCPB",
+          "text": "Plateforme comparant plusieurs modèles de prévision. Un modèle qui ne surpasse pas les références de comparaison n’est jamais présenté comme validé."
+        },
+        "cocoatrack": {
+          "tags": ["OCR", "Données géospatiales"],
+          "title": "CocoaTrack",
+          "meta": "Solution métier · STE-SCPB",
+          "text": "Solution de traçabilité intégrant notamment la lecture OCR des reçus et le traitement de données géospatiales. Aucune donnée interne n’est présentée."
+        }
+      }
+    },
+    "trust": {
+      "eyebrow": "Confiance, sécurité et contrôle",
+      "eyebrowShort": "Confiance et contrôle",
+      "title": "Une intelligence artificielle utile, maîtrisée et adaptée à vos exigences.",
+      "principles": {
+        "privacy": {
+          "title": "Confidentialité",
+          "text": "Nous analysons vos besoins de protection des données avant toute intégration."
+        },
+        "human": {
+          "title": "Contrôle humain",
+          "text": "Des validations sont prévues pour les opérations sensibles."
+        },
+        "transparency": {
+          "title": "Transparence",
+          "text": "Les résultats vérifiés sont distingués des suggestions générées par l’IA."
+        },
+        "integration": {
+          "title": "Intégration maîtrisée",
+          "text": "Nous étudions les contraintes de vos applications, API et infrastructures."
+        },
+        "value": {
+          "title": "Mesure de la valeur",
+          "text": "Nous évaluons les bénéfices observables, les coûts récurrents et les limites."
+        }
+      },
+      "notPromised": {
+        "eyebrow": "Ce que nous ne promettons pas",
+        "title": "Des solutions crédibles plutôt que des promesses spectaculaires.",
+        "items": [
+          "Une automatisation garantie à 100 %",
+          "La suppression de toutes les erreurs",
+          "Une conformité automatique au RGPD",
+          "Une productivité multipliée par dix",
+          "Le remplacement de vos collaborateurs"
+        ]
+      }
+    },
+    "cta": {
+      "eyebrow": "Passons à l’action",
+      "title": "Et si votre prochaine amélioration de productivité commençait ici ?",
+      "text": "Vous avez une tâche répétitive, un processus complexe ou une idée d’application intelligente ? Présentez-nous votre besoin. Nous étudierons ensemble les possibilités.",
+      "textShort": "Une tâche répétitive, un processus complexe ou une idée d’application intelligente ? Présentez-nous votre besoin : nous étudierons ensemble les possibilités.",
+      "primary": "Discuter de mon projet IA",
+      "secondary": "Explorer nos réalisations",
+      "quote": "Vous n’avez pas besoin de savoir comment fonctionne l’intelligence artificielle pour commencer. Expliquez-nous vos besoins, nous vous aidons à identifier et construire la solution adaptée.",
+      "contact": "Contact direct"
+    },
+    "form": {
+      "title": "Votre projet IA",
+      "intro": "Décrivez simplement votre situation : nous vous aidons à identifier la solution adaptée.",
+      "optional": "(facultatif)",
+      "name": {
+        "label": "Nom",
+        "placeholder": "Votre nom"
+      },
+      "company": {
+        "label": "Entreprise",
+        "placeholder": "Nom de votre structure"
+      },
+      "email": {
+        "label": "E-mail professionnel",
+        "placeholder": "nom@entreprise.com"
+      },
+      "phone": {
+        "label": "Téléphone",
+        "placeholder": "Votre numéro"
+      },
+      "sector": {
+        "label": "Secteur d’activité",
+        "placeholder": "Sélectionnez votre secteur"
+      },
+      "need": {
+        "legend": "Nature du besoin",
+        "options": {
+          "automate": "Je souhaite automatiser des tâches",
+          "integrate": "Je veux intégrer l’IA à mon logiciel",
+          "assistant": "Je souhaite créer un assistant IA",
+          "data": "Je veux exploiter mes données",
+          "app": "Je souhaite développer une application IA",
+          "unsure": "Je ne sais pas encore quelle solution choisir",
+          "other": "Autre"
+        }
+      },
+      "tools": {
+        "label": "Outils actuellement utilisés",
+        "placeholder": "Ex. : Excel, logiciel comptable, CRM, WhatsApp…"
+      },
+      "description": {
+        "label": "Description du processus à améliorer",
+        "placeholder": "Quelle tâche vous prend du temps ? Qui la réalise, à quelle fréquence, avec quels outils ?"
+      },
+      "budget": {
+        "label": "Budget indicatif",
+        "placeholder": "Choisir une fourchette"
+      },
+      "timeline": {
+        "label": "Délais souhaités",
+        "placeholder": "Sélectionnez un délai"
+      },
+      "consent": {
+        "before": "J’accepte que ZIIIILO utilise ces informations pour répondre à ma demande, conformément à la ",
+        "link": "politique de confidentialité",
+        "after": "."
+      },
+      "honeypot": "Ne pas remplir ce champ",
+      "submit": "Envoyer ma demande",
+      "sending": "Envoi en cours…",
+      "errors": {
+        "summaryTitle": "Certains champs sont incomplets",
+        "summaryText": "Vérifiez les champs signalés en rouge pour envoyer votre demande.",
+        "name": "Veuillez indiquer votre nom.",
+        "email": "Saisissez une adresse e-mail valide, par exemple nom@domaine.com.",
+        "phone": "Veuillez saisir un numéro de téléphone valide (format international, ex. +237…).",
+        "sector": "Sélectionnez votre secteur d’activité.",
+        "need": "Choisissez l’option qui vous correspond, même « Je ne sais pas encore ».",
+        "description": "Merci de décrire votre besoin (20 caractères minimum).",
+        "timeline": "Veuillez choisir un délai.",
+        "consent": "Votre accord est nécessaire pour envoyer la demande.",
+        "network": "L’envoi n’a pas abouti. Vos informations sont conservées : réessayez dans un instant ou écrivez-nous à {email}.",
+        "rateLimit": "Vous avez envoyé plusieurs demandes en peu de temps. Réessayez dans quelques minutes ou écrivez-nous à {email}."
+      },
+      "success": {
+        "title": "Merci, votre demande a bien été envoyée.",
+        "text": "Nous étudions votre besoin et revenons vers vous pour un premier échange. Vous n’avez rien à préparer de technique.",
+        "cta": "Explorer nos réalisations"
+      }
+    },
+    "offer": {
+      "chips": ["Assistants IA", "Automatisation", "Documents", "Données", "Intégration"],
+      "home": {
+        "eyebrow": "Nouveau · IA & Automatisation",
+        "title": "Accélérez votre transformation avec l’intelligence artificielle.",
+        "text": "De l’automatisation de tâches à l’intégration d’assistants intelligents dans vos applications, ZIIIILO vous accompagne dans l’adoption de technologies adaptées à votre activité.",
+        "cta": "Explorer nos solutions IA"
+      },
+      "services": {
+        "eyebrow": "Nouvelle offre",
+        "title": "IA & Automatisation",
+        "text": "Nous concevons des solutions pour automatiser vos processus, exploiter vos données et intégrer l’intelligence artificielle dans vos activités.",
+        "cta": "Découvrir notre expertise"
+      }
+    },
+    "etudeLink": {
+      "intro": {
+        "scpb-commercial": "Ce projet associe IA générative et automatisation commerciale.",
+        "golden-beans": "Ce projet s’appuie sur des workflows n8n et une rédaction assistée par IA.",
+        "previsions-cacao-robusta": "Ce projet relève de la Data Science et du Machine Learning.",
+        "cocoatrack": "Ce projet intègre notamment la lecture OCR et le traitement de données géospatiales."
+      },
+      "text": "Vous avez un besoin similaire ? Découvrez notre offre IA & Automatisation.",
+      "cta": "Découvrir l’offre IA"
     }
   },
   "solutions": {
@@ -2374,7 +3139,8 @@
           "transformation": "Transformation digitale",
           "automation": "Automatisation",
           "consulting": "Conseil technologique",
-          "other": "Autre"
+          "other": "Autre",
+          "ai": "IA & automatisation"
         }
       },
       "budget": {
