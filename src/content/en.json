@@ -212,6 +212,16 @@
       },
       "scroll": "Scroll",
       "techLabel": "Technologies used in our projects",
+      "techGroups": [
+        "Web development",
+        "Mobile apps",
+        "UI/UX & graphic design",
+        "Cloud & hosting",
+        "Databases",
+        "AI & automation",
+        "Data & mapping",
+        "APIs & integrations"
+      ],
       "visual": {
         "platform": "Platform",
         "online": "Online",
@@ -299,7 +309,7 @@
       "featured": "Four highlighted projects",
       "others": "Other projects",
       "note": "Concept mock-ups and illustrative data, except STE-SCPB, Golden Beans SA, Agora Film Invest and the Ninety One Foot Academy website (real screenshots). MatchLab and CocoaTrack screens: mock-ups with fictitious data. SCPB Commercial status to be confirmed.",
-      "all": "See all {count} projects"
+      "all": "See our work"
     },
     "why": {
       "eyebrow": "Why choose ZIIIILO",

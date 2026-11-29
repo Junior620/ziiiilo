@@ -11,25 +11,6 @@ import { useSplashDone } from "@/components/splash/useSplashDone";
 import { Button } from "@/components/ui/Button";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 
-/** Bandeau des technologies (Figma 407:699, §8 n° 18), dans l'ordre de la maquette. */
-const TECHNOLOGIES = [
-  "Next.js",
-  "React",
-  "React Native",
-  "Expo",
-  "TypeScript",
-  "PostgreSQL",
-  "Supabase",
-  "Sanity",
-  "n8n",
-  "OpenAI",
-  "Mapbox",
-  "Google Earth Engine",
-  "Sentinel-2",
-  "AWS Textract",
-  "Resend",
-] as const;
-
 /**
  * Section : Hero de l'accueil (Figma 11:3 desktop, 22:3 mobile, 77:7514 tablette).
  * Chorégraphie §8 : badge 0,05 s, visuel 0,25 s (desktop) / 1,9 s (mobile), décodage du H1
@@ -101,14 +82,18 @@ export function HomeHero() {
             {(
               [
                 [Globe, "web", "/services"],
-                [Layers, "software", { pathname: "/services/[slug]", params: { slug: "logiciels-sur-mesure" } }],
+                [
+                  Layers,
+                  "software",
+                  { pathname: "/services/[slug]", params: { slug: "logiciels-sur-mesure" } },
+                ],
                 [LayoutDashboard, "saas", "/solutions"],
               ] as const
             ).map(([Icon, key, href], i) => (
               <li key={key} className={`hero-in hero-in--marker-${i + 1}`}>
                 <Link
                   href={href}
-                  className="flex items-center gap-8 font-medium text-text-inverse-muted text-body-s transition-colors hover:text-text-inverse hover:underline"
+                  className="flex items-center gap-8 font-medium text-text-inverse-muted transition-colors text-body-s hover:text-text-inverse hover:underline"
                 >
                   <Icon aria-hidden size={18} strokeWidth={1.75} className="text-accent-cyan" />
                   {t(`markers.${key}`)}
@@ -126,7 +111,8 @@ export function HomeHero() {
       <ScrollCue label={t("scroll")} />
 
       <div className="hero-in hero-in--scroll mt-40 desktop:mt-24">
-        <TechMarquee items={TECHNOLOGIES} label={t("techLabel")} />
+        {/* Bandeau des technologies (Figma 407:699, §8 n° 18) : familles d'outils, pas de liste de marques. */}
+        <TechMarquee items={t.raw("techGroups") as string[]} label={t("techLabel")} />
       </div>
     </section>
   );

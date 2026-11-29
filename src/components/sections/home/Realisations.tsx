@@ -93,7 +93,7 @@ export async function HomeRealisations() {
         <div className="flex flex-col-reverse gap-24 desktop:flex-row desktop:items-center desktop:justify-between desktop:gap-32">
           <p className="max-w-[45rem] text-text-inverse-muted text-body-xs">{t("note")}</p>
           <Button href="/realisations" variant="inverse-outline" className="w-full desktop:w-auto">
-            {t("all", { count: all.length })}
+            {t("all")}
           </Button>
         </div>
       </div>

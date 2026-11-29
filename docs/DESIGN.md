@@ -1296,7 +1296,7 @@ Planches 14 à 20 de la page « 08 - Animations et micro-interactions » (`396:8
 | 15 | Indicateur de défilement (souris, molette) | `Effet/Indicateur de défilement` | Bas du hero accueil desktop (ajouté) | 1,6 s ; disparaît au premier défilement |
 | 16 | Pastille d’état qui pulse | `Effet/Pastille active` | Badges « En production », « Disponible » | Halo 6 → 18 px toutes les 2 s ; statuts actifs seulement |
 | 17 | Halo d’attention du bouton d’appel | `Bouton flottant/Appeler (pulsation)` | Bouton fixe mobile : Accueil, Services, Réalisations, Contact (remplacé) | Toutes les 5 s, 3 répétitions max par page |
-| 18 | Bandeau défilant des technologies | `Effet/Bandeau des technologies` | Proposé sous le hero de l’accueil | 40 s par tour, contenu dupliqué, pause au survol, bords en fondu |
+| 18 | Bandeau défilant des technologies | `Effet/Bandeau des technologies` | Proposé sous le hero de l’accueil | 40 s par tour, contenu dupliqué, pause au survol, bords en fondu. Décision du 29/11/2026 : le bandeau affiche des familles de technologies (développement web, mobile, design et graphisme, cloud, données, IA…) et non la liste des outils (`home.hero.techGroups`). |
 | 19 | Onde d’alerte sur la carte CocoaTrack | `Effet/Onde d’alerte` | Étude CocoaTrack, sections Cartographie et Satellite | Toutes les 2,4 s ; parcelles fictives |
 | 20 | Halo lumineux du CTA final | `Effet/Halo du CTA` | Bloc « Parlons de votre projet » | Dérive aller-retour 8 s ease-in-out |
 
