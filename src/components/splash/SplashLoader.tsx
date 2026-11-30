@@ -1,7 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import { animate, motion, useMotionValue, useReducedMotion, useTransform } from "motion/react";
+import {
+  animate,
+  motion,
+  useMotionValue,
+  useReducedMotion,
+  useTransform,
+  type Transition,
+} from "motion/react";
 import { useTranslations } from "next-intl";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { site } from "@/config/site";
@@ -21,6 +28,23 @@ const OPEN1_MS = 900;
 const OPEN2_MS = 1100;
 const FADE_MS = 600;
 const C = 2 * Math.PI * R;
+
+/**
+ * Saut du globe, en boucle pendant le compteur : appel (il se tasse), envol (il s'étire),
+ * réception (il s'écrase), retour au repos. Hauteur en % de sa taille : ≈ 20 px en desktop.
+ */
+const JUMP = {
+  y: ["0%", "0%", "-22%", "0%", "0%"],
+  scaleX: [1, 1.06, 0.97, 1.06, 1],
+  scaleY: [1, 0.9, 1.04, 0.92, 1],
+};
+const REST = { y: "0%", scaleX: 1, scaleY: 1 };
+const JUMP_TRANSITION: Transition = {
+  duration: 1,
+  times: [0, 0.14, 0.5, 0.86, 1],
+  ease: ["easeOut", "easeOut", "easeIn", "easeOut"],
+  repeat: Infinity,
+};
 
 type Phase = "count" | "hold" | "open1" | "open2" | "fade" | "done";
 
@@ -138,6 +162,7 @@ export function SplashLoader() {
   if (!show || phase === "done") return null;
 
   const ringScale = phase === "open1" ? 2.6 : phase === "open2" || phase === "fade" ? 9 : 1;
+  const jumping = phase === "count" || phase === "hold";
   const opening = phase === "open1" || phase === "open2" || phase === "fade";
   const label = t(statusKey(shown));
 
@@ -195,14 +220,24 @@ export function SplashLoader() {
                 className="stroke-accent-cyan"
               />
             </svg>
-            <Image
-              src="/brand/ziiiilo-symbole.svg"
-              alt=""
-              width={110}
-              height={110}
-              unoptimized
-              className="absolute inset-0 m-auto w-[39%] opacity-25"
-            />
+            {/* Globe qui saute pendant le chargement (demande ZIIIILO du 30/11/2026) : appel,
+                envol, réception écrasée ; il se pose dès l'ouverture. */}
+            <div className="absolute inset-0 flex items-center justify-center">
+              <motion.div
+                className="w-[39%] origin-bottom"
+                animate={jumping ? JUMP : REST}
+                transition={jumping ? JUMP_TRANSITION : { duration: 0.3, ease: "easeOut" }}
+              >
+                <Image
+                  src="/brand/ziiiilo-symbole.svg"
+                  alt=""
+                  width={110}
+                  height={110}
+                  unoptimized
+                  className="h-auto w-full opacity-25"
+                />
+              </motion.div>
+            </div>
           </motion.div>
         )}
 
