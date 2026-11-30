@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import { ConsentProvider } from "@/components/cookies/Consent";
+import { ConsentedAnalytics } from "@/components/cookies/ConsentedAnalytics";
 import { FloatingActions } from "@/components/layout/PageAids";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -104,6 +105,7 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
             <SiteFooter />
             <FloatingActions />
             <SplashLoader />
+            <ConsentedAnalytics />
           </ConsentProvider>
         </NextIntlClientProvider>
       </body>

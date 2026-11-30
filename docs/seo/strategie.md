@@ -152,20 +152,20 @@ Les requêtes sont des **hypothèses d'intention**, à confirmer ou écarter ave
 
 ## 6. Plan de mesure minimal, sans donnée personnelle
 
-Aucun outil de mesure d'audience n'est installé (`analyticsTool` est vide) et aucun cookie de mesure n'est déposé. Tant que ZIIIILO n'a pas choisi d'outil, la mesure tient en trois sources sans traceur :
+**Vercel Web Analytics** est activé depuis le 30/11/2026 (`analyticsTool`, composant `ConsentedAnalytics`). Il ne dépose aucun cookie et n'est chargé qu'après accord « Mesure d'audience » dans le bandeau : les visiteurs qui refusent ne sont pas comptés, les chiffres sont donc un minimum. Il donne les pages vues, les pages d'entrée, les sites d'origine et les pays, dans le tableau de bord Vercel (onglet Analytics). Les événements personnalisés (clic, envoi de formulaire) demandent l'offre Pro de Vercel : sur l'offre Hobby, la mesure des conversions reste celle des trois sources ci-dessous :
 
 1. **Search Console et Bing** pour la visibilité (section 5).
 2. **E-mails de demande** : chaque envoi réussi du formulaire produit exactement un e-mail. L'objet porte `[EN]` quand la demande vient d'une page anglaise, et le type de projet présélectionné indique le service d'origine. Compter les e-mails par mois, par langue et par type de projet, sans copier de nom ni d'adresse dans le tableau.
 3. **Prospect qualifié**, hors outil : dans le tableau de suivi commercial de ZIIIILO, une colonne « source » (« recherche Google », « recommandation », « annuaire », etc.), demandée au premier échange.
 
-Si un outil est ajouté plus tard, il ne mesurera que des événements sans donnée personnelle : clic sur `tel:`, clic sur `mailto:` et formulaire envoyé avec succès, compté une seule fois. Il sera chargé après consentement, comme le prévoit déjà la modale de cookies.
+Si les événements personnalisés sont activés plus tard, ils ne mesureront que des actions sans donnée personnelle : clic sur `tel:`, clic sur `mailto:` et formulaire envoyé avec succès, compté une seule fois, toujours après consentement.
 
-Pour l'offre IA, les trois étapes de conversion sont aujourd'hui mesurées sans traceur :
+Pour l'offre IA, les trois étapes de conversion se mesurent ainsi :
 
-| Étape | Mesure sans traceur (aujourd'hui) | Événement à brancher si un outil est choisi |
+| Étape | Mesure aujourd'hui | Événement personnalisé à brancher (offre Pro) |
 | --- | --- | --- |
-| Visite de la page | Clics Search Console sur `/services/ia-automatisation` et `/en/services/ai-automation` (trafic de recherche seulement) | `ia_page_view` : page vue, avec la langue |
-| Clic vers le formulaire | Non mesurable sans outil | `ia_contact_click` : clic sur un bouton qui mène à `#projet-ia`, avec l'emplacement (`hero`, `use_case`, `solution`, `sector`, `cta`) et le besoin présélectionné |
+| Visite de la page | Pages vues dans Vercel Web Analytics (visiteurs ayant accepté) ; clics Search Console sur `/services/ia-automatisation` et `/en/services/ai-automation` | `ia_page_view` : page vue, avec la langue |
+| Clic vers le formulaire | Non mesuré sur l'offre Hobby | `ia_contact_click` : clic sur un bouton qui mène à `#projet-ia`, avec l'emplacement (`hero`, `use_case`, `solution`, `sector`, `cta`) et le besoin présélectionné |
 | Demande envoyée | Un e-mail « [Projet IA] … » par envoi réussi, `[EN]` pour l'anglais | `ia_request_sent` : réponse 200 de `/api/contact`, avec la langue, le secteur et le besoin choisis |
 
 Aucun de ces événements ne contient le nom, l'e-mail, le téléphone, l'entreprise, les outils ni la description saisis.

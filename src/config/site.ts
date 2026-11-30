@@ -49,7 +49,8 @@ export const site = {
     emailService: "Resend (Resend, Inc., États-Unis)",
     /** À configurer avant mise en ligne (texte à valider par un juriste). */
     retention: "",
-    analyticsTool: "",
+    /** Activé le 30/11/2026, chargé seulement avec l'accord du visiteur (ConsentedAnalytics). */
+    analyticsTool: "Vercel Web Analytics (Vercel Inc., États-Unis), sans cookie",
     governingLaw: "",
     updatedAt: "",
   },

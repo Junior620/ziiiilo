@@ -86,4 +86,29 @@ test.describe("fondations", () => {
     await page.goto("/");
     expect(await context.cookies()).toEqual([]);
   });
+
+  test("mesure d'audience : rien avant accord ni après refus, Vercel Analytics après accord", async ({
+    page,
+  }) => {
+    const insights = (url: string) => /_vercel\/insights|va\.vercel-scripts\.com/.test(url);
+    const loaded: string[] = [];
+    page.on("request", (r) => {
+      if (insights(r.url())) loaded.push(r.url());
+    });
+    await page.addInitScript(() => sessionStorage.setItem("ziiiilo-splash-vu", "1"));
+
+    await page.goto("/", { waitUntil: "networkidle" });
+    expect(loaded).toEqual([]);
+
+    await page.getByRole("button", { name: "Tout refuser" }).click();
+    await page.goto("/contact", { waitUntil: "networkidle" });
+    expect(loaded).toEqual([]);
+
+    await page.context().clearCookies();
+    await page.goto("/", { waitUntil: "networkidle" });
+    await page.getByRole("button", { name: "Tout accepter" }).click();
+    await expect.poll(() => loaded.length).toBeGreaterThan(0);
+    // Sans cookie : seul celui qui mémorise le choix existe.
+    expect((await page.context().cookies()).map((c) => c.name)).toEqual(["ziiiilo-consent"]);
+  });
 });
