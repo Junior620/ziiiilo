@@ -45,6 +45,14 @@ export default defineConfig({
         url: baseURL,
         reuseExistingServer: !process.env.CI,
         timeout: 240_000,
-        env: { ZIIIILO_DEV_PAGES: "1", CONTACT_SIMULATE: "1" },
+        // Simulation d'envoi, et limite en mémoire : vides, les variables Upstash de .env.local
+        // ne sont pas chargées (Next ne remplace pas une variable déjà définie), les tests
+        // n'écrivent donc jamais dans la base Redis de production.
+        env: {
+          ZIIIILO_DEV_PAGES: "1",
+          CONTACT_SIMULATE: "1",
+          UPSTASH_REDIS_REST_URL: "",
+          UPSTASH_REDIS_REST_TOKEN: "",
+        },
       },
 });
