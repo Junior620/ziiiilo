@@ -79,8 +79,8 @@ export const site = {
    */
   splash: {
     enabled: true,
-    /** ≈ 6 s (raccourci le 30/11/2026 ; 13,8 s puis 9 s auparavant) : paliers de 10 % d'environ 0,3 s. */
-    durationMs: 6000,
+    /** ≈ 8 s (30/11/2026 : 13,8 s, puis 9 s, 6 s, puis 8 s à la demande de ZIIIILO) : paliers de 10 % d'environ 0,5 s. */
+    durationMs: 8000,
     /** Au-delà, ouverture même si le chargement réel n'est pas fini. */
     maxLoadMs: 5000,
   },
