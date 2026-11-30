@@ -77,10 +77,10 @@ export const site = {
    */
   splash: {
     enabled: true,
-    /** ≈ 9 s (raccourci le 30/11/2026, 13,8 s auparavant) : paliers de 10 % d'environ 0,4 s. */
-    durationMs: 9000,
+    /** ≈ 6 s (raccourci le 30/11/2026 ; 13,8 s puis 9 s auparavant) : paliers de 10 % d'environ 0,3 s. */
+    durationMs: 6000,
     /** Au-delà, ouverture même si le chargement réel n'est pas fini. */
-    maxLoadMs: 8000,
+    maxLoadMs: 5000,
   },
 
   form: {

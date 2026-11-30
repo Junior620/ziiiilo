@@ -15,6 +15,11 @@ import { SPLASH_KEY } from "./boot";
  */
 
 const R = 136; // rayon de l'anneau (280 px de diamètre, trait 4)
+/** Fin de chorégraphie (raccourcie le 30/11/2026) : pause à 100 %, ouverture en deux temps, fondu. */
+const HOLD_MS = 500;
+const OPEN1_MS = 900;
+const OPEN2_MS = 1100;
+const FADE_MS = 600;
 const C = 2 * Math.PI * R;
 
 type Phase = "count" | "hold" | "open1" | "open2" | "fade" | "done";
@@ -79,8 +84,8 @@ export function SplashLoader() {
       return () => window.clearTimeout(id);
     }
     let cancelled = false;
-    const tail = 1200 + 1300 + 1500 + 900;
-    const palier = Math.max(300, (site.splash.durationMs - tail) / 10);
+    const tail = HOLD_MS + OPEN1_MS + OPEN2_MS + FADE_MS;
+    const palier = Math.max(250, (site.splash.durationMs - tail) / 10);
     const pause = palier * 0.25;
     const wait = (ms: number) => new Promise((r) => window.setTimeout(r, ms));
     (async () => {
@@ -93,11 +98,11 @@ export function SplashLoader() {
       }
       if (cancelled) return;
       setPhase("hold");
-      await wait(1200);
+      await wait(HOLD_MS);
       if (!cancelled) setPhase("open1");
-      await wait(1300);
+      await wait(OPEN1_MS);
       if (!cancelled) setPhase("open2");
-      await wait(1500);
+      await wait(OPEN2_MS);
       if (!cancelled) setPhase("fade");
     })();
     return () => {
@@ -108,7 +113,7 @@ export function SplashLoader() {
   // Retrait du DOM après le fondu final
   useEffect(() => {
     if (phase !== "fade") return;
-    const id = window.setTimeout(() => setPhase("done"), reduce ? 200 : 900);
+    const id = window.setTimeout(() => setPhase("done"), reduce ? 200 : FADE_MS);
     return () => window.clearTimeout(id);
   }, [phase, reduce]);
 
@@ -138,7 +143,7 @@ export function SplashLoader() {
       aria-valuenow={shown}
       initial={{ opacity: 1 }}
       animate={{ opacity: phase === "fade" ? 0 : 1 }}
-      transition={{ duration: reduce ? 0.2 : 0.9, ease: [0.7, 0, 0.84, 0] }}
+      transition={{ duration: reduce ? 0.2 : FADE_MS / 1000, ease: [0.7, 0, 0.84, 0] }}
     >
       {/* Voile : dégradé radial bleu nuit, passe à 55 % pendant l'ouverture */}
       <motion.div
@@ -146,7 +151,7 @@ export function SplashLoader() {
         className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,var(--primitive-navy-800)_0%,var(--primitive-navy-900)_50%,var(--primitive-navy-950)_100%)]"
         animate={{ opacity: opening ? (phase === "open1" ? 0.55 : 0) : 1 }}
         transition={{
-          duration: phase === "open1" ? 1.3 : 1.5,
+          duration: (phase === "open1" ? OPEN1_MS : OPEN2_MS) / 1000,
           ease: phase === "open1" ? [0.42, 0, 0.58, 1] : "easeOut",
         }}
       />
@@ -164,7 +169,7 @@ export function SplashLoader() {
             className="relative size-200 tablet:size-[17.5rem]"
             animate={{ scale: ringScale, opacity: phase === "open2" || phase === "fade" ? 0 : 1 }}
             transition={{
-              duration: phase === "open1" ? 1.3 : 1.5,
+              duration: (phase === "open1" ? OPEN1_MS : OPEN2_MS) / 1000,
               ease: phase === "open1" ? [0.42, 0, 0.58, 1] : "easeOut",
             }}
           >
