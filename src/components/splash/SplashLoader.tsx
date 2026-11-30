@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { animate, motion, useMotionValue, useReducedMotion, useTransform } from "motion/react";
 import { useTranslations } from "next-intl";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { site } from "@/config/site";
 import { SPLASH_KEY } from "./boot";
 
@@ -50,10 +50,18 @@ export function SplashLoader() {
     sessionStorage.setItem(SPLASH_KEY, "1");
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setShow(true);
+  }, []);
+
+  // Relais sans trou : la couverture CSS (splash-pending) ne disparaît qu'une fois le splash
+  // inséré dans le DOM, avant la peinture suivante. La retirer dès la décision laissait voir
+  // l'accueil un instant sur les appareils lents, entre la couverture et le splash.
+  useLayoutEffect(() => {
+    if (!show) return;
+    const html = document.documentElement;
     // `splash-active` garde en pause la chorégraphie du hero jusqu'à l'ouverture
     html.classList.add("splash-active");
     html.classList.remove("splash-pending");
-  }, []);
+  }, [show]);
 
   // L'accueil se dévoile pendant l'ouverture : on lance alors les animations du hero
   useEffect(() => {
