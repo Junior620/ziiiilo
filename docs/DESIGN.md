@@ -1236,7 +1236,7 @@ Maquettes : splash desktop `394:299` → `394:1115` et mobile `394:1346` → `39
 - Rythme : paliers de 10 % (pause 0,12 s + transition 0,37 s, ease-in-out), pause de 0,5 s à 100 %, ouverture en deux temps (0,9 s puis 1,1 s), fondu final 0,6 s, soit ≈ 8 s ; si le chargement réel dépasse ce temps, le compteur attend le réel (5 s maximum de chargement, puis ouverture). Lien « Passer » visible dès 30 %.
 - Le contenu de la page est rendu derrière (SSR) : le splash est une couche par-dessus, retirée du DOM après l’ouverture. Il ne bloque ni le référencement ni le LCP.
 - Ouverture : après une pause de 1,2 s à 100 %, l’anneau s’agrandit (× 2,6) pendant que le voile passe à 55 % en 1,3 s (ease-in-out), puis s’élargit (× 9) et disparaît en 1,5 s (ease-out) ; fondu final de 0,9 s (`cubic-bezier(.7,0,.84,0)`), l’accueil apparaît.
-- Globe central (écart avec Figma, demande du propriétaire du 30/11/2026) : pendant le compteur et la pause à 100 %, il saute en boucle (1 s : appel tassé, envol de 22 % de sa taille, réception écrasée), puis se pose dès l’ouverture.
+- Globe central (écart avec Figma, demande du propriétaire du 30/11/2026) : pendant le compteur et la pause à 100 %, il saute en boucle, en douceur (1,6 s, courbe sinusoïdale sans arrêt au sol, envol de 12 % de sa taille, léger tassement en bas), puis se pose dès l’ouverture.
 - `prefers-reduced-motion` : pas d’anneau animé ni de compteur, simple fondu de 200 ms.
 - Accessibilité : `role="progressbar"`, `aria-valuenow`, libellé « Chargement du site » ; le statut est lu une seule fois.
 

@@ -30,19 +30,20 @@ const FADE_MS = 600;
 const C = 2 * Math.PI * R;
 
 /**
- * Saut du globe, en boucle pendant le compteur : appel (il se tasse), envol (il s'étire),
- * réception (il s'écrase), retour au repos. Hauteur en % de sa taille : ≈ 20 px en desktop.
+ * Saut du globe, en boucle pendant le compteur : mouvement doux et continu (courbe sinusoïdale,
+ * sans arrêt au sol), léger tassement en bas et étirement en haut. ≈ 13 px en desktop.
+ * Adouci le 30/11/2026 à la demande de ZIIIILO (la première version était jugée trop brusque).
  */
+const SOFT: [number, number, number, number] = [0.37, 0, 0.63, 1];
 const JUMP = {
-  y: ["0%", "0%", "-22%", "0%", "0%"],
-  scaleX: [1, 1.06, 0.97, 1.06, 1],
-  scaleY: [1, 0.9, 1.04, 0.92, 1],
+  y: ["0%", "-12%", "0%"],
+  scaleX: [1.02, 0.99, 1.02],
+  scaleY: [0.97, 1.015, 0.97],
 };
 const REST = { y: "0%", scaleX: 1, scaleY: 1 };
 const JUMP_TRANSITION: Transition = {
-  duration: 1,
-  times: [0, 0.14, 0.5, 0.86, 1],
-  ease: ["easeOut", "easeOut", "easeIn", "easeOut"],
+  duration: 1.6,
+  ease: [SOFT, SOFT],
   repeat: Infinity,
 };
 
@@ -226,7 +227,7 @@ export function SplashLoader() {
               <motion.div
                 className="w-[39%] origin-bottom"
                 animate={jumping ? JUMP : REST}
-                transition={jumping ? JUMP_TRANSITION : { duration: 0.3, ease: "easeOut" }}
+                transition={jumping ? JUMP_TRANSITION : { duration: 0.5, ease: SOFT }}
               >
                 <Image
                   src="/brand/ziiiilo-symbole.svg"
