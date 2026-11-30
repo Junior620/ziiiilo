@@ -2,8 +2,8 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 
 /**
- * Études SCPB Survey, STE-SCPB et Golden Beans SA (Figma 200:23564, 233:23711, 262:24524 et leurs
- * versions mobiles) : rendu, un seul H1, règles de contenu du §7, liens du §9, accessibilité,
+ * Études SCPB Survey, STE-SCPB, Golden Beans SA et Institut Africain du Médicament (Figma
+ * 200:23564, 233:23711, 262:24524, 612:87 et leurs versions mobiles) : rendu, un seul H1, règles de contenu du §7, liens du §9, accessibilité,
  * débordement à 360 px, animations réduites, captures.
  */
 
@@ -13,6 +13,10 @@ const ETUDES = [
   { slug: "scpb-survey", h1: /collecte terrain du cacao, même sans réseau/i },
   { slug: "ste-scpb", h1: /agriculture camerounaise aux marchés internationaux/i },
   { slug: "golden-beans", h1: /cacao et le café camerounais aux marchés internationaux/i },
+  {
+    slug: "institut-africain-du-medicament",
+    h1: /plateforme institutionnelle bilingue pour l’Institut Africain du Médicament/i,
+  },
 ] as const;
 
 async function expectNoHorizontalOverflow(page: Page) {
@@ -170,5 +174,23 @@ test.describe("règles de contenu du §7", () => {
       "href",
       "https://goldenbeans.cm",
     );
+  });
+
+  test("IAM : périmètre de la version 1, seuils de contrôle, captures réelles, lien du site", async ({
+    page,
+  }) => {
+    await page.goto("/realisations/institut-africain-du-medicament");
+    const main = page.locator("main");
+
+    await expect(main.getByText("Version 1 développée et testée").first()).toBeVisible();
+    await expect(main.getByText(/relèvent d’une phase ultérieure/).first()).toBeVisible();
+    await expect(main.getByText(/seuils de contrôle, pas des résultats/).first()).toBeVisible();
+    await expect(main.getByRole("img", { name: /.+/ }).filter({ visible: true }).first()).toBeVisible();
+    await expect(main.getByRole("link", { name: /Visiter le site/ }).first()).toHaveAttribute(
+      "href",
+      "https://iam-afrique.org",
+    );
+    // Lien vers l'offre IA en fin de page (assistant de l'Institut).
+    await expect(page.locator('a[href="/services/ia-automatisation"]').first()).toBeAttached();
   });
 });

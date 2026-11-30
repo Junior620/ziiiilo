@@ -111,6 +111,7 @@ export const IA_LINKED_ETUDES = [
   "golden-beans",
   "previsions-cacao-robusta",
   "cocoatrack",
+  "institut-africain-du-medicament",
 ] as const;
 
 /**

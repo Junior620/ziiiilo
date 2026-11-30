@@ -1,4 +1,3 @@
-import { FileText } from "lucide-react";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import {
@@ -11,7 +10,6 @@ import { CtaSection } from "@/components/layout/CtaSection";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Reveal } from "@/components/motion/text";
 import { FilterGroup, FilterItem, PortfolioFilter } from "@/components/sections/realisations/PortfolioFilter";
-import { Button } from "@/components/ui/Button";
 import { getRealisations, type Realisation } from "@/data/realisations";
 import { buildMetadata } from "@/lib/seo";
 
@@ -21,14 +19,21 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /** « Visiter le site » affiché comme sur les maquettes (sites publics des réalisations clientes). */
-const VISIT = new Set(["ste-scpb", "ninety-one-foot-academy", "golden-beans", "agora-film-invest"]);
+const VISIT = new Set([
+  "ste-scpb",
+  "ninety-one-foot-academy",
+  "golden-beans",
+  "agora-film-invest",
+  "institut-africain-du-medicament",
+]);
 
 type Sheet = { label: string; value: string }[];
 
 /**
  * Réalisations : Figma 17:3849 (desktop), 24:3083 (mobile), 380:3382 (tablette).
  * Filtres `?categorie=` → 4 projets à la une + grille « Autres réalisations » (desktop) ;
- * en mobile et tablette, les 11 projets en cartes empilées → CTA.
+ * en mobile et tablette, tous les projets en cartes empilées → CTA. L'état vide de la grille
+ * (17:4225) est masqué depuis la v3.5 : avec 8 cartes, il resterait seul sur une 4e rangée.
  */
 export default async function RealisationsPage() {
   const t = await getTranslations("realisations");
@@ -95,26 +100,6 @@ export default async function RealisationsPage() {
                     </Reveal>
                   </FilterItem>
                 ))}
-                {/* État vide (17:4225) : complète la dernière rangée de la grille complète. */}
-                <FilterItem as="li" categories={[]} className="col-span-2">
-                  <Reveal delay={100} className="h-full">
-                    <div className="flex h-full items-center gap-24 rounded-xl bg-background-subtle p-32">
-                      <span
-                        aria-hidden
-                        className="flex size-60 shrink-0 items-center justify-center rounded-full bg-surface-default text-primary-default"
-                      >
-                        <FileText size={26} strokeWidth={1.75} />
-                      </span>
-                      <div className="flex flex-1 flex-col gap-6">
-                        <p className="text-h4 text-text-primary">{t("empty.title")}</p>
-                        <p className="text-text-secondary text-body-m">{t("empty.text")}</p>
-                      </div>
-                      <Button href="/contact" variant="secondary" size="M">
-                        {t("empty.cta")}
-                      </Button>
-                    </div>
-                  </Reveal>
-                </FilterItem>
               </ul>
             </div>
 

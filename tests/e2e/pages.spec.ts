@@ -28,6 +28,7 @@ const PAGES = [
   ["etude-golden-beans", "/realisations/golden-beans"],
   ["etude-ninety-one-foot-academy", "/realisations/ninety-one-foot-academy"],
   ["etude-agora-film-invest", "/realisations/agora-film-invest"],
+  ["etude-institut-africain-du-medicament", "/realisations/institut-africain-du-medicament"],
   ["etude-cocoatrack", "/realisations/cocoatrack"],
 ] as const;
 

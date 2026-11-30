@@ -352,10 +352,10 @@
     "realisations": {
       "eyebrow": "Our work",
       "title": "ZIIIILO products and business solutions",
-      "description": "Two products developed by ZIIIILO and nine client projects. Four projects are highlighted; the full set is presented in the portfolio.",
+      "description": "Two products developed by ZIIIILO and ten client projects. Four projects are highlighted; the full set is presented in the portfolio.",
       "featured": "Four highlighted projects",
       "others": "Other projects",
-      "note": "Concept mock-ups and illustrative data, except STE-SCPB, Golden Beans SA, Agora Film Invest and the Ninety One Foot Academy website (real screenshots). MatchLab and CocoaTrack screens: mock-ups with fictitious data. SCPB Commercial status to be confirmed.",
+      "note": "Concept mock-ups and illustrative data, except STE-SCPB, Golden Beans SA, Agora Film Invest, the African Medicines Institute and the Ninety One Foot Academy website (real screenshots). MatchLab and CocoaTrack screens: mock-ups with fictitious data. SCPB Commercial status to be confirmed.",
       "all": "See our work"
     },
     "why": {
@@ -426,7 +426,8 @@
       "pilote-en-preparation": "Pilot in preparation",
       "en-production": "In production",
       "livree-modules-en-evolution": "Platform delivered",
-      "solution-metier-interne": "In-house use"
+      "solution-metier-interne": "In-house use",
+      "v1-developpee-testee": "Version 1 built and tested"
     },
     "cta": {
       "decouvrirRealisation": "Discover the project",
@@ -492,6 +493,10 @@
       "agora-film-invest": {
         "domains": "Website · CreativeTech",
         "short": "Redesign of a film producer’s showcase website."
+      },
+      "institut-africain-du-medicament": {
+        "domains": "Website · Health",
+        "short": "Bilingual institutional web platform for a health institute."
       }
     }
   },
@@ -2222,7 +2227,8 @@
         "cocoatrack": "This project includes OCR reading and geospatial data processing.",
         "logiciels-sur-mesure": "Already have your software? A focused AI feature can be added to it.",
         "transformation-digitale": "Are repetitive tasks slowing your transformation?",
-        "automatisation-integration": "Does your task involve reading documents or understanding free text?"
+        "automatisation-integration": "Does your task involve reading documents or understanding free text?",
+        "institut-africain-du-medicament": "This project includes an assistant that answers from the Institute’s official content."
       },
       "text": "Have a similar need? Discover our AI & Automation offer.",
       "cta": "Discover the AI offer",
@@ -2971,6 +2977,40 @@
           "cta": "Discover the project"
         },
         "coverAlt": "Real screenshots of the Agora Film Invest website."
+      },
+      "institut-africain-du-medicament": {
+        "title": "African Medicines Institute: institutional web platform",
+        "card": {
+          "badge": {
+            "label": "Institutional web platform · Health",
+            "tone": "neutral"
+          },
+          "text": "ZIIIILO designed a French and English platform to present the Institute’s priorities, showcase its Academy’s training courses and route enquiries to the right teams.",
+          "cta": "View the project"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "Institutional web platform",
+              "tone": "neutral"
+            },
+            {
+              "label": "Health",
+              "tone": "neutral"
+            },
+            {
+              "label": "Bilingual FR / EN",
+              "tone": "neutral"
+            },
+            {
+              "label": "Version 1 built and tested",
+              "tone": "available"
+            }
+          ],
+          "text": "ZIIIILO designed a French and English platform to present the Institute’s priorities, showcase its Academy’s training courses and route enquiries to the right teams.",
+          "cta": "Discover the project"
+        },
+        "coverAlt": "Real screenshots of the African Medicines Institute website."
       }
     }
   },

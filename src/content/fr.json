@@ -363,10 +363,10 @@
     "realisations": {
       "eyebrow": "Nos réalisations",
       "title": "Des produits ZIIIILO et des solutions métiers",
-      "description": "Deux produits développés par ZIIIILO et neuf réalisations clients. Quatre projets mis en avant ; l’ensemble est présenté dans le portfolio.",
+      "description": "Deux produits développés par ZIIIILO et dix réalisations clients. Quatre projets mis en avant ; l’ensemble est présenté dans le portfolio.",
       "featured": "Quatre réalisations mises en avant",
       "others": "Autres réalisations",
-      "note": "Maquettes conceptuelles et données d’illustration, sauf STE-SCPB, Golden Beans SA, Agora Film Invest et le site de Ninety One Foot Academy (captures réelles). Écrans MatchLab et CocoaTrack : maquettes à données fictives. Statut de SCPB Commercial à confirmer.",
+      "note": "Maquettes conceptuelles et données d’illustration, sauf STE-SCPB, Golden Beans SA, Agora Film Invest, l’Institut Africain du Médicament et le site de Ninety One Foot Academy (captures réelles). Écrans MatchLab et CocoaTrack : maquettes à données fictives. Statut de SCPB Commercial à confirmer.",
       "all": "Voir nos réalisations"
     },
     "why": {
@@ -437,7 +437,8 @@
       "pilote-en-preparation": "Pilote en préparation",
       "en-production": "En production",
       "livree-modules-en-evolution": "Plateforme livrée",
-      "solution-metier-interne": "Usage interne"
+      "solution-metier-interne": "Usage interne",
+      "v1-developpee-testee": "Version 1 développée et testée"
     },
     "cta": {
       "decouvrirRealisation": "Découvrir la réalisation",
@@ -503,6 +504,10 @@
       "agora-film-invest": {
         "domains": "Site web · CreativeTech",
         "short": "Refonte de la vitrine d’un producteur cinématographique."
+      },
+      "institut-africain-du-medicament": {
+        "domains": "Site web · Santé",
+        "short": "Plateforme web institutionnelle bilingue pour un institut de santé."
       }
     }
   },
@@ -2257,7 +2262,8 @@
         "cocoatrack": "Ce projet intègre notamment la lecture OCR et le traitement de données géospatiales.",
         "logiciels-sur-mesure": "Votre logiciel existe déjà ? Une fonction d’IA ciblée peut s’y ajouter.",
         "transformation-digitale": "Des tâches répétitives freinent votre transformation ?",
-        "automatisation-integration": "Votre tâche demande de lire des documents ou de comprendre du texte libre ?"
+        "automatisation-integration": "Votre tâche demande de lire des documents ou de comprendre du texte libre ?",
+        "institut-africain-du-medicament": "Ce projet intègre un assistant qui répond à partir des contenus officiels de l’Institut."
       },
       "text": "Vous avez un besoin similaire ? Découvrez notre offre IA & Automatisation.",
       "cta": "Découvrir l’offre IA",
@@ -3230,6 +3236,40 @@
           "cta": "Découvrir la réalisation"
         },
         "coverAlt": "Captures réelles du site d’Agora Film Invest."
+      },
+      "institut-africain-du-medicament": {
+        "title": "Institut Africain du Médicament : plateforme web institutionnelle",
+        "card": {
+          "badge": {
+            "label": "Plateforme web institutionnelle · Santé",
+            "tone": "neutral"
+          },
+          "text": "ZIIIILO a conçu une plateforme en français et en anglais pour présenter les priorités de l’Institut, faire connaître les formations de son Académie et orienter les demandes vers ses équipes.",
+          "cta": "Voir la réalisation"
+        },
+        "mobile": {
+          "badges": [
+            {
+              "label": "Plateforme web institutionnelle",
+              "tone": "neutral"
+            },
+            {
+              "label": "Santé",
+              "tone": "neutral"
+            },
+            {
+              "label": "Bilingue FR / EN",
+              "tone": "neutral"
+            },
+            {
+              "label": "Version 1 développée et testée",
+              "tone": "available"
+            }
+          ],
+          "text": "ZIIIILO a conçu une plateforme en français et en anglais pour présenter les priorités de l’Institut, faire connaître les formations de son Académie et orienter les demandes vers ses équipes.",
+          "cta": "Découvrir la réalisation"
+        },
+        "coverAlt": "Captures réelles du site de l’Institut Africain du Médicament."
       }
     },
     "cta": {
@@ -15735,6 +15775,255 @@
       "descriptionShort": "À travers ses interventions sur des projets comme Agora Film Invest, ZIIIILO met le développement web, le design numérique et l’optimisation de l’expérience utilisateur au service d’univers variés.",
       "primary": "Voir nos réalisations",
       "secondary": "Confiez-nous votre projet"
+    }
+  },
+  "etude-institut-africain-du-medicament": {
+    "hero": {
+      "crumb": "Institut Africain du Médicament",
+      "badges": [
+        "Plateforme web institutionnelle · Santé",
+        "Version 1 développée et testée",
+        "Bilingue FR / EN"
+      ],
+      "title": "Une plateforme institutionnelle bilingue pour l’Institut Africain du Médicament.",
+      "lead": "ZIIIILO a conçu une plateforme en français et en anglais pour présenter les priorités de l’Institut, faire connaître les formations de son Académie et orienter les demandes vers ses équipes.",
+      "primary": "Visiter le site",
+      "newTab": "(nouvel onglet)",
+      "secondary": "Explorer nos réalisations",
+      "note": "Réalisation ZIIIILO SARL pour l’Institut Africain du Médicament (IAM) · plateforme en ligne : iam-afrique.org",
+      "visualAlt": "Capture réelle de la page d’accueil de iam-afrique.org (desktop), prise le 30/11/2026.",
+      "chipCapture": "Capture réelle : iam-afrique.org"
+    },
+    "besoin": {
+      "eyebrow": "Le besoin",
+      "title": "Remplacer un site Wix par une plateforme que l’Institut fait vivre lui-même.",
+      "description": "L’Institut souhaitait remplacer son site Wix. Un professionnel de santé devait pouvoir trouver une formation, un chercheur explorer les priorités de l’Institut et un partenaire identifier le bon interlocuteur. L’équipe IAM voulait aussi pouvoir actualiser ces informations elle-même, en français et en anglais.",
+      "items": [
+        {
+          "title": "Trouver une formation",
+          "text": "Un professionnel de santé accède rapidement aux formations de l’Académie."
+        },
+        {
+          "title": "Explorer les priorités",
+          "text": "Un chercheur comprend les axes de travail de l’Institut."
+        },
+        {
+          "title": "Joindre le bon interlocuteur",
+          "text": "Un partenaire identifie l’équipe à contacter selon sa demande."
+        },
+        {
+          "title": "Publier en autonomie",
+          "text": "L’équipe IAM actualise ses contenus, en français et en anglais."
+        }
+      ],
+      "note": "Ces besoins décrivent le cahier des charges du projet, pas des résultats mesurés."
+    },
+    "realisation": {
+      "eyebrow": "La réalisation",
+      "title": "Une plateforme institutionnelle bilingue, du site public à l’espace éditorial.",
+      "description": "ZIIIILO a conçu et développé une plateforme institutionnelle bilingue. Chaque page renvoie vers sa traduction. Les visiteurs peuvent explorer les huit priorités de l’IAM, consulter l’Académie, rechercher un contenu ou transmettre une demande à l’équipe concernée. En coulisses, un espace éditorial permet à l’Institut de rédiger, traduire, prévisualiser et valider ses contenus avant publication.",
+      "items": [
+        {
+          "title": "Huit priorités",
+          "text": "Les grands axes de l’Institut, présentés de façon homogène."
+        },
+        {
+          "title": "Académie IAM",
+          "text": "Les formations de l’Académie, présentées et consultables."
+        },
+        {
+          "title": "Recherche interne",
+          "text": "Un moteur couvre les pages et contenus publiés."
+        },
+        {
+          "title": "Demandes orientées",
+          "text": "Dix types de demandes, chacune envoyée par e-mail à la bonne équipe, sans stockage sur le site."
+        }
+      ],
+      "note": "Les inscriptions avec suivi de progression et certificats, l’Observatoire et les dons en ligne relèvent d’une phase ultérieure."
+    },
+    "priorites": {
+      "eyebrow": "Huit priorités",
+      "title": "Huit axes, organisés pour être explorés.",
+      "description": "Accès et ruptures, recherche et développement, pharmacopée africaine, pharmacovigilance, qualité et médicaments falsifiés, industrialisation africaine, formation continue, solidarité-sport-santé : chaque priorité suit la même structure, pour qu’un chercheur ou un partenaire s’y retrouve vite.",
+      "descriptionShort": "Accès et ruptures, recherche et développement, pharmacopée africaine, pharmacovigilance, qualité et médicaments falsifiés, industrialisation africaine, formation continue, solidarité-sport-santé : chaque priorité suit la même structure.",
+      "capture": {
+        "alt": "Capture réelle de la page Priorités de iam-afrique.org : grille des huit priorités de l’Institut.",
+        "caption": "Capture réelle de la page Priorités (desktop), iam-afrique.org, prise le 30/11/2026.",
+        "url": "iam-afrique.org"
+      }
+    },
+    "academie": {
+      "eyebrow": "Académie",
+      "title": "Une Académie qui présente les formations de l’Institut.",
+      "description": "Les professionnels de santé consultent les formations de l’Académie IAM. Les inscriptions avec suivi de progression et certificats relèvent d’une phase ultérieure.",
+      "capture": {
+        "alt": "Capture réelle de la page « Nos formations » de l’Académie IAM sur iam-afrique.org.",
+        "caption": "Capture réelle de la page Académie (desktop), iam-afrique.org, prise le 30/11/2026. La vue mobile sera ajoutée avec une capture officielle.",
+        "url": "iam-afrique.org"
+      }
+    },
+    "editorial": {
+      "eyebrow": "Espace éditorial",
+      "title": "L’Institut rédige, traduit, prévisualise et valide ses contenus.",
+      "description": "Programmes, publications, événements, alertes, profils, partenaires et formations sont gérés dans Sanity Studio, sans développeur. Chaque contenu passe par une validation éditoriale et peut être prévisualisé avant publication.",
+      "descriptionShort": "Programmes, publications, événements, alertes, profils, partenaires et formations sont gérés dans Sanity Studio, sans développeur. Chaque contenu est validé et peut être prévisualisé avant publication.",
+      "schemaLabel": "Schéma conceptuel : ce n’est pas une capture du back-office Sanity.",
+      "schemaLabelShort": "Schéma conceptuel : pas une capture du back-office",
+      "schema": [
+        {
+          "title": "Équipe IAM",
+          "text": "Rédige et traduit les contenus en français et en anglais."
+        },
+        {
+          "title": "Sanity Studio",
+          "text": "Prévisualisation et validation éditoriale avant publication."
+        },
+        {
+          "title": "Site public",
+          "text": "Les contenus validés apparaissent, en français et en anglais."
+        }
+      ],
+      "items": [
+        {
+          "title": "Autonomie éditoriale",
+          "text": "L’équipe rédige, traduit et publie sans développeur."
+        },
+        {
+          "title": "Validation avant publication",
+          "text": "Chaque contenu est prévisualisé et validé avant d’apparaître."
+        },
+        {
+          "title": "Newsletter par thèmes",
+          "text": "Six thèmes au choix, inscription confirmée par e-mail (double opt-in)."
+        }
+      ]
+    },
+    "preuve": {
+      "eyebrow": "Choix de conception",
+      "title": "La preuve avant la promesse.",
+      "description": "Ce principe de l’IAM se traduit jusque dans l’interface. Un chiffre d’impact, un partenariat ou un profil apparaît après validation par l’Institut. L’équipe peut ainsi ouvrir de nouvelles rubriques à mesure que leurs contenus sont prêts.",
+      "items": [
+        {
+          "title": "Validé avant d’être affiché",
+          "text": "Un chiffre, un partenariat ou un profil n’apparaît qu’après validation de l’Institut."
+        },
+        {
+          "title": "Masqué plutôt qu’inventé",
+          "text": "Une information manquante est masquée, jamais remplacée par un contenu fictif."
+        },
+        {
+          "title": "Rubriques ouvertes au bon moment",
+          "text": "Une rubrique en construction se publie en un réglage dès que son contenu est validé."
+        }
+      ]
+    },
+    "assistant": {
+      "eyebrow": "Assistant IAM",
+      "title": "Un assistant qui répond à partir des contenus officiels.",
+      "description": "L’Assistant IAM répond aux questions des visiteurs sur l’Institut à partir des contenus officiels du site. Sa version actuelle fonctionne avec une base locale ; une version enrichie par l’intelligence artificielle pourra être activée ensuite, avec un plafond d’utilisation.",
+      "descriptionShort": "L’Assistant IAM répond aux questions des visiteurs sur l’Institut à partir des contenus officiels du site. Sa version actuelle fonctionne avec une base locale ; une version enrichie par l’IA pourra être activée ensuite, avec un plafond d’utilisation.",
+      "items": [
+        {
+          "title": "Contenus officiels",
+          "text": "Les réponses s’appuient sur ce que l’Institut publie."
+        },
+        {
+          "title": "Base locale",
+          "text": "Fonctionne dès maintenant, à partir d’une base locale."
+        },
+        {
+          "title": "Option IA encadrée",
+          "text": "Activation possible ensuite, avec un plafond d’utilisation."
+        }
+      ]
+    },
+    "architecture": {
+      "eyebrow": "Architecture technologique",
+      "title": "Des technologies répandues, faciles à maintenir et à reprendre.",
+      "description": "Un site Next.js relié à Sanity et hébergé sur Vercel, avec des services d’e-mail et de protection des formulaires. Les comptes sont prévus au nom de l’IAM, pour que l’Institut reste propriétaire de son site, de ses données et de son domaine.",
+      "descriptionShort": "Next.js relié à Sanity, hébergé sur Vercel, avec des services d’e-mail et de protection des formulaires. Les comptes sont prévus au nom de l’IAM.",
+      "rows": [
+        {
+          "title": "Interface et rendu",
+          "chips": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS"]
+        },
+        {
+          "title": "Gestion de contenu",
+          "chips": ["Sanity CMS", "Sanity Studio (hébergé à part)"]
+        },
+        {
+          "title": "Assistant IAM",
+          "chips": ["Base locale", "OpenAI (option)"]
+        },
+        {
+          "title": "Communication",
+          "chips": ["Resend", "Double opt-in", "React Email"]
+        },
+        {
+          "title": "Sécurité et anti-spam",
+          "chips": ["Cloudflare Turnstile", "Upstash Redis", "Politique CSP", "Clés côté serveur"]
+        },
+        {
+          "title": "Hébergement et réseau",
+          "titleShort": "Hébergement",
+          "chips": ["Vercel", "HTTPS automatique"]
+        }
+      ],
+      "note": "Technologies retenues pour ce projet, présentées comme une architecture intégrée : ce ne sont pas des partenaires de ZIIIILO. SEO : sitemap, robots.txt, hreflang, données structurées, IndexNow, métadonnées localisées.",
+      "noteShort": "Technologies du projet présentées comme une architecture intégrée : ce ne sont pas des partenaires de ZIIIILO."
+    },
+    "qualite": {
+      "eyebrow": "Qualité",
+      "title": "Des seuils de qualité contrôlés à chaque modification.",
+      "description": "Le site est vérifié automatiquement à chaque modification : une version qui ne respecte pas les seuils fixés n’est pas validée.",
+      "items": [
+        {
+          "title": "Performance",
+          "text": "Seuil de contrôle Lighthouse fixé à 90/100, images optimisées."
+        },
+        {
+          "title": "Accessibilité",
+          "text": "Seuil fixé à 95/100, navigation au clavier, tests en français et en anglais."
+        },
+        {
+          "title": "Sécurité",
+          "text": "Clés confinées au serveur, limitation des envois, politique CSP."
+        },
+        {
+          "title": "Données personnelles",
+          "text": "Aucune demande stockée sur le site, consentement sur chaque formulaire."
+        }
+      ],
+      "note": "Ces scores sont des seuils de contrôle, pas des résultats mesurés publiés."
+    },
+    "resultat": {
+      "eyebrow": "Résultat",
+      "title": "Une plateforme institutionnelle prête à évoluer avec l’Institut.",
+      "description": "Version 1 développée et testée. Le périmètre livré est décrit par ses fonctionnalités, pas par des résultats mesurés.",
+      "items": [
+        "Site bilingue français / anglais",
+        "Huit priorités présentées",
+        "Académie : présentation des formations",
+        "Espace éditorial Sanity avec validation",
+        "Dix types de demandes orientées",
+        "Newsletter par thèmes (double opt-in)",
+        "Recherche interne",
+        "Assistant IAM (base locale)",
+        "Bandeau cookies par catégorie",
+        "Pages légales et avertissement médical"
+      ],
+      "line": "Client : Institut Africain du Médicament (IAM) · Réalisation : ZIIIILO SARL · Avancement : Version 1 développée et testée",
+      "visuals": "Visuels de cette page : captures réelles de iam-afrique.org prises le 30/11/2026.",
+      "visualsShort": "Visuels : captures réelles de iam-afrique.org (30/11/2026).",
+      "action": "Visiter le site",
+      "note": "Ces éléments décrivent le périmètre de livraison, pas des résultats mesurés."
+    },
+    "cta": {
+      "title": "Nous concevons des expériences digitales qui répondent à de véritables enjeux métiers.",
+      "description": "La plateforme de l’IAM illustre l’approche de ZIIIILO : des contenus fiables, une structure claire et une équipe autonome pour les faire vivre.",
+      "primary": "Voir nos autres projets",
+      "secondary": "Démarrer un projet avec ZIIIILO"
     }
   },
   "etude-cocoatrack": {

@@ -19,6 +19,7 @@ export function statutTone(statut: Statut): BadgeTone {
     case "disponible":
     case "en-ligne":
     case "livree-modules-en-evolution":
+    case "v1-developpee-testee":
       return "available";
     default:
       return "neutral";

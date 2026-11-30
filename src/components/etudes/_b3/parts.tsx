@@ -551,15 +551,16 @@ export function DevicesVisual({
 }: {
   laptop: Omit<Img, "alt">;
   laptopAlt: string;
-  phone: ReactNode;
+  /** Absent : ordinateur seul (pas de capture mobile disponible, ex. IAM). */
+  phone?: ReactNode;
   chipLaptop: string;
-  chipPhone: string;
+  chipPhone?: string;
   /** Mobile : une seule étiquette sous les appareils. */
   chipShort?: string;
 }) {
   const chip = "glass-dark glass-label w-fit rounded-full px-12 py-4 text-text-inverse-muted text-body-xs";
   return (
-    <div className="relative pr-[18%] pb-40 desktop:pb-48">
+    <div className={cn("relative pb-40 desktop:pb-48", phone ? "pr-[18%]" : null)}>
       <div className="rounded-lg border border-inverse-line bg-secondary-dark p-6 shadow-lg tablet:p-8">
         <Image
           src={laptop.src}
@@ -572,10 +573,10 @@ export function DevicesVisual({
         />
       </div>
       <div aria-hidden className="mx-auto h-10 w-[108%] -translate-x-[4%] rounded-b-lg bg-border-strong" />
-      <div className="absolute right-0 bottom-0 w-[24%]">{phone}</div>
+      {phone && <div className="absolute right-0 bottom-0 w-[24%]">{phone}</div>}
       <p className={cn(chip, "mt-16", chipShort && "max-tablet:hidden")}>{chipLaptop}</p>
       {chipShort && <p className={cn(chip, "mt-16 tablet:hidden")}>{chipShort}</p>}
-      <p className={cn(chip, "absolute right-0 -bottom-40 max-tablet:hidden")}>{chipPhone}</p>
+      {chipPhone && <p className={cn(chip, "absolute right-0 -bottom-40 max-tablet:hidden")}>{chipPhone}</p>}
     </div>
   );
 }

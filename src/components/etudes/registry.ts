@@ -14,4 +14,5 @@ export const ETUDES: Record<string, () => Promise<{ default: ComponentType }>> =
   "scpb-survey": () => import("./scpb-survey/EtudePage"),
   "golden-beans": () => import("./golden-beans/EtudePage"),
   "agora-film-invest": () => import("./agora-film-invest/EtudePage"),
+  "institut-africain-du-medicament": () => import("./institut-africain-du-medicament/EtudePage"),
 };
