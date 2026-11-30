@@ -168,7 +168,7 @@ test("onglets secteur et démonstrations : flèches, Début, Fin", async ({ page
 test("formulaire Projet IA : présélection, erreurs puis envoi simulé", async ({ page }, testInfo) => {
   // Adresse de documentation propre à chaque projet : la limite d'envoi (5 par IP et par
   // 10 minutes) reste disponible pour le test du formulaire de contact.
-  await page.setExtraHTTPHeaders({ "x-forwarded-for": `198.51.100.${testInfo.workerIndex + 10}` });
+  await page.setExtraHTTPHeaders({ "x-real-ip": `198.51.100.${testInfo.workerIndex + 10}` });
   await page.goto(PAGE);
   await page.getByRole("button", { name: "Tout refuser" }).click();
 

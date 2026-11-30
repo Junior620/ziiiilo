@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { Resend } from "resend";
 import { site } from "@/config/site";
 import {
@@ -23,17 +24,26 @@ type Locale = "fr" | "en";
  * `type: "projet-ia"` (schéma `iaProjectSchema` : secteur, besoin, outils).
  * Chaque demande reçoit une référence (« ZL-261130-7K4Q ») : objet de la notification interne,
  * accusé de réception envoyé au prospect et confirmation à l'écran.
- * Réponses : 200 { ok, reference, ack } · 400 { error: "invalid", fields } · 429 · 503 · 502.
+ * Réponses : 200 { ok, reference, ack } · 400 { error: "invalid", fields } · 413 · 429 · 503 · 502.
  */
 
-const WINDOW_S = 600;
-const MAX_PER_WINDOW = 5;
+/** Demandes par IP : 5 par 10 minutes. */
+const IP_LIMIT = { windowS: 600, max: 5 };
+/**
+ * Accusés de réception : l'adresse est saisie librement, l'accusé pourrait donc viser un tiers.
+ * 2 par adresse et par 24 h, 60 par 24 h au total (le quota gratuit de Resend est de 100 par jour,
+ * notifications comprises). Au-delà, la demande est transmise sans accusé.
+ */
+const ACK_PER_ADDRESS = { windowS: 86_400, max: 2 };
+const ACK_GLOBAL = { windowS: 86_400, max: 60 };
+/** Corps JSON maximal : les champs les plus longs (5 000 + 500 caractères) tiennent largement. */
+const MAX_BODY_BYTES = 32_000;
 const memory = new Map<string, { count: number; reset: number }>();
 
-async function isRateLimited(ip: string): Promise<boolean> {
+/** Compte un passage sous `key` et dit si la limite est dépassée (Upstash, sinon mémoire). */
+async function overLimit(key: string, { windowS, max }: { windowS: number; max: number }) {
   const url = process.env.UPSTASH_REDIS_REST_URL;
   const token = process.env.UPSTASH_REDIS_REST_TOKEN;
-  const key = `contact:${ip}`;
   if (url && token) {
     try {
       const res = await fetch(`${url}/pipeline`, {
@@ -41,12 +51,12 @@ async function isRateLimited(ip: string): Promise<boolean> {
         headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
         body: JSON.stringify([
           ["INCR", key],
-          ["EXPIRE", key, String(WINDOW_S), "NX"],
+          ["EXPIRE", key, String(windowS), "NX"],
         ]),
         cache: "no-store",
       });
       const [incr] = (await res.json()) as [{ result: number }];
-      return incr.result > MAX_PER_WINDOW;
+      return incr.result > max;
     } catch {
       // Redis indisponible : on retombe sur la limite en mémoire.
     }
@@ -54,11 +64,11 @@ async function isRateLimited(ip: string): Promise<boolean> {
   const now = Date.now();
   const entry = memory.get(key);
   if (!entry || entry.reset < now) {
-    memory.set(key, { count: 1, reset: now + WINDOW_S * 1000 });
+    memory.set(key, { count: 1, reset: now + windowS * 1000 });
     return false;
   }
   entry.count += 1;
-  return entry.count > MAX_PER_WINDOW;
+  return entry.count > max;
 }
 
 const dictOf = (locale: Locale) => (locale === "en" ? en : fr);
@@ -85,7 +95,6 @@ function render(data: ContactData, locale: Locale, reference: string) {
   const ack = buildAckMail({
     locale,
     reference,
-    name: data.name,
     intro: theirs.success.text,
     chipsLabel: theirs.form.projectTypes.legend,
     chips: data.projectTypes.map((t) => theirs.form.projectTypes.options[t]),
@@ -118,7 +127,6 @@ function renderIa(data: IaProjectData, locale: Locale, reference: string) {
   const ack = buildAckMail({
     locale,
     reference,
-    name: data.name,
     intro: theirs.ia.form.success.text,
     chipsLabel: theirs.ia.form.need.legend,
     chips: [theirs.ia.form.need.options[data.need]],
@@ -127,10 +135,33 @@ function renderIa(data: IaProjectData, locale: Locale, reference: string) {
   return { internal, ack };
 }
 
+/**
+ * IP du visiteur fournie par Vercel (`x-real-ip`, `x-forwarded-for` réécrit par la plateforme).
+ * Ne jamais lire `cf-connecting-ip` : Cloudflare ne relaie pas le trafic (DNS seul), cet en-tête
+ * peut donc être écrit par n'importe qui et permettait de contourner la limite.
+ */
+function clientIp(request: Request) {
+  return (
+    request.headers.get("x-real-ip")?.trim() ||
+    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    "local"
+  );
+}
+
+/** Empreinte de l'adresse : la limite par destinataire ne stocke jamais l'e-mail en clair. */
+const fingerprint = (email: string) =>
+  createHash("sha256").update(email.trim().toLowerCase()).digest("hex").slice(0, 32);
+
 export async function POST(request: Request) {
+  const declared = Number(request.headers.get("content-length") ?? 0);
+  if (declared > MAX_BODY_BYTES) return Response.json({ error: "too_large" }, { status: 413 });
   let body: unknown;
   try {
-    body = await request.json();
+    const raw = await request.text();
+    if (Buffer.byteLength(raw) > MAX_BODY_BYTES) {
+      return Response.json({ error: "too_large" }, { status: 413 });
+    }
+    body = JSON.parse(raw);
   } catch {
     return Response.json({ error: "invalid" }, { status: 400 });
   }
@@ -147,11 +178,7 @@ export async function POST(request: Request) {
     return Response.json({ error: "invalid", fields }, { status: 400 });
   }
 
-  const ip =
-    request.headers.get("cf-connecting-ip") ??
-    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ??
-    "local";
-  if (await isRateLimited(ip)) {
+  if (await overLimit(`contact:${clientIp(request)}`, IP_LIMIT)) {
     return Response.json({ error: "rate_limited" }, { status: 429 });
   }
 
@@ -196,7 +223,15 @@ export async function POST(request: Request) {
     console.error("[contact] Resend :", sent.error.name);
     return Response.json({ error: "send_failed" }, { status: 502 });
   }
-  // 2. Accusé de réception au prospect : un échec ne remet pas la demande en cause.
+  // 2. Accusé de réception au prospect, dans les limites ci-dessus : un échec ou un refus ne
+  //    remet pas la demande en cause (elle est déjà transmise).
+  const limited =
+    (await overLimit(`ack:${fingerprint(parsed.data.email)}`, ACK_PER_ADDRESS)) ||
+    (await overLimit("ack:global", ACK_GLOBAL));
+  if (limited) {
+    console.warn("[contact] Accusé de réception non envoyé : limite atteinte");
+    return Response.json({ ok: true, reference, ack: false });
+  }
   const acked = await resend.emails.send({
     from,
     to: parsed.data.email,

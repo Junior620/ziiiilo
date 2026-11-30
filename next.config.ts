@@ -3,6 +3,35 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
+/**
+ * Content-Security-Policy (audit de sécurité du 30/11/2026), en production seulement : `next dev`
+ * a besoin d'`eval`. Tout vient du domaine lui-même (polices, images, Vercel Web Analytics servi
+ * sous /_vercel). `'unsafe-inline'` reste nécessaire aux scripts en ligne de Next (flux RSC), au
+ * script de démarrage et au JSON-LD : des nonces rendraient toutes les pages dynamiques.
+ * La politique bloque malgré tout tout script ou ressource venant d'un autre site, les iframes,
+ * les plugins, et l'envoi de formulaires ailleurs.
+ */
+const CSP =
+  process.env.NODE_ENV === "production"
+    ? [
+        "default-src 'self'",
+        "script-src 'self' 'unsafe-inline'",
+        "style-src 'self' 'unsafe-inline'",
+        "img-src 'self' data: blob:",
+        "font-src 'self' data:",
+        "connect-src 'self'",
+        "media-src 'self'",
+        "worker-src 'self' blob:",
+        "manifest-src 'self'",
+        "frame-src 'none'",
+        "frame-ancestors 'none'",
+        "object-src 'none'",
+        "base-uri 'self'",
+        "form-action 'self'",
+        "upgrade-insecure-requests",
+      ].join("; ")
+    : "";
+
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
@@ -20,14 +49,26 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
-  // En-têtes de sécurité sur toutes les réponses (Vercel derrière Cloudflare).
-  // Pas de CSP pour l'instant : le script de démarrage et le JSON-LD sont en ligne (nonce à prévoir).
+  // L'adresse Vercel de production sert une copie complète du site : on la renvoie vers le domaine
+  // (audit du 30/11/2026). Les déploiements de prévisualisation (autres *.vercel.app) restent ouverts.
+  redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "ziiiilo.vercel.app" }],
+        destination: "https://ziiiilo.tech/:path*",
+        permanent: true,
+      },
+    ];
+  },
+  // En-têtes de sécurité sur toutes les réponses (Vercel ; Cloudflare en DNS seul).
   headers() {
     return [
       {
         source: "/:path*",
         headers: [
-          { key: "Strict-Transport-Security", value: "max-age=63072000" },
+          ...(CSP ? [{ key: "Content-Security-Policy", value: CSP }] : []),
+          { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "X-Frame-Options", value: "DENY" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },

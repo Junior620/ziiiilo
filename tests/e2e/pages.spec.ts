@@ -77,7 +77,10 @@ test("aucun débordement horizontal à 360 px", async ({ page }) => {
 });
 
 test.describe("contact", () => {
-  test("erreurs, focus, envoi simulé et confirmation", async ({ page }) => {
+  test("erreurs, focus, envoi simulé et confirmation", async ({ page }, testInfo) => {
+    // Adresse propre à chaque exécution : la limite (5 par IP et par 10 minutes) est partagée
+    // par tous les tests qui envoient un formulaire au même serveur.
+    await page.setExtraHTTPHeaders({ "x-real-ip": `203.0.113.${testInfo.workerIndex + 10}` });
     await page.goto("/contact?service=applications-mobiles");
     await refuseCookies(page);
     const mobile = page.getByRole("checkbox", { name: "Application mobile" });

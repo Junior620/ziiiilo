@@ -15,21 +15,20 @@ import {
   rows,
   sectionTitle,
 } from "./layout";
-import { firstName } from "./request-mail";
 
 /**
  * Accusé de réception envoyé au prospect, dans la langue de la page d'envoi.
  *
  * Le formulaire étant public, n'importe qui peut saisir l'adresse d'un tiers : l'e-mail ne
- * reprend donc aucun texte libre (ni message, ni entreprise, ni outils), seulement le prénom
- * tronqué et les choix fermés du formulaire. Il ne peut pas servir à relayer du contenu.
+ * reprend aucun texte saisi (ni nom, ni message, ni entreprise, ni outils), seulement les choix
+ * fermés du formulaire : il ne peut pas servir à relayer un texte (lien d’hameçonnage dans le nom,
+ * par exemple, constaté lors de l’audit du 30/11/2026). Envois limités par adresse dans la route.
  */
 export type AckTexts = (typeof fr)["contact"]["ack"];
 
 export type AckMail = {
   locale: "fr" | "en";
   reference: string;
-  name: string;
   /** Texte de confirmation du formulaire (`contact.success.text` ou `ia.form.success.text`). */
   intro: string;
   chipsLabel: string;
@@ -59,7 +58,6 @@ function sentAt(locale: "fr" | "en", pattern: string, date = new Date()) {
 
 export function buildAckMail(m: AckMail) {
   const t = m.texts;
-  const name = firstName(m.name).slice(0, 40);
   const subject = fill(t.subject, { reference: m.reference });
   const work = `${site.url}${m.locale === "en" ? "/en/work" : "/realisations"}`;
   const date = sentAt(m.locale, t.sentAt);
@@ -73,7 +71,7 @@ export function buildAckMail(m: AckMail) {
 
   const body = [
     eyebrow(t.eyebrow),
-    `<tr><td style="padding-top:8px;font-family:${FONT};font-size:24px;font-weight:700;line-height:31px;color:${C.text}">${escape(fill(t.title, { name }))}</td></tr>`,
+    `<tr><td style="padding-top:8px;font-family:${FONT};font-size:24px;font-weight:700;line-height:31px;color:${C.text}">${escape(t.title)}</td></tr>`,
     paragraph(escape(m.intro), `color:${C.textSecondary}`),
     referenceBox(t.referenceLabel, m.reference, t.referenceHelp),
     sectionTitle(t.recapTitle),
@@ -97,7 +95,7 @@ export function buildAckMail(m: AckMail) {
   });
 
   const text = [
-    fill(t.title, { name }),
+    t.title,
     "",
     m.intro,
     "",

@@ -3032,7 +3032,7 @@
       "preheader": "Your reference: {reference}. Our team is reviewing your request.",
       "header": "Acknowledgement",
       "eyebrow": "Request received",
-      "title": "Thank you {name}, your request has arrived",
+      "title": "Thank you, your request has arrived",
       "referenceLabel": "Your reference",
       "referenceHelp": "Please quote it if you write to us or call us about this request.",
       "recapTitle": "Your request",
