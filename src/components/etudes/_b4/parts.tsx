@@ -69,7 +69,7 @@ export function Tag({
       className={cn(
         "inline-flex w-fit items-center rounded-full border px-10 py-4 text-label-s",
         dark
-          ? "border-inverse-line bg-glass-inverse text-text-inverse-muted"
+          ? "glass-dark text-text-inverse-muted glass-label"
           : "border-border-default bg-background-muted text-text-secondary",
         className,
       )}

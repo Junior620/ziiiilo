@@ -14,7 +14,8 @@ const FilterContext = createContext<Ctx>({ filter: "tous", matches: () => true }
 const PARAM = "categorie";
 
 /**
- * Filtres de la page Réalisations : Figma 17:3900 (mobile 24:3108, rangée défilante).
+ * Filtres de la page Réalisations : Figma 17:3900 (mobile 24:3108, rangée défilante), dans une
+ * capsule en verre collée sous l'en-tête au défilement (v3.4, §12 bis).
  * Filtre lu et écrit dans l'URL (`?categorie=`), sans rechargement ; nombre de projets annoncé
  * aux lecteurs d'écran ; état vide (17:4225) seulement si un filtre ne donne aucun projet.
  * `items` = catégories de chaque réalisation publiée (données de realisations.ts).
@@ -43,7 +44,7 @@ export function PortfolioFilter({
     const row = rowRef.current;
     const chip = row?.querySelector<HTMLElement>('[aria-pressed="true"]');
     if (!row || !chip || row.scrollWidth <= row.clientWidth) return;
-    const left = chip.offsetLeft - row.offsetLeft;
+    const left = chip.offsetLeft;
     const right = left + chip.offsetWidth;
     if (left < row.scrollLeft || right > row.scrollLeft + row.clientWidth) {
       row.scrollTo({ left: Math.max(0, left - (row.clientWidth - chip.offsetWidth) / 2) });
@@ -63,17 +64,20 @@ export function PortfolioFilter({
 
   return (
     <FilterContext.Provider value={{ filter, matches }}>
-      <div
-        ref={rowRef}
-        role="group"
-        aria-label={t("filters.label")}
-        className="scrollbar-none flex gap-8 overflow-x-auto max-desktop:-mx-(--container-gutter) max-desktop:px-(--container-gutter) desktop:flex-wrap desktop:gap-10"
-      >
-        {FILTRES.map((key) => (
-          <FilterChip key={key} pressed={filter === key} onClick={() => choose(key)}>
-            {t(`filters.${key}`)}
-          </FilterChip>
-        ))}
+      {/* Capsule en verre « Barre flottante » (v3.4), collée sous l'en-tête compacté au défilement */}
+      <div className="sticky top-[calc(var(--header-height-compact)+var(--space-8))] z-20">
+        <div
+          ref={rowRef}
+          role="group"
+          aria-label={t("filters.label")}
+          className="relative scrollbar-none flex gap-8 overflow-x-auto rounded-full glass-bar p-8 desktop:flex-wrap desktop:gap-10 desktop:rounded-2xl"
+        >
+          {FILTRES.map((key) => (
+            <FilterChip key={key} pressed={filter === key} onClick={() => choose(key)}>
+              {t(`filters.${key}`)}
+            </FilterChip>
+          ))}
+        </div>
       </div>
       <p role="status" className="sr-only">
         {t("count", { count })}

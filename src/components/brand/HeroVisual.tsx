@@ -171,7 +171,8 @@ function Glass({ className, children }: { className?: string; children: ReactNod
   return (
     <div
       className={cn(
-        "overflow-hidden border border-inverse-line bg-glass-inverse [backdrop-filter:var(--glass-card)]",
+        // Verre « Carte sur fond sombre » (§12 bis) ; l'ombre colorée de chaque carte est gardée.
+        "overflow-hidden border border-glass-dark-border bg-glass-dark [backdrop-filter:var(--glass-dark)]",
         className,
       )}
     >

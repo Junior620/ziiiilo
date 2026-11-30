@@ -1304,7 +1304,7 @@ Planches 14 à 20 de la page « 08 - Animations et micro-interactions » (`396:8
 | 14 | Anneau du hero en rotation lente + cartes flottantes | `Effet/Anneau rotatif` | Hero accueil | 360° en 60 s linéaire ; cartes ±6 px sur 6 s, décalées de 1,5 s |
 | 15 | Indicateur de défilement (souris, molette) | `Effet/Indicateur de défilement` | Bas du hero accueil desktop (ajouté) | 1,6 s ; disparaît au premier défilement |
 | 16 | Pastille d’état qui pulse | `Effet/Pastille active` | Badges « En production », « Disponible » | Halo 6 → 18 px toutes les 2 s ; statuts actifs seulement |
-| 17 | Halo d’attention du bouton d’appel | `Bouton flottant/Appeler (pulsation)` | Bouton fixe mobile : Accueil, Services, Réalisations, Contact (remplacé) | Toutes les 5 s, 3 répétitions max par page |
+| 17 | Halo d’attention du bouton d’appel (retiré en v3.4) | `Bouton flottant/Appeler (pulsation)` | Remplacé par la barre d’action mobile (§12 bis) | aucun |
 | 18 | Bandeau défilant des technologies | `Effet/Bandeau des technologies` | Proposé sous le hero de l’accueil | 40 s par tour, contenu dupliqué, pause au survol, bords en fondu. Décision du 29/11/2026 : le bandeau affiche des familles de technologies (développement web, mobile, design et graphisme, cloud, données, IA…) et non la liste des outils (`home.hero.techGroups`). |
 | 19 | Onde d’alerte sur la carte CocoaTrack | `Effet/Onde d’alerte` | Étude CocoaTrack, sections Cartographie et Satellite | Toutes les 2,4 s ; parcelles fictives |
 | 20 | Halo lumineux du CTA final | `Effet/Halo du CTA` | Bloc « Parlons de votre projet » | Dérive aller-retour 8 s ease-in-out |
@@ -1531,7 +1531,7 @@ Vue d’ensemble de toutes les pages publiques, de leurs adresses et des liens q
 ├── /conditions-utilisation
 └── 404                               (toute adresse inconnue)
 
-Couches au-dessus des pages : bandeau cookies (1re visite) · modale Préférences cookies · menu mobile · bouton flottant « Appeler » (mobile)
+Couches au-dessus des pages : bandeau cookies (1re visite) · modale Préférences cookies · menu mobile · barre d’action mobile « Appeler » / « Démarrer un projet » (v3.4) · méga-menu Services (desktop, v3.4)
 ```
 
 ### Tableau des routes
@@ -1577,7 +1577,8 @@ Les cadres mobile et tablette portent le même nom sur les pages « 03 - Site Mo
 - **Étude de réalisation** → retour à `/realisations`, site du client dans un nouvel onglet quand il existe (jamais pour CocoaTrack ni SCPB Survey), CTA vers `/contact`.
 - **Contact** → envoi du formulaire puis confirmation sur la même page ; liens `tel:+237695607089` et `mailto:christian.momo@ziiiilo.tech`.
 - **Bandeau cookies** → « Politique de cookies » et ouverture de la modale ; la page Politique de cookies rouvre aussi la modale (« Modifier vos choix »).
-- **Bouton flottant « Appeler »** (mobile : Accueil, Services, Réalisations, Contact) → `tel:`.
+- **Barre d’action mobile** (v3.4 ; Accueil, Services, Réalisations, Contact, IA & Automatisation) → « Appeler » `tel:`, « Démarrer un projet » `/contact` (sur Contact : défilement jusqu’au formulaire).
+- **Méga-menu Services** (desktop, v3.4) → 8 pages de service, page IA & Automatisation, `/services`.
 - **404** → liens de retour définis dans la maquette `75:9346`.
 
 ### Parcours du prototype Figma
@@ -1799,6 +1800,46 @@ DocCloud — à fournir ou à valider :
 
 * [ ] CocoaTrack : présent dans « Solutions métiers » et « Data Science », absent de « Produits ZIIIILO » ; tags AgriTech, GeoTech, Traçabilité, Intelligence satellite ; carte et page non publiées sans validation de STE-SCPB.
 
+## 12 bis. Effet « liquid glass » (v3.3, v3.4)
+
+L’effet verre liquide est réservé aux surfaces qui flottent au-dessus d’un fond coloré ou chargé. Il n’est jamais utilisé là où il gênerait la lecture ou l’action.
+
+### Styles d’effet Figma (à réutiliser, ne pas recréer à la main)
+
+| Style | Contenu | Remplissage associé | Usage |
+| --- | --- | --- | --- |
+| Verre/Barre flottante | Glass (lumière 0,65 · réfraction 0,7 · profondeur 18 · dispersion 0,2 · dépoli 14) + ombre douce | blanc 80 % + contour blanc 75 % | En-têtes desktop et mobile, bouton « Haut de page » |
+| Verre/Panneau clair | Glass dépoli (dépoli 22) + 2 ombres | blanc 84 % (bandeau) à 90 % (modales) + contour blanc 80 % | Bandeau cookies, modale Préférences cookies, modale Confirmation d’envoi |
+| Verre/Carte sur fond sombre | Glass (dépoli 10) | blanc 4–15 % + contour blanc 22–28 % | Cartes, puces et étiquettes sur sections navy / galaxie (hero IA, schéma d’intégration, garde-fous, badge « Sur fond sombre », sélecteur de langue du menu mobile, cartes flottantes du hero, panneaux des flyers) |
+
+Où il n’est pas appliqué : formulaires et champs, pages légales, tableaux, cartes sur fond blanc uni, boutons d’action principaux (orange / bleu pleins).
+
+Traduction en code : la réfraction Figma n’existe pas telle quelle sur le web ; on reproduit l’aspect avec un fond translucide, `backdrop-filter: blur() saturate()`, un contour clair et un reflet intérieur. Repli : fond plein (blanc, ou `navy/800` pour le verre sombre) si le navigateur ne gère pas `backdrop-filter` ou si l’utilisateur demande moins de transparence (`prefers-reduced-transparency`).
+
+Contrastes à vérifier en intégration : texte navy sur barre en verre au-dessus du hero sombre ≥ 4,5:1 ; si un fond clair passe derrière une carte sombre, augmenter l’opacité du fond plutôt que réduire le flou.
+
+### Ajouts v3.4 (verre, deuxième passe)
+
+| Élément | Comportement attendu en code |
+| --- | --- |
+| Barre de filtres Réalisations (desktop, tablette, mobile) | Capsule « glass-bar », `position: sticky` juste sous l’en-tête (top = hauteur de l’en-tête + 8 px). |
+| Contrôles du carrousel mobile « Nos solutions IA » | Boutons précédent / suivant (44 × 44) et pagination 1/8 en « glass-dark » ; `aria-label` sur les boutons, pagination annoncée (« Solution 1 sur 8 »). Le défilement au doigt reste possible. |
+| Barre d’action mobile | Fixée en bas (12 px des bords, 16 px du bas + `env(safe-area-inset-bottom)`), « Appeler » → `tel:+237695607089`, « Démarrer un projet » → page Contact. Remplace le bouton flottant « Appeler ». 88 px de marge basse au pied de page. Sur Contact, le bouton principal fait défiler jusqu’au formulaire. |
+| Méga-menu Services (desktop) | Panneau « glass-panel » sous l’en-tête : 8 services, carte « IA & Automatisation » (badge « Nouveau ») et lien « Voir tous les services ». Ouverture au survol et au focus clavier du lien « Services » (le clic garde la navigation vers la page Services), fermeture à Échap, au clic extérieur ou 200 ms après la sortie du survol. `aria-expanded` sur le lien, menu en `role="region"` avec titre. Aperçu Figma : méga-menu Services ouvert sur l’accueil desktop ; prototype : overlay du méga-menu Services desktop. |
+| Étiquettes sur captures (« capture réelle », « maquette conceptuelle », « vue mobile ») | Navy 55 % + « glass-dark ». |
+
+Non appliqué volontairement : onglets des sections « Démonstrations » et « Votre secteur » (fond clair, le verre n’y serait pas visible).
+
+### Implémentation (code)
+
+- Variables dans `src/styles/tokens.css` : flous `--glass-bar`, `--glass-panel`, `--glass-dark` ; couleurs `glass-bar`, `glass-panel`, `glass-panel-strong`, `glass-dark`, `glass-label`, leurs contours et `--shadow-glass-*`. Utilitaires `glass-bar`, `glass-panel` (+ `glass-panel-strong` pour les modales à 90 %), `glass-dark` (+ `glass-label` pour le navy 55 %) dans `src/app/globals.css`, avec les deux replis.
+- En-tête : le flou de la capsule est posé sur un pseudo-élément (`before:`). Un élément qui porte `backdrop-filter` devient la racine du fond de ses descendants ; posé sur la capsule, il empêchait le méga-menu (enfant de l’en-tête) de flouter la page derrière lui.
+- Verre sombre explicite sur les éléments flottants (cartes du hero, schéma IA, badge, puces, étiquettes, sélecteur de langue, carrousel) ; les cartes des sections sombres gardent leur fond et reçoivent seulement les contours renforcés (22–25 %), pour ne pas multiplier les flous sur mobile.
+- Barre d’action : `FloatingActions` (`src/components/layout/PageAids.tsx`), masquée en desktop et quand le clavier virtuel est ouvert ; le bouton « Haut de page » monte au-dessus d’elle. Le halo d’attention du bouton d’appel (§8 n° 17) disparaît avec lui.
+- Méga-menu : `src/components/layout/MegaMenu.tsx`, ouverture gérée par `useMegaMenu` dans `SiteHeader.tsx`. Textes (`nav.mega`) repris de Figma, rédigés par l’assistant Figma : **à valider**.
+- Carrousel : `src/components/ui/CarouselControls.tsx` (position suivie au défilement, boutons désactivés aux extrémités).
+- Tests : `tests/e2e/verre.spec.ts`.
+
 ## 13. Journal des modifications
 
 Ce journal est mis à jour à chaque modification du design. Pour Claude Code : comparer la dernière version implémentée avec la plus récente ci-dessous, puis ne retravailler que les écrans et sections cités.
@@ -1848,6 +1889,8 @@ Ce journal est mis à jour à chaque modification du design. Pour Claude Code : 
 | Langue automatique | 2026-11-30 | Choix de la langue selon le navigateur, vers les seules pages traduites ; choix du sélecteur mémorisé (cookie `ziiiilo-langue`), robots jamais redirigés. | §10 |
 | Mesure d’audience | 2026-11-30 | Vercel Web Analytics (`@vercel/analytics`), sans cookie, chargé seulement après accord « Mesure d’audience » (`ConsentedAnalytics`) ; outil déclaré via `site.legal.analyticsTool` dans les pages légales et la modale de cookies. | §9 bis |
 | Splash | 2026-11-30 | Splash raccourci de ≈ 13,8 s à ≈ 9 s, puis à ≈ 6 s, puis porté à ≈ 8 s : paliers de 10 % d’environ 0,5 s, pause à 100 % de 0,5 s, ouverture 0,9 s + 1,1 s, fondu 0,6 s ; chargement réel plafonné à 5 s. Globe central qui saute pendant le chargement. | §8 |
+| v3.3 | 2026-11-30 | Effet « liquid glass » : 3 styles d’effet (Barre flottante, Panneau clair, Carte sur fond sombre) appliqués aux en-têtes, bouton « Haut de page », bandeau et modales cookies, modale de confirmation, éléments sur fond sombre (hero, schéma IA, badge, sélecteur de langue du menu mobile). | §12 bis |
+| v3.4 | 2026-11-30 | Verre, deuxième passe : barre de filtres Réalisations collée sous l’en-tête, contrôles du carrousel mobile « Nos solutions IA », barre d’action mobile à la place du bouton flottant « Appeler », méga-menu Services desktop, étiquettes des captures en navy 55 %. | §3, §8, §12 bis |
 
 Limites connues : dans le prototype mobile, seul le bouton « Voir le détail » du premier accordéon est relié (Figma ne conserve pas un lien posé sur un calque qui n’existe que dans la variante ouverte) ; l’écran « envoi en cours » n’existe qu’en desktop ; la tablette ne couvre que l’Accueil et le Contact ; les textes des 7 nouvelles pages de détail service restent à valider.
 

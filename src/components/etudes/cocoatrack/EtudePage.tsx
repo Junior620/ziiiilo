@@ -463,7 +463,7 @@ export default async function EtudePage() {
               </div>
             ))}
             <p
-              className="absolute left-0 w-fit rounded-full border border-inverse-line bg-glass-inverse px-10 py-4 text-text-inverse-muted text-body-xs"
+              className="absolute left-0 w-fit rounded-full glass-dark px-10 py-4 text-text-inverse-muted glass-label text-body-xs"
               style={{ top: pct(520, 560) }}
             >
               {hero.chip}

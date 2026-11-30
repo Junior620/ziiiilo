@@ -86,6 +86,7 @@
     "legalNav": "Legal information",
     "breadcrumb": "Breadcrumb",
     "backToTop": "Back to top",
+    "actionBar": "Quick actions",
     "call": "Call ZIIIILO",
     "close": "Close",
     "home": "ZIIIILO, home",
@@ -102,6 +103,52 @@
     "contact": "Contact",
     "faq": "FAQ",
     "startProject": "Start a project",
+    "mega": {
+      "label": "Services",
+      "items": {
+        "sites-web": {
+          "title": "Websites",
+          "text": "Showcase sites, catalogues and customer portals."
+        },
+        "applications-mobiles": {
+          "title": "Mobile apps",
+          "text": "Android and iOS, including offline use."
+        },
+        "logiciels-sur-mesure": {
+          "title": "Custom software",
+          "text": "Management, tracking and business dashboards."
+        },
+        "transformation-digitale": {
+          "title": "Digital transformation",
+          "text": "Digitise your processes, step by step."
+        },
+        "ui-ux-design": {
+          "title": "UI/UX design",
+          "text": "Simple journeys and clear interfaces."
+        },
+        "automatisation-integration": {
+          "title": "Automation",
+          "text": "Connect your tools, stop re-entering data."
+        },
+        "conseil-architecture": {
+          "title": "Consulting & architecture",
+          "text": "Choosing the right technologies."
+        },
+        "maintenance-evolution": {
+          "title": "Maintenance & evolution",
+          "text": "Tools kept up to date, secure and monitored."
+        }
+      },
+      "ia": {
+        "badge": "New",
+        "title": "AI & Automation",
+        "text": "Assistants, documents and smart workflows, with human approval at sensitive steps.",
+        "cta": "Discover the offer"
+      },
+      "footer": "A project that doesn’t fit any box? Let’s talk.",
+      "all": "See all services"
+    },
+    "call": "Call",
     "languages": {
       "fr": "Français",
       "en": "English"
@@ -1549,6 +1596,11 @@
       "description": "AI can support many processes, as soon as a relevant, technically feasible and economically justified use case is identified.",
       "descriptionShort": "AI can support many processes, as soon as a relevant, feasible and economically justified use case is identified.",
       "scrollHint": "Scroll through the 8 solutions",
+      "carousel": {
+        "previous": "Previous solution",
+        "next": "Next solution",
+        "position": "Solution {current} of {total}"
+      },
       "examples": "Examples",
       "cta": "Discuss this solution",
       "items": {

@@ -557,8 +557,7 @@ export function DevicesVisual({
   /** Mobile : une seule étiquette sous les appareils. */
   chipShort?: string;
 }) {
-  const chip =
-    "w-fit rounded-full border border-inverse-line bg-glass-navy px-12 py-4 text-text-inverse-muted text-body-xs";
+  const chip = "glass-dark glass-label w-fit rounded-full px-12 py-4 text-text-inverse-muted text-body-xs";
   return (
     <div className="relative pr-[18%] pb-40 desktop:pb-48">
       <div className="rounded-lg border border-inverse-line bg-secondary-dark p-6 shadow-lg tablet:p-8">

@@ -321,7 +321,8 @@ export function IaEcosystem({ texts, className }: { texts: EcosystemTexts; class
         <div
           key={key}
           className={cn(
-            "hero-card absolute flex items-center gap-[1.667cqw] rounded-[2.333cqw] border border-inverse-line bg-glass-inverse px-[2cqw] py-[1.667cqw] shadow-hero-card [backdrop-filter:var(--glass-card)]",
+            // Verre « Carte sur fond sombre » (§12 bis), avec l'ombre portée des cartes du hero
+            "hero-card absolute flex items-center gap-[1.667cqw] rounded-[2.333cqw] border border-glass-dark-border bg-glass-dark px-[2cqw] py-[1.667cqw] shadow-hero-card [backdrop-filter:var(--glass-dark)]",
             box,
             float,
           )}

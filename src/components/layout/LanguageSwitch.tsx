@@ -42,7 +42,14 @@ export function LanguageSwitch({
 
   return (
     <nav aria-label={t("language")} className={className}>
-      <ul className={cn("flex items-center", variant === "compact" ? "gap-4" : "gap-8")}>
+      <ul
+        className={cn(
+          "flex items-center",
+          variant === "compact" ? "gap-4" : "gap-8",
+          // Menu mobile : pastille de verre « Carte sur fond sombre » (§12 bis)
+          variant === "full" && tone === "dark" && "w-fit rounded-full glass-dark p-4",
+        )}
+      >
         {routing.locales.map((l) => {
           const current = l === locale;
           const label = variant === "compact" ? LABELS[l].short : LABELS[l].long;

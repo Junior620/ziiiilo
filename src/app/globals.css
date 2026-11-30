@@ -176,6 +176,38 @@
 }
 
 /* --- Conteneur (§5) --- */
+/*
+ * Verre liquide (§12 bis, v3.3) : surfaces qui flottent au-dessus d'un fond coloré ou chargé.
+ * Jamais sur les formulaires, pages légales, tableaux, cartes sur fond blanc ni boutons d'action.
+ * Secours en fond plein sans backdrop-filter ou avec « transparence réduite » (voir plus bas).
+ */
+@utility glass-bar {
+  background-color: var(--color-glass-bar);
+  border: 1px solid var(--color-glass-bar-border);
+  box-shadow: var(--shadow-glass-bar);
+  backdrop-filter: var(--glass-bar-backdrop, var(--glass-bar));
+}
+@utility glass-panel {
+  /* Bandeau 84 % ; les modales passent à 90 % avec glass-panel-strong */
+  background-color: var(--glass-panel-fill, var(--color-glass-panel));
+  border: 1px solid var(--color-glass-panel-border);
+  box-shadow: var(--shadow-glass-panel);
+  backdrop-filter: var(--glass-panel);
+}
+@utility glass-panel-strong {
+  --glass-panel-fill: var(--color-glass-panel-strong);
+}
+/* Étiquette posée sur une capture : bleu nuit 55 % sous le verre sombre (v3.4) */
+@utility glass-label {
+  --glass-dark-fill: var(--color-glass-label);
+}
+@utility glass-dark {
+  background-color: var(--glass-dark-fill, var(--color-glass-dark));
+  border: 1px solid var(--color-glass-dark-border);
+  box-shadow: var(--shadow-glass-dark);
+  backdrop-filter: var(--glass-dark);
+}
+
 @utility container {
   width: 100%;
   max-width: var(--container-max);
@@ -264,14 +296,6 @@
   }
   to {
     box-shadow: 0 0 0 6px color-mix(in srgb, currentColor 0%, transparent);
-  }
-}
-@keyframes pulse-fab {
-  from {
-    box-shadow: 0 0 0 0 rgb(14 116 176 / 0.45);
-  }
-  to {
-    box-shadow: 0 0 0 16px rgb(14 116 176 / 0);
   }
 }
 @keyframes marquee {
@@ -423,9 +447,6 @@
 .scroll-cue-dot {
   animation: scroll-cue 1.6s ease-in-out infinite;
 }
-.call-fab-pulse {
-  animation: pulse-fab 1.2s ease-out 5s 3;
-}
 /* Boucles mises en pause hors écran (data-paused posé par useInViewLoop) */
 [data-paused="true"],
 [data-paused="true"] * {
@@ -455,7 +476,6 @@
   .hero-card,
   .tech-track,
   .cta-halo,
-  .call-fab-pulse,
   .field-shake {
     animation: none !important;
   }
@@ -697,5 +717,34 @@ html.splash-active :is(.hero-in, .hero-grid-in) {
   .code-404-cursor {
     animation: none;
     opacity: 1;
+  }
+}
+
+/* Verre liquide : fond plein si le flou n'est pas géré ou si la transparence est réduite (§12 bis) */
+@supports not (backdrop-filter: blur(1px)) {
+  .glass-bar,
+  .glass-panel {
+    background-color: var(--color-surface-default);
+  }
+  .glass-dark {
+    background-color: var(--color-glass-fallback-dark);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass-bar,
+  .glass-panel {
+    background-color: var(--color-surface-default);
+    backdrop-filter: none;
+  }
+  .glass-dark {
+    background-color: var(--color-glass-fallback-dark);
+    backdrop-filter: none;
+  }
+}
+
+/* Barre d'action mobile (v3.4) : 88 px sous le pied de page pour qu'elle ne le masque pas */
+@media (max-width: 1199.98px) {
+  body:has([data-action-bar]) footer {
+    padding-bottom: calc(var(--size-88) + env(safe-area-inset-bottom));
   }
 }

@@ -236,7 +236,7 @@ export function Dialog({
         aria-modal="true"
         aria-labelledby={labelledBy}
         className={cn(
-          "relative max-h-[calc(100dvh-var(--space-32))] w-full overflow-y-auto rounded-2xl bg-surface-default p-24 shadow-lg tablet:p-40",
+          "relative max-h-[calc(100dvh-var(--space-32))] w-full overflow-y-auto rounded-2xl glass-panel p-24 glass-panel-strong tablet:p-40",
           widthClass,
           className,
         )}

@@ -122,9 +122,16 @@
   /* Section sombre « Nos réalisations » (12:305) et vignette de la carte mobile du hero (7:292) */
   --gradient-dark-section: linear-gradient(180deg, #020a24 0%, #06123f 100%);
   --gradient-hero-app: linear-gradient(145deg, #1996ce 0%, #641b62 100%);
+  /* Carte « IA & Automatisation » du méga-menu Services (588:10807) */
+  --gradient-mega-ia: linear-gradient(128deg, #06123f 0%, #0a1d66 71%);
   /* Verre des cartes du visuel hero (7:253) et des puces (7:303) */
   --glass-card: blur(12px);
   --glass-chip: blur(8px);
+  /* Verre liquide (§12 bis, v3.3) : la réfraction Figma n'existe pas sur le web, on la rend
+     par un flou saturé. Barre flottante (14), panneau clair (22), carte sur fond sombre (10). */
+  --glass-bar: blur(14px) saturate(160%);
+  --glass-panel: blur(22px) saturate(150%);
+  --glass-dark: blur(10px) saturate(170%);
   /* §8 n° 02 (barre de lecture) et n° 13 (lien animé) */
   --gradient-reading: linear-gradient(90deg, var(--primitive-cyan-400), var(--primitive-blue-500));
   --gradient-link: linear-gradient(90deg, #f7ad21, #94a538, #1996ce, #641b62);
@@ -136,6 +143,8 @@
 
   /* Mise en page (§5) */
   --header-height: 88px;
+  /* En-tête compacté après 80 px de défilement (§8 n° 01) : 8 + 56 + 8 (mobile), 12 + 64 + 8 (desktop) */
+  --header-height-compact: 72px;
   --container-max: 1200px;
   --container-gutter: var(--space-20);
 }
@@ -199,7 +208,7 @@
   --color-glass-nav: rgb(255 255 255 / 0.86);
   --color-glass-nav-compact: rgb(2 10 36 / 0.72);
   --color-glass-inverse: rgb(255 255 255 / 0.08);
-  --color-glass-inverse-border: rgb(255 255 255 / 0.14);
+  --color-glass-inverse-border: rgb(255 255 255 / 0.25);
   /* Sur fond sombre (Figma 4:542, 4:565, 5:188) : survol 12 %, bordures 18–20 %, contour de bouton 35 % */
   --color-inverse-hover: rgb(255 255 255 / 0.12);
   --color-inverse-line: rgb(255 255 255 / 0.18);
@@ -209,9 +218,24 @@
   --color-glass-nav-border: rgb(255 255 255 / 0.9);
   --color-overlay: rgb(2 10 36 / 0.6);
   /* Cartes sur fond sombre : réalisations vedettes (101:2087), puces du hero (7:303), teintes cyan */
+  /* v3.3 : contour des cartes en verre sur fond sombre porté à 22 % (Figma 22–28 %) */
   --color-glass-card: rgb(255 255 255 / 0.04);
-  --color-glass-card-border: rgb(255 255 255 / 0.1);
+  --color-glass-card-border: rgb(255 255 255 / 0.22);
   --color-glass-navy: rgb(6 18 63 / 0.72);
+  /* Verre liquide (§12 bis) : barre flottante, panneau clair (bandeau 84 %, modales 90 %),
+     carte sur fond sombre, étiquette posée sur une capture (bleu nuit 55 %) */
+  --color-glass-bar: rgb(255 255 255 / 0.8);
+  --color-glass-bar-border: rgb(255 255 255 / 0.75);
+  --color-glass-panel: rgb(255 255 255 / 0.84);
+  --color-glass-panel-strong: rgb(255 255 255 / 0.9);
+  --color-glass-panel-border: rgb(255 255 255 / 0.8);
+  --color-glass-dark: rgb(255 255 255 / 0.08);
+  --color-glass-dark-border: rgb(255 255 255 / 0.25);
+  --color-glass-label: rgb(6 18 63 / 0.55);
+  /* Bouton « Appeler » de la barre d'action mobile (586:81666) : bleu nuit 6 % */
+  --color-glass-bar-button: rgb(2 10 36 / 0.06);
+  /* Secours sans flou (navigateur ancien, transparence réduite) */
+  --color-glass-fallback-dark: var(--primitive-navy-800);
   --color-accent-cyan-tint: rgb(46 188 228 / 0.16);
   --color-accent-cyan-wash: rgb(46 188 228 / 0.14);
   /* Carte « code » du visuel hero (7:281) : coloration syntaxique et pastilles de fenêtre */
@@ -240,6 +264,10 @@
   --shadow-md: 0 2px 4px rgb(11 22 48 / 0.04), 0 16px 40px -12px rgb(11 22 48 / 0.16);
   --shadow-lg: 0 4px 8px rgb(6 18 63 / 0.04), 0 32px 72px -20px rgb(6 18 63 / 0.28);
   --shadow-nav: 0 10px 30px -10px rgb(6 18 63 / 0.1);
+  /* Verre liquide (§12 bis) : ombres et reflet du bord haut */
+  --shadow-glass-bar: 0 8px 24px rgb(2 10 36 / 0.1), inset 0 1px 0 rgb(255 255 255 / 0.9);
+  --shadow-glass-panel: 0 4px 12px rgb(2 10 36 / 0.06), 0 24px 48px rgb(2 10 36 / 0.14);
+  --shadow-glass-dark: inset 0 1px 0 rgb(255 255 255 / 0.25);
   --shadow-halo-cyan: var(--halo-cyan);
   --shadow-focus: var(--focus-ring);
   /* Section CTA (6:265), bouton clair sur CTA, carte service au survol (6:283) */
@@ -268,6 +296,7 @@
 @media (min-width: 1200px) {
   :root {
     --header-height: 104px;
+    --header-height-compact: 84px;
     --container-gutter: var(--space-0);
   }
 }

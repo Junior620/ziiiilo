@@ -3,7 +3,7 @@
 import { ChevronRight, Mail, Menu, Phone, Sparkles, X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, type FocusEvent } from "react";
 import { Logo } from "@/components/brand/Logo";
 import { Button } from "@/components/ui/Button";
 import { site } from "@/config/site";
@@ -11,10 +11,12 @@ import { MAIN_NAV, activeSection } from "@/config/navigation";
 import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
 import { LanguageSwitch } from "./LanguageSwitch";
+import { MEGA_MENU_ID, MegaMenu } from "./MegaMenu";
 
 /**
  * Header flottant : Figma Header/Desktop 5:69, Header/Mobile 5:121, Menu mobile 5:122.
- * Verre clair ; au-delà de 80 px de défilement il se compacte en verre bleu nuit (§8 n° 01).
+ * Verre « Barre flottante » (§12 bis) ; au-delà de 80 px de défilement il se compacte en verre
+ * bleu nuit (§8 n° 01). Méga-menu Services en desktop (588:10736, §12 bis v3.4).
  * Le lien de la rubrique courante porte `aria-current="page"`.
  */
 export function SiteHeader() {
@@ -40,6 +42,7 @@ export function SiteHeader() {
   }
 
   const dark = compact && !open;
+  const mega = useMegaMenu(pathname);
 
   return (
     <header className="pointer-events-none fixed inset-x-0 top-0 z-40">
@@ -53,13 +56,17 @@ export function SiteHeader() {
       >
         <div
           className={cn(
-            "relative flex w-full items-center justify-between border shadow-nav [backdrop-filter:var(--glass-nav)]",
+            "relative flex w-full items-center justify-between",
             "rounded-xl pr-8 pl-12 desktop:rounded-full desktop:pr-10 desktop:pl-16",
             "ease-out transition-[height,background-color,border-color] duration-250",
             compact ? "h-56 desktop:h-64" : "h-64 desktop:h-72",
+            // Verre « Barre flottante » (§12 bis) ; compacté : verre bleu nuit (§8 n° 01).
+            // Le flou est porté par un pseudo-élément, pas par la capsule : un backdrop-filter sur la
+            // capsule limiterait celui du méga-menu (enfant) à l'intérieur de l'en-tête.
+            "[--glass-bar-backdrop:none] before:pointer-events-none before:absolute before:inset-0 before:-z-10 before:rounded-[inherit]",
             dark
-              ? "border-glass-inverse-border bg-glass-nav-compact"
-              : "border-glass-nav-border bg-glass-nav",
+              ? "border border-glass-inverse-border bg-glass-nav-compact shadow-nav before:[backdrop-filter:var(--glass-nav)]"
+              : "glass-bar before:[backdrop-filter:var(--glass-bar)]",
           )}
         >
           <Link href="/" aria-label={a11y("home")} className="flex shrink-0 rounded-md">
@@ -90,11 +97,15 @@ export function SiteHeader() {
             <ul className="flex items-center gap-4">
               {MAIN_NAV.map((item) => {
                 const isActive = active === item.key;
+                const isServices = item.key === "services";
                 return (
-                  <li key={item.key}>
+                  <li key={item.key} {...(isServices ? mega.itemProps : {})}>
                     <Link
+                      ref={isServices ? mega.trigger : undefined}
                       href={item.href}
                       aria-current={isActive ? "page" : undefined}
+                      aria-expanded={isServices ? mega.open : undefined}
+                      aria-controls={isServices && mega.open ? MEGA_MENU_ID : undefined}
                       className={cn(
                         "group/nav relative flex h-40 items-center rounded-full px-16 font-medium transition-colors duration-200 text-body-s",
                         dark
@@ -116,6 +127,7 @@ export function SiteHeader() {
                         )}
                       />
                     </Link>
+                    {isServices && <MegaMenu open={mega.open} onNavigate={mega.close} />}
                   </li>
                 );
               })}
@@ -287,4 +299,76 @@ function MobileMenu({
       )}
     </AnimatePresence>
   );
+}
+
+/**
+ * Ouverture du méga-menu Services (§12 bis v3.4) : survol ou focus clavier du lien « Services »
+ * (le clic garde la navigation vers la page Services) ; fermeture à Échap (focus rendu au lien),
+ * au clic extérieur, à la perte du focus, au changement de page, ou 200 ms après la sortie du survol.
+ */
+function useMegaMenu(pathname: string) {
+  const [open, setOpen] = useState(false);
+  const item = useRef<HTMLLIElement>(null);
+  const trigger = useRef<HTMLAnchorElement>(null);
+  const timer = useRef<number | undefined>(undefined);
+  // Focus rendu au lien après Échap : il ne doit pas rouvrir le menu.
+  const quiet = useRef(false);
+
+  const cancel = () => window.clearTimeout(timer.current);
+  const show = () => {
+    cancel();
+    setOpen(true);
+  };
+  const close = useCallback(() => {
+    window.clearTimeout(timer.current);
+    setOpen(false);
+  }, []);
+
+  const [prevPath, setPrevPath] = useState(pathname);
+  if (prevPath !== pathname) {
+    setPrevPath(pathname);
+    setOpen(false);
+  }
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      close();
+      quiet.current = true;
+      trigger.current?.focus();
+      quiet.current = false;
+    };
+    const onPointer = (e: PointerEvent) => {
+      if (!item.current?.contains(e.target as Node)) close();
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onPointer);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onPointer);
+    };
+  }, [open, close]);
+
+  useEffect(() => () => window.clearTimeout(timer.current), []);
+
+  return {
+    open,
+    close,
+    trigger,
+    itemProps: {
+      ref: item,
+      onMouseEnter: show,
+      onMouseLeave: () => {
+        cancel();
+        timer.current = window.setTimeout(() => setOpen(false), 200);
+      },
+      onFocus: () => {
+        if (!quiet.current) show();
+      },
+      onBlur: (e: FocusEvent<HTMLLIElement>) => {
+        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) close();
+      },
+    },
+  };
 }

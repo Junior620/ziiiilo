@@ -1,11 +1,11 @@
 "use client";
 
-import { ArrowUp, Phone } from "lucide-react";
+import { ArrowRight, ArrowUp, Phone } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import { site } from "@/config/site";
-import { usePathname } from "@/i18n/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
 
 /* --- 02 · Barre de lecture : 3 px, dégradé cyan → bleu, sans transition (rAF) --- */
@@ -39,50 +39,36 @@ export function ReadingProgress() {
   );
 }
 
-/** Suit la sortie de l'écran du premier `#hero` et l'arrivée du pied de page. */
+/** Vrai au-delà d'un écran de défilement (bouton « haut de page »). */
 function useScrollState() {
-  const [past, setPast] = useState({ screen: false, hero: false, footer: false });
-  const pathname = usePathname();
+  const [screen, setScreen] = useState(false);
   useEffect(() => {
-    const hero = document.querySelector("[data-hero]");
-    const footer = document.querySelector("footer");
-    let heroOut = !hero;
-    let footerIn = false;
-    const sync = () =>
-      setPast({ screen: window.scrollY > window.innerHeight, hero: heroOut, footer: footerIn });
-    const io = new IntersectionObserver((entries) => {
-      for (const e of entries) {
-        if (e.target === hero) heroOut = !e.isIntersecting;
-        if (e.target === footer) footerIn = e.isIntersecting;
-      }
-      sync();
-    });
-    if (hero) io.observe(hero);
-    if (footer) io.observe(footer);
+    const sync = () => setScreen(window.scrollY > window.innerHeight);
     window.addEventListener("scroll", sync, { passive: true });
     sync();
-    return () => {
-      io.disconnect();
-      window.removeEventListener("scroll", sync);
-    };
-  }, [pathname]);
-  return past;
+    return () => window.removeEventListener("scroll", sync);
+  }, []);
+  return { screen };
 }
 
-/** Pages où le bouton d'appel flottant apparaît (§8 n° 11). */
-const CALL_PAGES = ["/", "/services", "/realisations", "/contact"];
+/**
+ * Pages où la barre d'action mobile apparaît (v3.4, 586:81665) : elle remplace le bouton d'appel
+ * flottant (§8 n° 11 et n° 17) sur Accueil, Services, Réalisations, Contact et l'offre IA.
+ */
+const ACTION_PAGES = ["/", "/services", "/realisations", "/contact", "/services/ia-automatisation"];
 
-/* --- 03 · Haut de page + 11 · Bouton d'appel flottant (mobile et tablette) --- */
+/* --- 03 · Haut de page + barre d'action mobile (mobile et tablette) --- */
 export function FloatingActions() {
   const t = useTranslations("a11y");
+  const nav = useTranslations("nav");
   const reduce = useReducedMotion();
   const pathname = usePathname();
-  const { screen, hero, footer } = useScrollState();
+  const { screen } = useScrollState();
   const ring = useRef<SVGCircleElement>(null);
-  const showCall = CALL_PAGES.includes(pathname) && hero && !footer;
   const [keyboard, setKeyboard] = useState(false);
+  const showBar = ACTION_PAGES.includes(pathname) && !keyboard;
 
-  // Masquer le bouton d'appel quand le clavier virtuel est ouvert
+  // Masquer la barre quand le clavier virtuel est ouvert
   useEffect(() => {
     const vv = window.visualViewport;
     if (!vv) return;
@@ -108,51 +94,95 @@ export function FloatingActions() {
     ? { initial: { opacity: 0 }, animate: { opacity: 1 }, exit: { opacity: 0 } }
     : { initial: { opacity: 0, y: 16 }, animate: { opacity: 1, y: 0 }, exit: { opacity: 0, y: 16 } };
 
+  // Sur Contact, « Démarrer un projet » fait défiler jusqu'au formulaire.
+  const onContact = pathname === "/contact";
+  const action =
+    "flex h-full items-center justify-center gap-8 rounded-lg px-16 whitespace-nowrap text-label-l";
+
   return (
-    <div className="pointer-events-none fixed right-16 bottom-[calc(var(--space-16)+env(safe-area-inset-bottom))] z-30 flex flex-col items-end gap-12">
-      <AnimatePresence>
-        {screen && (
-          <motion.button
-            key="top"
-            type="button"
-            {...anim}
-            transition={{ duration: 0.2, ease: "easeOut" }}
-            onClick={() => window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" })}
-            aria-label={t("backToTop")}
-            className="pointer-events-auto relative flex size-48 items-center justify-center rounded-full bg-surface-default text-text-primary shadow-md"
-          >
-            <svg aria-hidden viewBox="0 0 48 48" className="absolute inset-0 -rotate-90">
-              <circle cx="24" cy="24" r="22" fill="none" strokeWidth="2" className="stroke-border-default" />
-              <circle
-                ref={ring}
-                cx="24"
-                cy="24"
-                r="22"
-                fill="none"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeDasharray={2 * Math.PI * 22}
-                className="stroke-primary-brand"
-              />
-            </svg>
-            <ArrowUp size={20} strokeWidth={1.75} />
-          </motion.button>
+    <>
+      <div
+        className={cn(
+          "pointer-events-none fixed right-16 z-30 flex flex-col items-end gap-12",
+          // Au-dessus de la barre d'action (16 + 64 + 12 px) quand elle est affichée
+          showBar
+            ? "bottom-[calc(var(--space-16)+var(--space-64)+var(--space-12)+env(safe-area-inset-bottom))] desktop:bottom-[calc(var(--space-16)+env(safe-area-inset-bottom))]"
+            : "bottom-[calc(var(--space-16)+env(safe-area-inset-bottom))]",
         )}
-        {showCall && !keyboard && (
-          <motion.a
-            key="call"
-            href={site.contact.phoneHref}
+      >
+        <AnimatePresence>
+          {screen && (
+            <motion.button
+              key="top"
+              type="button"
+              {...anim}
+              transition={{ duration: 0.2, ease: "easeOut" }}
+              onClick={() => window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" })}
+              aria-label={t("backToTop")}
+              // Verre « Barre flottante » (§12 bis)
+              className="pointer-events-auto relative flex size-48 items-center justify-center rounded-full glass-bar text-text-primary"
+            >
+              <svg aria-hidden viewBox="0 0 48 48" className="absolute inset-0 -rotate-90">
+                <circle
+                  cx="24"
+                  cy="24"
+                  r="22"
+                  fill="none"
+                  strokeWidth="2"
+                  className="stroke-border-default"
+                />
+                <circle
+                  ref={ring}
+                  cx="24"
+                  cy="24"
+                  r="22"
+                  fill="none"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeDasharray={2 * Math.PI * 22}
+                  className="stroke-primary-brand"
+                />
+              </svg>
+              <ArrowUp size={20} strokeWidth={1.75} />
+            </motion.button>
+          )}
+        </AnimatePresence>
+      </div>
+
+      {/* Barre d'action mobile en verre « Barre flottante » (v3.4) ; le pied de page reçoit
+          88 px de marge basse pour ne pas être masqué (globals.css, [data-action-bar]). */}
+      <AnimatePresence>
+        {showBar && (
+          <motion.nav
+            key="action-bar"
+            data-action-bar
+            aria-label={t("actionBar")}
             {...anim}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            aria-label={`${t("call")} : ${site.contact.phone}`}
-            className={cn(
-              "call-fab-pulse pointer-events-auto flex size-56 items-center justify-center rounded-full bg-primary-default text-text-inverse shadow-lg desktop:hidden",
-            )}
+            className="fixed inset-x-12 bottom-[calc(var(--space-16)+env(safe-area-inset-bottom))] z-30 mx-auto flex h-64 max-w-[30rem] gap-8 rounded-xl glass-bar p-8 desktop:hidden"
           >
-            <Phone aria-hidden size={24} strokeWidth={1.75} />
-          </motion.a>
+            <a
+              href={site.contact.phoneHref}
+              aria-label={`${t("call")} : ${site.contact.phone}`}
+              className={cn(action, "bg-glass-bar-button text-text-primary")}
+            >
+              <Phone aria-hidden size={18} strokeWidth={1.75} />
+              {nav("call")}
+            </a>
+            {onContact ? (
+              <a href="#formulaire" className={cn(action, "flex-1 bg-accent-orange text-text-primary")}>
+                {nav("startProject")}
+                <ArrowRight aria-hidden size={18} strokeWidth={1.75} />
+              </a>
+            ) : (
+              <Link href="/contact" className={cn(action, "flex-1 bg-accent-orange text-text-primary")}>
+                {nav("startProject")}
+                <ArrowRight aria-hidden size={18} strokeWidth={1.75} />
+              </Link>
+            )}
+          </motion.nav>
         )}
       </AnimatePresence>
-    </div>
+    </>
   );
 }

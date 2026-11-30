@@ -14,7 +14,7 @@ const tones: Record<BadgeTone, string> = {
   neutral: "bg-background-muted text-text-secondary",
   /** Statuts DocCloud « Disponible pour restitution » (83:739). */
   teal: "bg-accent-teal-soft text-accent-teal-strong",
-  dark: "border border-inverse-line bg-secondary-dark text-text-accent-on-dark",
+  dark: "glass-dark text-text-accent-on-dark",
 };
 
 export function StatusBadge({

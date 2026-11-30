@@ -208,10 +208,11 @@ export default async function ContactPage() {
 
         {/* Formulaire : carte en desktop, pleine largeur sur fond blanc en mobile et tablette */}
         <Reveal
+          id="formulaire"
           trigger="mount"
           delay={400}
           distance={24}
-          className="-mx-(--container-gutter) bg-surface-default px-(--container-gutter) pt-32 pb-64 tablet:pb-80 desktop:mx-0 desktop:min-w-0 desktop:flex-1 desktop:rounded-2xl desktop:border desktop:border-border-default desktop:p-40 desktop:shadow-md"
+          className="-mx-(--container-gutter) scroll-mt-header bg-surface-default px-(--container-gutter) pt-32 pb-64 tablet:pb-80 desktop:mx-0 desktop:min-w-0 desktop:flex-1 desktop:rounded-2xl desktop:border desktop:border-border-default desktop:p-40 desktop:shadow-md"
         >
           <ContactForm />
         </Reveal>

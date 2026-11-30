@@ -97,6 +97,7 @@
     "legalNav": "Informations légales",
     "breadcrumb": "Fil d’Ariane",
     "backToTop": "Revenir en haut de la page",
+    "actionBar": "Actions rapides",
     "call": "Appeler ZIIIILO",
     "close": "Fermer",
     "home": "ZIIIILO, accueil",
@@ -113,6 +114,52 @@
     "contact": "Contact",
     "faq": "FAQ",
     "startProject": "Démarrer un projet",
+    "mega": {
+      "label": "Services",
+      "items": {
+        "sites-web": {
+          "title": "Sites web",
+          "text": "Vitrines, catalogues et espaces clients."
+        },
+        "applications-mobiles": {
+          "title": "Applications mobiles",
+          "text": "Android et iOS, y compris hors connexion."
+        },
+        "logiciels-sur-mesure": {
+          "title": "Logiciels sur mesure",
+          "text": "Gestion, suivi et tableaux de bord métier."
+        },
+        "transformation-digitale": {
+          "title": "Transformation digitale",
+          "text": "Numériser vos processus, étape par étape."
+        },
+        "ui-ux-design": {
+          "title": "UI/UX Design",
+          "text": "Des parcours simples et des interfaces claires."
+        },
+        "automatisation-integration": {
+          "title": "Automatisation",
+          "text": "Connecter vos outils, éviter les ressaisies."
+        },
+        "conseil-architecture": {
+          "title": "Conseil & architecture",
+          "text": "Choisir les bonnes technologies."
+        },
+        "maintenance-evolution": {
+          "title": "Maintenance & évolution",
+          "text": "Des outils à jour, sécurisés et suivis."
+        }
+      },
+      "ia": {
+        "badge": "Nouveau",
+        "title": "IA & Automatisation",
+        "text": "Assistants, documents et workflows intelligents, avec validation humaine sur les étapes sensibles.",
+        "cta": "Découvrir l’offre"
+      },
+      "footer": "Un projet qui ne rentre dans aucune case ? Parlons-en.",
+      "all": "Voir tous les services"
+    },
+    "call": "Appeler",
     "languages": {
       "fr": "Français",
       "en": "English"
@@ -1568,6 +1615,11 @@
       "description": "L’IA peut intervenir dans de nombreux processus, dès lors qu’un cas d’usage pertinent, techniquement réalisable et économiquement justifié est identifié.",
       "descriptionShort": "L’IA peut intervenir dans de nombreux processus, dès qu’un cas d’usage pertinent, réalisable et économiquement justifié est identifié.",
       "scrollHint": "Faites défiler les 8 solutions",
+      "carousel": {
+        "previous": "Solution précédente",
+        "next": "Solution suivante",
+        "position": "Solution {current} sur {total}"
+      },
       "examples": "Exemples",
       "cta": "Discuter de cette solution",
       "items": {

@@ -23,6 +23,7 @@ import {
 } from "@/data/ia";
 import { getRealisation } from "@/data/realisations";
 import { Link } from "@/i18n/navigation";
+import { CarouselControls } from "@/components/ui/CarouselControls";
 import { cn } from "@/lib/cn";
 import {
   PRINCIPLE_ICONS,
@@ -264,7 +265,10 @@ export async function IaSolutions() {
         />
         <div className="flex flex-col gap-16">
           {/* Mobile et tablette : carrousel aimanté de cartes de 320 px ; desktop : grille 4 × 2 */}
-          <ul className="scrollbar-none flex snap-x snap-mandatory gap-16 overflow-x-auto max-desktop:-mx-(--container-gutter) max-desktop:scroll-px-(--container-gutter) max-desktop:px-(--container-gutter) desktop:grid desktop:grid-cols-4 desktop:gap-20">
+          <ul
+            id="ia-solutions-liste"
+            className="relative scrollbar-none flex snap-x snap-mandatory gap-16 overflow-x-auto max-desktop:-mx-(--container-gutter) max-desktop:scroll-px-(--container-gutter) max-desktop:px-(--container-gutter) desktop:grid desktop:grid-cols-4 desktop:gap-20"
+          >
             {IA_SOLUTIONS.map(({ id, need, image }, i) => {
               const Icon = SOLUTION_ICONS[id];
               const highlight = id === "integration";
@@ -322,6 +326,13 @@ export async function IaSolutions() {
               );
             })}
           </ul>
+          {/* Contrôles en verre du carrousel (v3.4, 586:80901), mobile et tablette */}
+          <CarouselControls
+            targetId="ia-solutions-liste"
+            count={IA_SOLUTIONS.length}
+            labels={t.raw("carousel") as { previous: string; next: string; position: string }}
+            className="desktop:hidden"
+          />
           <p
             aria-hidden
             className="flex items-center justify-center gap-8 text-text-inverse-muted text-body-s desktop:hidden"
