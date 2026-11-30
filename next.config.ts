@@ -83,6 +83,10 @@ const nextConfig: NextConfig = {
   experimental: {
     // 404 des adresses hors [locale] (ex. fichiers inexistants).
     globalNotFound: true,
+    // Cache Turbopack du build désactivé (30/11/2026) : Vercel le restaure d'un déploiement à
+    // l'autre et la feuille compilée par @tailwindcss/turbopack restait celle d'un ancien
+    // globals.css (effet « liquid glass » absent en production, règles supprimées encore servies).
+    turbopackFileSystemCacheForBuild: false,
   },
   turbopack: {
     rules: {
