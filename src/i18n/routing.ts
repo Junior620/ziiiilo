@@ -9,7 +9,8 @@ export const routing = defineRouting({
   locales: ["fr", "en"],
   defaultLocale: "fr",
   localePrefix: "as-needed",
-  // Français à la racine pour tout le monde : pas de redirection selon le navigateur.
+  // Détection de next-intl coupée : elle enverrait vers des pages anglaises absentes. Le choix
+  // automatique de la langue est fait dans src/proxy.ts, seulement vers les pages traduites.
   localeDetection: false,
   // Pas d'en-tête Link hreflang : l'anglais ne couvre qu'une partie des pages, les alternances
   // sont donc émises page par page dans le HTML et le sitemap (src/i18n/pages.ts).

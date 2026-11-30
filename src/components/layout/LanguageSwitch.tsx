@@ -6,6 +6,7 @@ import { useParams } from "next/navigation";
 import { site } from "@/config/site";
 import { getPathname, usePathname } from "@/i18n/navigation";
 import { isPublishedIn } from "@/i18n/pages";
+import { rememberLocale } from "@/i18n/preference";
 import { routing, type Locale, type Pathname } from "@/i18n/routing";
 import { cn } from "@/lib/cn";
 
@@ -17,6 +18,7 @@ const LABELS: Record<Locale, { short: string; long: string }> = {
 /**
  * Sélecteur FR / EN (§10) : chaque langue est un vrai lien vers la même page dans l'autre langue.
  * Absent quand la page n'existe que dans une langue (pages légales, études non traduites, 404).
+ * Le clic mémorise la langue choisie (cookie `ziiiilo-langue`, voir `src/i18n/preference.ts`).
  * Adresses calculées par `getPathname` : le français reste sans préfixe (le `Link` de next-intl
  * écrirait `/fr/…` pour changer de langue, soit une redirection au lieu de l'URL canonique).
  */
@@ -51,6 +53,8 @@ export function LanguageSwitch({
                 href={getPathname({ href: href as Parameters<typeof getPathname>[0]["href"], locale: l })}
                 lang={l}
                 hrefLang={l}
+                // Choix explicite : il prime ensuite sur la langue du navigateur (src/proxy.ts).
+                onClick={() => rememberLocale(l)}
                 aria-current={current ? "true" : undefined}
                 aria-label={variant === "compact" ? LABELS[l].long : undefined}
                 className={cn(

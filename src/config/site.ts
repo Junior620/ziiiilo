@@ -51,6 +51,8 @@ export const site = {
     retention: "",
     /** Activé le 30/11/2026, chargé seulement avec l'accord du visiteur (ConsentedAnalytics). */
     analyticsTool: "Vercel Web Analytics (Vercel Inc., États-Unis), sans cookie",
+    /** Cookie de langue posé au clic sur le sélecteur FR / EN (src/i18n/preference.ts). */
+    localeCookie: "ziiiilo-langue : langue choisie avec le sélecteur FR / EN, conservée 12 mois",
     governingLaw: "",
     updatedAt: "",
   },

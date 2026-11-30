@@ -26,6 +26,7 @@ const resolvers: Record<string, () => LegalValue> = {
   retention: () => value(site.legal.retention),
   emailService: () => value(site.legal.emailService),
   analyticsTool: () => value(site.legal.analyticsTool),
+  cookieLocale: () => value(site.legal.localeCookie),
   updatedAt: () => value(site.legal.updatedAt),
 };
 

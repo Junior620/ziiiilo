@@ -47,16 +47,24 @@ export function localesOf(href: PageHref, published: readonly Locale[]): Locale[
   return published.filter((l) => isPublishedIn(href, l));
 }
 
-/** Adresses publiques `/en/…` autorisées (pour le proxy, sans barre finale). */
-export function englishPaths(): Set<string> {
-  const out = new Set<string>();
+/**
+ * Pages traduites : adresse française publique (sans préfixe) → adresse anglaise `/en/…`,
+ * sans barre finale. Sert au proxy (pages anglaises autorisées, choix automatique de la langue).
+ */
+export function englishEquivalents(): Map<string, string> {
+  const out = new Map<string, string>();
   const en = (p: Pathname) => {
     const value = routing.pathnames[p];
     return typeof value === "string" ? value : value.en;
   };
-  for (const p of ENGLISH_STATIC) out.add(p === "/" ? "/en" : `/en${en(p)}`);
+  for (const p of ENGLISH_STATIC) out.set(p, p === "/" ? "/en" : `/en${en(p)}`);
   for (const [p, slugs] of Object.entries(englishSlugs()) as [Pathname, ReadonlySet<string>][]) {
-    for (const slug of slugs) out.add(`/en${en(p).replace("[slug]", slug)}`);
+    for (const slug of slugs) out.set(p.replace("[slug]", slug), `/en${en(p).replace("[slug]", slug)}`);
   }
   return out;
+}
+
+/** Adresses publiques `/en/…` autorisées (pour le proxy, sans barre finale). */
+export function englishPaths(): Set<string> {
+  return new Set(englishEquivalents().values());
 }
