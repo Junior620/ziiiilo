@@ -118,7 +118,7 @@ export default async function EtudePage() {
     list: { title: string; items: Item[] };
     note: string;
   };
-  const contenu = t.raw("contenu") as Head & { schemaLabel: string; schema: Item[]; items: Item[] };
+  const contenu = t.raw("contenu") as Head & { schema: Item[]; items: Item[] };
   const xp = t.raw("experience") as Head & { items: Item[]; capture: Cap };
   const archi = t.raw("architecture") as Head & { rows: { title: string; chips: string[] }[]; note: string };
   const qual = t.raw("qualite") as Head & { items: Item[]; note: string };
@@ -293,7 +293,7 @@ export default async function EtudePage() {
       {/* 09 : Gestion de contenu (schéma conceptuel) */}
       <EtudeSection id="contenu" theme="subtle" {...head(contenu)}>
         <div className="flex flex-col gap-48">
-          <SchemaFlow label={contenu.schemaLabel} items={contenu.schema} icons={SCHEMA_ICONS} />
+          <SchemaFlow items={contenu.schema} icons={SCHEMA_ICONS} />
           <PlainFeatures items={contenu.items} icons={CMS_ICONS} />
         </div>
       </EtudeSection>

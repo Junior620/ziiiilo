@@ -441,7 +441,7 @@ Filtres : Ninety One Foot Academy apparaît dans « Solutions métiers », « Ap
 }
 ```
 
-Institut Africain du Médicament (IAM), ajouté en v3.5. Plateforme web institutionnelle bilingue (santé), Version 1 développée et testée. Fiches : Desktop `612:87`, Mobile `612:992` ; carte de grille desktop `614:204`, blocs « à la une » mobile `614:229` et tablette `614:281` ; captures réelles (desktop, 30/11/2026) sur la page Assets, cadre `610:87`. Aucune capture mobile officielle : la vue mobile du héro est masquée jusqu’à réception. Périmètre à respecter : l’Académie présente les formations ; inscriptions avec progression et certificats, Observatoire et dons en ligne = phase ultérieure ; les scores Lighthouse sont des seuils de contrôle, pas des résultats publiés.
+Institut Africain du Médicament (IAM), ajouté en v3.5. Plateforme web institutionnelle bilingue (santé), en ligne (le brief indiquait « Version 1 développée et testée » ; statut « En ligne » validé le 30/11/2026). Fiches : Desktop `612:87`, Mobile `612:992` ; carte de grille desktop `614:204`, blocs « à la une » mobile `614:229` et tablette `614:281` ; captures réelles (desktop, 30/11/2026) sur la page Assets, cadre `610:87`. Aucune capture mobile officielle : la vue mobile du héro est masquée jusqu’à réception. Périmètre à respecter : l’Académie présente les formations ; inscriptions avec progression et certificats, Observatoire et dons en ligne = phase ultérieure ; les scores Lighthouse sont des seuils de contrôle, pas des résultats publiés.
 
 ```ts
 // data/realisations.ts — entrée Institut Africain du Médicament
@@ -452,7 +452,7 @@ Institut Africain du Médicament (IAM), ajouté en v3.5. Plateforme web institut
   categorie: 'Plateforme web institutionnelle',
   secteur: 'Santé',
   categories: ['sites-web'],
-  statut: 'v1-developpee-testee', // libellé : « Version 1 développée et testée »
+  statut: 'en-ligne', // brief : « Version 1 développée et testée » ; « En ligne » validé
   technologies: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS', 'Sanity', 'Vercel'],
   siteUrl: 'https://iam-afrique.org',
   href: '/realisations/institut-africain-du-medicament',
@@ -1910,7 +1910,7 @@ Ce journal est mis à jour à chaque modification du design. Pour Claude Code : 
 | Splash | 2026-11-30 | Splash raccourci de ≈ 13,8 s à ≈ 9 s, puis à ≈ 6 s, puis porté à ≈ 8 s : paliers de 10 % d’environ 0,5 s, pause à 100 % de 0,5 s, ouverture 0,9 s + 1,1 s, fondu 0,6 s ; chargement réel plafonné à 5 s. Globe central qui saute pendant le chargement. | §8 |
 | v3.3 | 2026-11-30 | Effet « liquid glass » : 3 styles d’effet (Barre flottante, Panneau clair, Carte sur fond sombre) appliqués aux en-têtes, bouton « Haut de page », bandeau et modales cookies, modale de confirmation, éléments sur fond sombre (hero, schéma IA, badge, sélecteur de langue du menu mobile). | §12 bis |
 | v3.4 | 2026-11-30 | Verre, deuxième passe : barre de filtres Réalisations collée sous l’en-tête, contrôles du carrousel mobile « Nos solutions IA », barre d’action mobile à la place du bouton flottant « Appeler », méga-menu Services desktop, étiquettes des captures en navy 55 %. | §3, §8, §12 bis |
-| v3.5 | 2026-11-30 | Nouvelle réalisation « Institut Africain du Médicament » : étude desktop et mobile (12 sections, `612:87` / `612:992`), carte de grille après Agora, blocs « à la une » mobile et tablette, 3 captures réelles desktop, lien vers l’offre IA en fin d’étude. Écarts du code : l’état vide de la grille desktop (`17:4225`) est retiré, comme dans Figma (avec 8 cartes, il resterait seul sur une 4e rangée) ; textes de l’aperçu de l’accueil et version anglaise des cartes rédigés d’après l’étude (absents de Figma) ; « Ziiiilo » écrit « ZIIIILO » ; tirets cadratins remplacés par « : ». À confirmer : statut « Version 1 développée et testée » alors que le site est en ligne ; capture mobile à recevoir. | §3, §7, §8 |
+| v3.5 | 2026-11-30 | Nouvelle réalisation « Institut Africain du Médicament » : étude desktop et mobile (12 sections, `612:87` / `612:992`), carte de grille après Agora, blocs « à la une » mobile et tablette, 3 captures réelles desktop, lien vers l’offre IA en fin d’étude. Écarts du code : l’état vide de la grille desktop (`17:4225`) est retiré, comme dans Figma (avec 8 cartes, il resterait seul sur une 4e rangée) ; textes de l’aperçu de l’accueil et version anglaise des cartes rédigés d’après l’étude (absents de Figma) ; « Ziiiilo » écrit « ZIIIILO » ; tirets cadratins remplacés par « : ». Statut passé à « En ligne » à la demande (le brief indiquait « Version 1 développée et testée »). Mention « Schéma conceptuel : ce n’est pas une capture du back-office Sanity » retirée des schémas (IAM, STE-SCPB, Golden Beans). À recevoir : capture mobile. | §3, §7, §8 |
 
 Limites connues : dans le prototype mobile, seul le bouton « Voir le détail » du premier accordéon est relié (Figma ne conserve pas un lien posé sur un calque qui n’existe que dans la variante ouverte) ; l’écran « envoi en cours » n’existe qu’en desktop ; la tablette ne couvre que l’Accueil et le Contact ; les textes des 7 nouvelles pages de détail service restent à valider.
 
@@ -1981,6 +1981,5 @@ Limites v2.6 (CocoaTrack) :
 
 Limites v3.5 (Institut Africain du Médicament) :
 
-- Statut « Version 1 développée et testée » à confirmer (le site est en ligne : « En ligne » si l’Institut l’accepte).
 - Aucune capture mobile officielle : le héro montre l’ordinateur seul, la vue Académie mobile reste à ajouter.
 - Étude publiée en français uniquement ; la carte anglaise du portfolio est une traduction à relire.

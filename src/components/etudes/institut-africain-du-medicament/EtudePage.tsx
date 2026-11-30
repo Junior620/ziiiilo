@@ -80,8 +80,6 @@ export default async function EtudePage() {
   const prio = t.raw("priorites") as Head & { capture: Capture };
   const acad = t.raw("academie") as Head & { capture: Capture };
   const edit = t.raw("editorial") as Head & {
-    schemaLabel: string;
-    schemaLabelShort?: string;
     schema: Item[];
     items: Item[];
   };
@@ -175,12 +173,7 @@ export default async function EtudePage() {
       {/* 06 : Espace éditorial (schéma conceptuel) */}
       <EtudeSection id="editorial" theme="subtle" {...head(edit)}>
         <div className="flex flex-col gap-48">
-          <SchemaFlow
-            label={edit.schemaLabel}
-            labelShort={edit.schemaLabelShort}
-            items={edit.schema}
-            icons={SCHEMA_ICONS}
-          />
+          <SchemaFlow items={edit.schema} icons={SCHEMA_ICONS} />
           <PlainFeatures items={edit.items} icons={EDITORIAL_ICONS} />
         </div>
       </EtudeSection>

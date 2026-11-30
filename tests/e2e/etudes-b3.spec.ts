@@ -136,7 +136,8 @@ test.describe("règles de contenu du §7", () => {
     await expect(main.getByText("Capture mobile à insérer")).toBeVisible();
     await expect(main.getByText(/n’est pas lui-même certifié/)).toBeVisible();
     await expect(main.getByText(/Ce sont des cibles, pas des résultats mesurés/)).toBeVisible();
-    await expect(main.getByText(/ce n’est pas une capture du back-office Sanity/)).toBeVisible();
+    // Les schémas ne portent plus de mention « ce n’est pas une capture » (retirée à la demande).
+    await expect(main.getByText(/pas une capture du back-office/)).toHaveCount(0);
 
     const site = main.getByRole("link", { name: /Visiter le site web/ });
     await expect(site).toHaveAttribute("href", "https://ste-scpb.com");
@@ -176,13 +177,13 @@ test.describe("règles de contenu du §7", () => {
     );
   });
 
-  test("IAM : périmètre de la version 1, seuils de contrôle, captures réelles, lien du site", async ({
+  test("IAM : statut en ligne, périmètre, seuils de contrôle, captures réelles, lien du site", async ({
     page,
   }) => {
     await page.goto("/realisations/institut-africain-du-medicament");
     const main = page.locator("main");
 
-    await expect(main.getByText("Version 1 développée et testée").first()).toBeVisible();
+    await expect(main.getByText("En ligne", { exact: true }).first()).toBeVisible();
     await expect(main.getByText(/relèvent d’une phase ultérieure/).first()).toBeVisible();
     await expect(main.getByText(/seuils de contrôle, pas des résultats/).first()).toBeVisible();
     await expect(main.getByRole("img", { name: /.+/ }).filter({ visible: true }).first()).toBeVisible();

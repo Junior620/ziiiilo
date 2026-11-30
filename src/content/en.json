@@ -426,8 +426,7 @@
       "pilote-en-preparation": "Pilot in preparation",
       "en-production": "In production",
       "livree-modules-en-evolution": "Platform delivered",
-      "solution-metier-interne": "In-house use",
-      "v1-developpee-testee": "Version 1 built and tested"
+      "solution-metier-interne": "In-house use"
     },
     "cta": {
       "decouvrirRealisation": "Discover the project",
@@ -3003,7 +3002,7 @@
               "tone": "neutral"
             },
             {
-              "label": "Version 1 built and tested",
+              "label": "Live",
               "tone": "available"
             }
           ],

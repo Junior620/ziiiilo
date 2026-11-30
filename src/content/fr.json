@@ -437,8 +437,7 @@
       "pilote-en-preparation": "Pilote en préparation",
       "en-production": "En production",
       "livree-modules-en-evolution": "Plateforme livrée",
-      "solution-metier-interne": "Usage interne",
-      "v1-developpee-testee": "Version 1 développée et testée"
+      "solution-metier-interne": "Usage interne"
     },
     "cta": {
       "decouvrirRealisation": "Découvrir la réalisation",
@@ -3262,7 +3261,7 @@
               "tone": "neutral"
             },
             {
-              "label": "Version 1 développée et testée",
+              "label": "En ligne",
               "tone": "available"
             }
           ],
@@ -13624,7 +13623,6 @@
       "eyebrow": "Gestion de contenu",
       "title": "Un site pensé pour évoluer sans dépendance permanente au développeur.",
       "description": "Les contenus sont administrés dans Sanity : l’équipe STE-SCPB peut publier et mettre à jour ses pages sans intervention technique systématique.",
-      "schemaLabel": "Schéma conceptuel : ce n’est pas une capture du back-office Sanity",
       "schema": [
         {
           "title": "Équipe STE-SCPB",
@@ -14106,7 +14104,6 @@
           "textShort": "Mis à jour sans redéploiement de l’application."
         }
       ],
-      "schemaLabel": "Schéma conceptuel : ce n’est pas une capture du back-office Sanity.",
       "items": [
         {
           "title": "Autonomie éditoriale",
@@ -14122,8 +14119,7 @@
           "textShort": "Double opt-in et désinscriptions gérées."
         }
       ],
-      "descriptionShort": "Articles, produits, origines, documents, FAQ et contenus bilingues se gèrent dans Sanity Studio, intégré au domaine (goldenbeans.cm/studio), sans redéploiement.",
-      "schemaLabelShort": "Schéma conceptuel : pas une capture du back-office"
+      "descriptionShort": "Articles, produits, origines, documents, FAQ et contenus bilingues se gèrent dans Sanity Studio, intégré au domaine (goldenbeans.cm/studio), sans redéploiement."
     },
     "automatisation": {
       "eyebrow": "Automatisation et IA",
@@ -15780,11 +15776,7 @@
   "etude-institut-africain-du-medicament": {
     "hero": {
       "crumb": "Institut Africain du Médicament",
-      "badges": [
-        "Plateforme web institutionnelle · Santé",
-        "Version 1 développée et testée",
-        "Bilingue FR / EN"
-      ],
+      "badges": ["Plateforme web institutionnelle · Santé", "En ligne", "Bilingue FR / EN"],
       "title": "Une plateforme institutionnelle bilingue pour l’Institut Africain du Médicament.",
       "lead": "ZIIIILO a conçu une plateforme en français et en anglais pour présenter les priorités de l’Institut, faire connaître les formations de son Académie et orienter les demandes vers ses équipes.",
       "primary": "Visiter le site",
@@ -15868,8 +15860,6 @@
       "title": "L’Institut rédige, traduit, prévisualise et valide ses contenus.",
       "description": "Programmes, publications, événements, alertes, profils, partenaires et formations sont gérés dans Sanity Studio, sans développeur. Chaque contenu passe par une validation éditoriale et peut être prévisualisé avant publication.",
       "descriptionShort": "Programmes, publications, événements, alertes, profils, partenaires et formations sont gérés dans Sanity Studio, sans développeur. Chaque contenu est validé et peut être prévisualisé avant publication.",
-      "schemaLabel": "Schéma conceptuel : ce n’est pas une capture du back-office Sanity.",
-      "schemaLabelShort": "Schéma conceptuel : pas une capture du back-office",
       "schema": [
         {
           "title": "Équipe IAM",
@@ -16000,7 +15990,7 @@
     "resultat": {
       "eyebrow": "Résultat",
       "title": "Une plateforme institutionnelle prête à évoluer avec l’Institut.",
-      "description": "Version 1 développée et testée. Le périmètre livré est décrit par ses fonctionnalités, pas par des résultats mesurés.",
+      "description": "Plateforme en ligne sur iam-afrique.org. Le périmètre livré est décrit par ses fonctionnalités, pas par des résultats mesurés.",
       "items": [
         "Site bilingue français / anglais",
         "Huit priorités présentées",
@@ -16013,7 +16003,7 @@
         "Bandeau cookies par catégorie",
         "Pages légales et avertissement médical"
       ],
-      "line": "Client : Institut Africain du Médicament (IAM) · Réalisation : ZIIIILO SARL · Avancement : Version 1 développée et testée",
+      "line": "Client : Institut Africain du Médicament (IAM) · Réalisation : ZIIIILO SARL · Statut : en ligne",
       "visuals": "Visuels de cette page : captures réelles de iam-afrique.org prises le 30/11/2026.",
       "visualsShort": "Visuels : captures réelles de iam-afrique.org (30/11/2026).",
       "action": "Visiter le site",

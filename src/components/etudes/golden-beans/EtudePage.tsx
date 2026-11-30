@@ -122,8 +122,6 @@ export default async function EtudePage() {
   };
   const cms = t.raw("cms") as Head & {
     schema: Item[];
-    schemaLabel: string;
-    schemaLabelShort?: string;
     items: Item[];
   };
   const auto = t.raw("automatisation") as Head & {
@@ -305,12 +303,7 @@ export default async function EtudePage() {
       {/* 08 : Contenus et CMS (schéma conceptuel) */}
       <EtudeSection id="cms" theme="subtle" {...head(cms)}>
         <div className="flex flex-col gap-48">
-          <SchemaFlow
-            label={cms.schemaLabel}
-            labelShort={cms.schemaLabelShort}
-            items={cms.schema}
-            icons={SCHEMA_ICONS}
-          />
+          <SchemaFlow items={cms.schema} icons={SCHEMA_ICONS} />
           <PlainFeatures items={cms.items} icons={CMS_ICONS} />
         </div>
       </EtudeSection>

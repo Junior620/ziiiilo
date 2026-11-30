@@ -375,45 +375,30 @@ export function StepChain({
 
 /* --- Schéma conceptuel (Sanity) --- */
 
-export function SchemaFlow({
-  label,
-  labelShort,
-  items,
-  icons,
-}: {
-  label: string;
-  labelShort?: string;
-  items: Item[];
-  icons: LucideIcon[];
-}) {
+export function SchemaFlow({ items, icons }: { items: Item[]; icons: LucideIcon[] }) {
   return (
-    <figure className="flex flex-col gap-16">
-      <figcaption className="w-fit rounded-full border border-border-default bg-surface-default px-12 py-4 text-text-secondary text-body-xs">
-        <Short full={label} short={labelShort} />
-      </figcaption>
-      <ol className="flex flex-col items-stretch gap-12 desktop:flex-row desktop:items-center desktop:gap-16">
-        {items.map((item, i) => (
-          <li key={item.title} className="contents">
-            {i > 0 && (
-              <span aria-hidden className="flex justify-center text-text-primary">
-                <ArrowRight size={16} strokeWidth={1.75} className="max-desktop:rotate-90" />
-              </span>
-            )}
-            <Reveal
-              as="div"
-              delay={i * 80}
-              className="flex flex-1 flex-col gap-16 rounded-lg border border-border-default bg-surface-default p-20 tablet:p-24"
-            >
-              <IconTile icon={icons[i]} tone="blue" size="M" />
-              <h3 className="text-text-primary text-h5">{item.title}</h3>
-              <p className="-mt-4 text-text-secondary text-body-s">
-                <Short full={item.text} short={item.textShort} />
-              </p>
-            </Reveal>
-          </li>
-        ))}
-      </ol>
-    </figure>
+    <ol className="flex flex-col items-stretch gap-12 desktop:flex-row desktop:items-center desktop:gap-16">
+      {items.map((item, i) => (
+        <li key={item.title} className="contents">
+          {i > 0 && (
+            <span aria-hidden className="flex justify-center text-text-primary">
+              <ArrowRight size={16} strokeWidth={1.75} className="max-desktop:rotate-90" />
+            </span>
+          )}
+          <Reveal
+            as="div"
+            delay={i * 80}
+            className="flex flex-1 flex-col gap-16 rounded-lg border border-border-default bg-surface-default p-20 tablet:p-24"
+          >
+            <IconTile icon={icons[i]} tone="blue" size="M" />
+            <h3 className="text-text-primary text-h5">{item.title}</h3>
+            <p className="-mt-4 text-text-secondary text-body-s">
+              <Short full={item.text} short={item.textShort} />
+            </p>
+          </Reveal>
+        </li>
+      ))}
+    </ol>
   );
 }
 

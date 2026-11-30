@@ -35,8 +35,7 @@ export type Statut =
   | "pilote-en-preparation"
   | "en-production"
   | "livree-modules-en-evolution"
-  | "solution-metier-interne"
-  | "v1-developpee-testee";
+  | "solution-metier-interne";
 
 /** Statuts « actifs » : pastille qui pulse (§8 n° 16). */
 export const STATUTS_ACTIFS: readonly Statut[] = ["disponible", "en-ligne", "en-production"];
@@ -261,8 +260,8 @@ const REALISATIONS: readonly Realisation[] = [
     figma: { desktop: "297:27498", mobile: "300:22316" },
   },
   {
-    // v3.5 : plateforme institutionnelle bilingue (santé) ; statut du brief, à confirmer
-    // (« Version 1 développée et testée » alors que le site est en ligne).
+    // v3.5 : plateforme institutionnelle bilingue (santé). Statut « En ligne » validé par ZIIIILO
+    // (le brief indiquait « Version 1 développée et testée »).
     slug: "institut-africain-du-medicament",
     nom: "Institut Africain du Médicament",
     type: "realisation-client",
@@ -271,7 +270,7 @@ const REALISATIONS: readonly Realisation[] = [
     roleZiiiilo: "conception-developpement",
     categories: ["sites-web"],
     tags: ["Santé"],
-    statut: "v1-developpee-testee",
+    statut: "en-ligne",
     siteUrl: "https://iam-afrique.org",
     route: etude("institut-africain-du-medicament"),
     featured: false,
