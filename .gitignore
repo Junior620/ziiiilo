@@ -51,3 +51,6 @@ next-env.d.ts
 
 # IndexNow : dernier état envoyé (scripts/indexnow.mjs)
 .indexnow-state.json
+
+# Captures produites par Playwright à chaque exécution (régénérées, trop lourdes pour git)
+/tests/screenshots/
