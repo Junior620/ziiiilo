@@ -96,8 +96,10 @@ export function FloatingActions() {
 
   // Sur Contact, « Démarrer un projet » fait défiler jusqu'au formulaire.
   const onContact = pathname === "/contact";
+  // Barre étroite (requête de conteneur sur la barre) : sous 21rem de contenu (écran < 378 px),
+  // libellés et marges réduits ; sous 18rem (écran < 330 px), « Appeler » ne garde que l'icône.
   const action =
-    "flex h-full items-center justify-center gap-8 rounded-lg px-16 whitespace-nowrap text-label-l";
+    "flex h-full items-center justify-center gap-8 rounded-lg px-16 whitespace-nowrap text-label-l @max-[21rem]:gap-6 @max-[21rem]:px-12 @max-[21rem]:text-label-m";
 
   return (
     <>
@@ -159,23 +161,29 @@ export function FloatingActions() {
             aria-label={t("actionBar")}
             {...anim}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="fixed inset-x-12 bottom-[calc(var(--space-16)+env(safe-area-inset-bottom))] z-30 mx-auto flex h-64 max-w-[30rem] gap-8 rounded-xl glass-bar p-8 desktop:hidden"
+            className="@container fixed inset-x-12 bottom-[calc(var(--space-16)+env(safe-area-inset-bottom))] z-30 mx-auto flex h-64 max-w-[30rem] gap-8 rounded-xl glass-bar p-8 desktop:hidden"
           >
             <a
               href={site.contact.phoneHref}
               aria-label={`${t("call")} : ${site.contact.phone}`}
-              className={cn(action, "bg-glass-bar-button text-text-primary")}
+              className={cn(action, "shrink-0 bg-glass-bar-button text-text-primary")}
             >
               <Phone aria-hidden size={18} strokeWidth={1.75} />
-              {nav("call")}
+              <span className="@max-[18rem]:hidden">{nav("call")}</span>
             </a>
             {onContact ? (
-              <a href="#formulaire" className={cn(action, "flex-1 bg-accent-orange text-text-primary")}>
+              <a
+                href="#formulaire"
+                className={cn(action, "min-w-0 flex-1 bg-accent-orange text-text-primary")}
+              >
                 {nav("startProject")}
                 <ArrowRight aria-hidden size={18} strokeWidth={1.75} />
               </a>
             ) : (
-              <Link href="/contact" className={cn(action, "flex-1 bg-accent-orange text-text-primary")}>
+              <Link
+                href="/contact"
+                className={cn(action, "min-w-0 flex-1 bg-accent-orange text-text-primary")}
+              >
                 {nav("startProject")}
                 <ArrowRight aria-hidden size={18} strokeWidth={1.75} />
               </Link>

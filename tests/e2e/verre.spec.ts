@@ -89,6 +89,28 @@ test("barre d'action mobile : remplace le bouton d'appel, pages prévues", async
   }
 });
 
+test("barre d'action mobile : aucun bouton ne déborde, de 320 à 412 px", async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== "mobile-390", "une seule passe suffit");
+  await page.goto("/");
+  await refuseCookies(page);
+  const bar = page.locator("[data-action-bar]");
+  for (const width of [320, 360, 375, 390, 412]) {
+    await page.setViewportSize({ width, height: 800 });
+    await expect(bar).toBeVisible();
+    const overflow = await bar.evaluate((el) => {
+      const inner = el.getBoundingClientRect().right - parseFloat(getComputedStyle(el).paddingRight);
+      return Math.max(
+        ...[...el.children].map((k) => {
+          const box = k.getBoundingClientRect();
+          // Débordement hors de la barre, ou texte plus large que son bouton
+          return Math.max(box.right - inner, k.scrollWidth - k.clientWidth);
+        }),
+      );
+    });
+    expect(overflow, `débordement à ${width} px`).toBeLessThanOrEqual(0.5);
+  }
+});
+
 test("réalisations : barre de filtres collée sous l'en-tête", async ({ page }) => {
   await page.goto("/realisations");
   await refuseCookies(page);
