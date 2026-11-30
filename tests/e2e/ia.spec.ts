@@ -212,6 +212,12 @@ test("formulaire Projet IA : présélection, erreurs puis envoi simulé", async 
     locale: "fr",
   });
   await expect(form.getByRole("heading", { name: "Merci, votre demande a bien été envoyée." })).toBeFocused();
+  // Référence de la demande affichée ; en simulation, aucun accusé de réception n'est annoncé.
+  const { reference, simulated } = (await sent.json()) as { reference: string; simulated?: boolean };
+  expect(simulated).toBe(true);
+  expect(reference).toMatch(/^ZL-\d{6}-[2-9A-HJKMNP-TV-Z]{4}$/);
+  await expect(form.getByText(`Référence de votre demande : ${reference}`)).toBeVisible();
+  await expect(form.getByText("Un e-mail de confirmation vous a été envoyé.")).toHaveCount(0);
 });
 
 test("contact : option « IA & automatisation »", async ({ page }) => {

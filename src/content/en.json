@@ -2133,7 +2133,9 @@
       "success": {
         "title": "Thank you, your request has been sent.",
         "text": "We will study your need and get back to you for a first conversation. You do not need to prepare anything technical.",
-        "cta": "Explore our work"
+        "cta": "Explore our work",
+        "reference": "Your request reference: {reference}",
+        "ack": "A confirmation email has been sent to you."
       }
     },
     "offer": {
@@ -3012,7 +3014,28 @@
       "text": "We have received your message. Our team is reviewing it and will get back to you shortly to arrange a first discussion.",
       "home": "Back to home",
       "solutions": "Discover our solutions",
-      "close": "Close"
+      "close": "Close",
+      "reference": "Your request reference: {reference}",
+      "ack": "A confirmation email has been sent to you."
+    },
+    "ack": {
+      "subject": "We have received your request · Ref. {reference}",
+      "preheader": "Your reference: {reference}. Our team is reviewing your request.",
+      "header": "Acknowledgement",
+      "eyebrow": "Request received",
+      "title": "Thank you {name}, your request has arrived",
+      "referenceLabel": "Your reference",
+      "referenceHelp": "Please quote it if you write to us or call us about this request.",
+      "recapTitle": "Your request",
+      "sentLabel": "Sent on",
+      "sentAt": "{day} at {time}",
+      "replyHint": "Anything to add? Simply reply to this email.",
+      "contactTitle": "Contact us",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "cta": "See our work",
+      "signature": "The ZIIIILO team",
+      "footer": "You are receiving this email because a request was sent with this address from the ziiiilo.tech website. If you did not send it, simply ignore this message."
     }
   },
   "faq": {

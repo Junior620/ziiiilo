@@ -2168,7 +2168,9 @@
       "success": {
         "title": "Merci, votre demande a bien été envoyée.",
         "text": "Nous étudions votre besoin et revenons vers vous pour un premier échange. Vous n’avez rien à préparer de technique.",
-        "cta": "Explorer nos réalisations"
+        "cta": "Explorer nos réalisations",
+        "reference": "Référence de votre demande : {reference}",
+        "ack": "Un e-mail de confirmation vous a été envoyé."
       }
     },
     "offer": {
@@ -3278,7 +3280,28 @@
       "text": "Nous avons bien reçu votre message. Notre équipe l’étudie et revient vers vous rapidement pour organiser un premier échange.",
       "home": "Retour à l’accueil",
       "solutions": "Découvrir nos solutions",
-      "close": "Fermer"
+      "close": "Fermer",
+      "reference": "Référence de votre demande : {reference}",
+      "ack": "Un e-mail de confirmation vous a été envoyé."
+    },
+    "ack": {
+      "subject": "Nous avons bien reçu votre demande · Réf. {reference}",
+      "preheader": "Votre référence : {reference}. Notre équipe étudie votre demande.",
+      "header": "Accusé de réception",
+      "eyebrow": "Demande bien reçue",
+      "title": "Merci {name}, votre demande est bien arrivée",
+      "referenceLabel": "Votre référence",
+      "referenceHelp": "Indiquez-la si vous nous écrivez ou nous appelez au sujet de cette demande.",
+      "recapTitle": "Votre demande",
+      "sentLabel": "Envoyée le",
+      "sentAt": "{day} à {time}",
+      "replyHint": "Un détail à ajouter ? Répondez simplement à cet e-mail.",
+      "contactTitle": "Nous joindre",
+      "phoneLabel": "Téléphone",
+      "emailLabel": "E-mail",
+      "cta": "Voir nos réalisations",
+      "signature": "L’équipe ZIIIILO",
+      "footer": "Vous recevez cet e-mail car une demande a été envoyée avec cette adresse depuis le site ziiiilo.tech. Si vous n’en êtes pas à l’origine, ignorez simplement ce message."
     }
   },
   "faq": {

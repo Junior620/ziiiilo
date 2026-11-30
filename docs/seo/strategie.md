@@ -147,7 +147,7 @@ Les requêtes sont des **hypothèses d'intention**, à confirmer ou écarter ave
 | Demandes de contact reçues (total, dont `[EN]` dans l'objet) | Boîte de réception | à mesurer | à mesurer |
 | Page IA : impressions, clics, CTR et position, FR et EN séparés, Cameroun et autres pays séparés | Search Console, filtre page `/services/ia-automatisation` puis `/en/services/ai-automation` | à mesurer | à mesurer |
 | Page IA : 20 premières requêtes hors marque (vocabulaire réel des prospects) | Search Console, onglet Requêtes avec le filtre page | à mesurer | à mesurer |
-| Demandes « Projet IA » (objet « Nouvelle demande Projet IA », dont `[EN]`) | Boîte de réception | à mesurer | à mesurer |
+| Demandes « Projet IA » (objet commençant par « [Projet IA] », dont `[EN]`) | Boîte de réception | à mesurer | à mesurer |
 | Demandes « Projet IA » qualifiées (une tâche précise, un outil, une fréquence) | Tableau de suivi commercial | à mesurer | à mesurer |
 
 ## 6. Plan de mesure minimal, sans donnée personnelle
@@ -166,7 +166,7 @@ Pour l'offre IA, les trois étapes de conversion sont aujourd'hui mesurées sans
 | --- | --- | --- |
 | Visite de la page | Clics Search Console sur `/services/ia-automatisation` et `/en/services/ai-automation` (trafic de recherche seulement) | `ia_page_view` : page vue, avec la langue |
 | Clic vers le formulaire | Non mesurable sans outil | `ia_contact_click` : clic sur un bouton qui mène à `#projet-ia`, avec l'emplacement (`hero`, `use_case`, `solution`, `sector`, `cta`) et le besoin présélectionné |
-| Demande envoyée | Un e-mail « Nouvelle demande Projet IA » par envoi réussi, `[EN]` pour l'anglais | `ia_request_sent` : réponse 200 de `/api/contact`, avec la langue, le secteur et le besoin choisis |
+| Demande envoyée | Un e-mail « [Projet IA] … » par envoi réussi, `[EN]` pour l'anglais | `ia_request_sent` : réponse 200 de `/api/contact`, avec la langue, le secteur et le besoin choisis |
 
 Aucun de ces événements ne contient le nom, l'e-mail, le téléphone, l'entreprise, les outils ni la description saisis.
 

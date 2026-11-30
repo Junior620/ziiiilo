@@ -15,6 +15,7 @@ import {
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useId, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
+import { RequestReceipt, type Receipt } from "@/components/sections/contact/RequestReceipt";
 import { Button } from "@/components/ui/Button";
 import { Checkbox, ChoiceCard, FieldGroup, Select, TextArea, TextField } from "@/components/ui/Form";
 import { Dialog } from "@/components/ui/Interactive";
@@ -73,6 +74,7 @@ export function ContactForm() {
   const [attempt, setAttempt] = useState(0);
   const [sendError, setSendError] = useState<SendError>(null);
   const [success, setSuccess] = useState(false);
+  const [receipt, setReceipt] = useState<Receipt>({});
   const successTitle = useRef<HTMLHeadingElement>(null);
 
   const {
@@ -108,6 +110,7 @@ export function ContactForm() {
         body: JSON.stringify({ ...data, locale }),
       });
       if (res.ok) {
+        setReceipt(((await res.json().catch(() => ({}))) as Receipt) ?? {});
         reset(EMPTY);
         setSuccess(true);
         return;
@@ -307,6 +310,11 @@ export function ContactForm() {
             {t("success.title")}
           </h2>
           <p className="text-text-secondary text-body-m">{t("success.text")}</p>
+          <RequestReceipt
+            receipt={receipt}
+            template={t.raw("success.reference") as string}
+            ackText={t("success.ack")}
+          />
           <div className="flex w-full flex-col gap-12 pt-8 tablet:flex-row tablet:justify-center">
             <Button href="/" variant="secondary" icon={null} className="w-full tablet:w-auto">
               {t("success.home")}

@@ -5,6 +5,7 @@ import { Database, Lightbulb, Plus, Puzzle, Smartphone, Sparkles, Zap, type Luci
 import { useLocale } from "next-intl";
 import { useEffect, useId, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
+import { RequestReceipt, type Receipt } from "@/components/sections/contact/RequestReceipt";
 import { Button } from "@/components/ui/Button";
 import { Checkbox, ChoiceCard, FieldGroup, Select, TextArea, TextField } from "@/components/ui/Form";
 import { Alert } from "@/components/ui/Misc";
@@ -71,7 +72,7 @@ export type IaFormTexts = {
     | "rateLimit",
     string
   >;
-  success: { title: string; text: string; cta: string };
+  success: { title: string; text: string; cta: string; reference: string; ack: string };
 };
 
 type ErrorKey = "name" | "email" | "phone" | "sector" | "need" | "description" | "timeline" | "consent";
@@ -105,6 +106,7 @@ export function IaProjectForm({ texts, sectors }: { texts: IaFormTexts; sectors:
   const [attempt, setAttempt] = useState(0);
   const [sendError, setSendError] = useState<SendError>(null);
   const [success, setSuccess] = useState(false);
+  const [receipt, setReceipt] = useState<Receipt>({});
   const successTitle = useRef<HTMLHeadingElement>(null);
 
   const {
@@ -150,6 +152,7 @@ export function IaProjectForm({ texts, sectors }: { texts: IaFormTexts; sectors:
         body: JSON.stringify({ ...data, locale }),
       });
       if (res.ok) {
+        setReceipt(((await res.json().catch(() => ({}))) as Receipt) ?? {});
         reset(EMPTY);
         setSuccess(true);
         return;
@@ -183,6 +186,7 @@ export function IaProjectForm({ texts, sectors }: { texts: IaFormTexts; sectors:
           {texts.success.title}
         </h3>
         <p className="max-w-[28rem] text-text-secondary text-body-m">{texts.success.text}</p>
+        <RequestReceipt receipt={receipt} template={texts.success.reference} ackText={texts.success.ack} />
         <Button href="/realisations" variant="secondary">
           {texts.success.cta}
         </Button>

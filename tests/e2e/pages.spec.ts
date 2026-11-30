@@ -102,6 +102,7 @@ test.describe("contact", () => {
     await expect(
       dialog.getByRole("heading", { name: "Merci, votre demande est bien envoyée" }),
     ).toBeFocused();
+    await expect(dialog.getByText(/^Référence de votre demande : ZL-\d{6}-[2-9A-Z]{4}$/)).toBeVisible();
     await page.keyboard.press("Escape");
     await expect(dialog).toBeHidden();
     await expect(page.getByLabel("Nom et prénom")).toHaveValue("");
