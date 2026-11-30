@@ -12,7 +12,7 @@ Règle du projet : aucune valeur n’est inventée. Tant qu’un champ reste vid
 | 2 | Fonction du directeur de la publication (DJOUNDA NGAPGHO MOMO Christian) | `site.legal.publisherRole` | Vide |
 | 3 | Droit applicable | `site.legal.governingLaw` | Vide |
 | 4 | Durées de conservation des données (demandes de contact, cookie de consentement…) | `site.legal.retention` | Vide |
-| 5 | Service d’envoi d’e-mails retenu (Resend proposé) | `site.legal.emailService` | Vide |
+| 5 | Service d’envoi d’e-mails retenu (Resend proposé) | `site.legal.emailService` | Fait : Resend (30/11/2026) |
 | 6 | Outil de mesure d’audience, s’il y en a un : il conditionne le bandeau cookies | `site.legal.analyticsTool` | Vide, aucun outil chargé |
 | 7 | Date de mise à jour des pages légales | `site.legal.updatedAt` | Vide |
 | 8 | Relecture juridique : mentions légales, confidentialité, politique de cookies, CGU | Pages légales | Non faite |

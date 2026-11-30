@@ -45,8 +45,9 @@ export const site = {
         address: "101 Townsend Street, San Francisco, CA 94107, États-Unis",
       },
     ],
+    /** Service d'envoi des demandes du formulaire (choisi le 30/11/2026). */
+    emailService: "Resend (Resend, Inc., États-Unis)",
     /** À configurer avant mise en ligne (texte à valider par un juriste). */
-    emailService: "",
     retention: "",
     analyticsTool: "",
     governingLaw: "",
