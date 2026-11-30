@@ -126,6 +126,10 @@ Les requêtes sont des **hypothèses d'intention**, à confirmer ou écarter ave
 | International, EN | software company Douala | Navigation, commerciale | `/en`, `/en/about` | Adresse, NIU, JSON-LD | Fiche Google Business Profile | 3 |
 | Marque | ziiiilo | Navigation | `/` | Organization, logo | Vérifier le panneau de marque et les liens sociaux quand les comptes existent | 1 |
 | Produits | location de véhicules logiciel ; documents perdus Cameroun | Commerciale | `/solutions/fleetrent`, `/solutions/doccloud` | Pages produit | Pages en français seulement ; à traduire si la cible est internationale | 3 |
+| Cameroun, FR | entreprise intégration IA Cameroun ; intégrer l’IA dans mon logiciel métier ; créer un assistant IA pour mon entreprise ; automatisation des processus IA Douala | Achat | `/services/ia-automatisation` | Cas d’usage avec contrôle humain, méthode avec test sur échantillon, FAQ, 4 études liées (OCR, IA générative, n8n, Machine Learning) | Hypothèses à mesurer ; ajuster le vocabulaire du title et du H1 sur les requêtes réelles après 8 semaines | 1 |
+| Cameroun, FR | comment éviter de ressaisir mes factures ; retrouver une procédure dans tous mes documents ; trier les demandes clients plus vite | Pratique (problème connu, outil inconnu) | Section `#cas-usage` de la page IA (Documents et factures, Recherche documentaire, Service client) | Situation, rôle de l’outil, contrôle humain, indicateurs à mesurer | Pas d’article séparé tant que Search Console ne montre pas d’impressions sur ces formulations ; si oui, une page pratique qui renvoie vers l’offre | 2 |
+| Cameroun, FR | automatiser une tâche sans IA ; relier deux logiciels ; automatisation Excel | Achat, besoin simple | `/services/automatisation-integration` | FAQ de la page IA (« une simple règle suffit ») et encart réciproque | Surveiller la cannibalisation : si les deux pages apparaissent sur les mêmes requêtes, renforcer la distinction dans les titles | 2 |
+| International, EN | AI integration services in Cameroon ; integrate AI into existing business software ; workflow automation for businesses | Achat | `/en/services/ai-automation` | Mêmes sections traduites ; formulaire en anglais (objet `[EN]`) | Faire relire l’anglais ; mesurer les impressions hors Cameroun séparément | 2 |
 
 ## 5. Référence à mesurer (à remplir, rien n'est mesuré aujourd'hui)
 
@@ -141,6 +145,10 @@ Les requêtes sont des **hypothèses d'intention**, à confirmer ou écarter ave
 | Core Web Vitals mobiles | Search Console, Signaux Web essentiels | à mesurer | à mesurer |
 | Pages indexées Bing | Bing Webmaster Tools | à mesurer | à mesurer |
 | Demandes de contact reçues (total, dont `[EN]` dans l'objet) | Boîte de réception | à mesurer | à mesurer |
+| Page IA : impressions, clics, CTR et position, FR et EN séparés, Cameroun et autres pays séparés | Search Console, filtre page `/services/ia-automatisation` puis `/en/services/ai-automation` | à mesurer | à mesurer |
+| Page IA : 20 premières requêtes hors marque (vocabulaire réel des prospects) | Search Console, onglet Requêtes avec le filtre page | à mesurer | à mesurer |
+| Demandes « Projet IA » (objet « Nouvelle demande Projet IA », dont `[EN]`) | Boîte de réception | à mesurer | à mesurer |
+| Demandes « Projet IA » qualifiées (une tâche précise, un outil, une fréquence) | Tableau de suivi commercial | à mesurer | à mesurer |
 
 ## 6. Plan de mesure minimal, sans donnée personnelle
 
@@ -151,6 +159,16 @@ Aucun outil de mesure d'audience n'est installé (`analyticsTool` est vide) et a
 3. **Prospect qualifié**, hors outil : dans le tableau de suivi commercial de ZIIIILO, une colonne « source » (« recherche Google », « recommandation », « annuaire », etc.), demandée au premier échange.
 
 Si un outil est ajouté plus tard, il ne mesurera que des événements sans donnée personnelle : clic sur `tel:`, clic sur `mailto:` et formulaire envoyé avec succès, compté une seule fois. Il sera chargé après consentement, comme le prévoit déjà la modale de cookies.
+
+Pour l'offre IA, les trois étapes de conversion sont aujourd'hui mesurées sans traceur :
+
+| Étape | Mesure sans traceur (aujourd'hui) | Événement à brancher si un outil est choisi |
+| --- | --- | --- |
+| Visite de la page | Clics Search Console sur `/services/ia-automatisation` et `/en/services/ai-automation` (trafic de recherche seulement) | `ia_page_view` : page vue, avec la langue |
+| Clic vers le formulaire | Non mesurable sans outil | `ia_contact_click` : clic sur un bouton qui mène à `#projet-ia`, avec l'emplacement (`hero`, `use_case`, `solution`, `sector`, `cta`) et le besoin présélectionné |
+| Demande envoyée | Un e-mail « Nouvelle demande Projet IA » par envoi réussi, `[EN]` pour l'anglais | `ia_request_sent` : réponse 200 de `/api/contact`, avec la langue, le secteur et le besoin choisis |
+
+Aucun de ces événements ne contient le nom, l'e-mail, le téléphone, l'entreprise, les outils ni la description saisis.
 
 ## 7. Fiche Google Business Profile (à faire par le propriétaire)
 
@@ -181,6 +199,7 @@ Si un outil est ajouté plus tard, il ne mesurera que des événements sans donn
 | **J+0 à J+30** | Inverser la redirection Vercel. Vérifier Search Console et Bing. Envoyer le sitemap. Faire le premier `pnpm indexnow --send`. Créer la fiche Google Business Profile. Faire relire l'anglais des 4 pages prioritaires. | Vérifié en production, puis URL soumise |
 | **J+30 à J+60** | Premier relevé de la section 5. Corriger les motifs d'exclusion. Compléter les fiches annuaires. Alléger les maquettes de CocoaTrack (LCP). Relever les requêtes réelles et mettre à jour la matrice. | Indexation confirmée |
 | **J+60 à J+90** | Deuxième relevé. Récrire titres et descriptions des pages à fortes impressions et faible taux de clics. Publier une nouvelle étude ou traduire une deuxième étude en anglais. | Position observée, avec date |
+| **Offre IA, J+0 à J+90** | J+0 : envoyer les 2 URL de la page IA par IndexNow et demander l'indexation dans Search Console. J+30 : vérifier l'indexation FR et EN et relever les premières requêtes. J+60 : comparer les requêtes réelles aux hypothèses de la matrice ; ajuster le title, la description ou le H1 si le CTR est faible. J+90 : bilan impressions → clics → demandes « Projet IA » → prospects qualifiés ; décider s'il faut une page pratique (factures, recherche documentaire, service client). | Position observée, demandes comptées |
 
 ### Tableau de bord mensuel (une ligne par mois)
 

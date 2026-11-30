@@ -10,7 +10,13 @@ import { expect, test, type Page } from "@playwright/test";
 
 const SHOTS = "tests/screenshots/ia";
 const PAGE = "/services/ia-automatisation";
-const H1 = /Et si l’intelligence artificielle travaillait aussi pour votre entreprise/;
+const H1 = /Intégrez l’IA aux outils que vos équipes utilisent déjà/;
+const USE_CASES = [
+  "Documents et factures",
+  "Recherche documentaire interne",
+  "Service client",
+  "L’IA dans votre logiciel métier",
+];
 
 async function expectNoHorizontalOverflow(page: Page) {
   const overflow = await page.evaluate(
@@ -35,7 +41,7 @@ test.beforeEach(async ({ context }) => {
   await context.addInitScript(() => sessionStorage.setItem("ziiiilo-splash-vu", "1"));
 });
 
-test("page IA : rendu, un seul H1, 11 sections, aucune violation axe grave", async ({ page }, testInfo) => {
+test("page IA : rendu, un seul H1, 13 sections, aucune violation axe grave", async ({ page }, testInfo) => {
   const response = await page.goto(PAGE);
   expect(response?.status()).toBe(200);
   await page.getByRole("button", { name: "Tout refuser" }).click();
@@ -43,8 +49,8 @@ test("page IA : rendu, un seul H1, 11 sections, aucune violation axe grave", asy
   const title = page.locator("h1:visible");
   await expect(title).toHaveCount(1);
   await expect(title).toHaveText(H1);
-  // Hero + 10 sections de contenu (constat → CTA).
-  await expect(page.locator("main section")).toHaveCount(11);
+  // Hero + 12 sections de contenu (constat → cas d'usage → … → questions → CTA).
+  await expect(page.locator("main section")).toHaveCount(13);
   await expect(page.locator("#solutions")).toBeVisible();
   await expect(page.locator("#projet-ia")).toBeAttached();
   await expectNoHorizontalOverflow(page);
@@ -68,14 +74,60 @@ test("page IA : rendu, un seul H1, 11 sections, aucune violation axe grave", asy
 test("page IA en anglais : route traduite, titre et hreflang", async ({ page }) => {
   const response = await page.goto("/en/services/ai-automation");
   expect(response?.status()).toBe(200);
-  await expect(page.locator("h1:visible")).toHaveText(
-    /What if artificial intelligence worked for your business too/,
-  );
-  await expect(page).toHaveTitle(/AI and process automation/);
+  await expect(page.locator("h1:visible")).toHaveText(/Integrate AI into the tools your teams already use/);
+  await expect(page).toHaveTitle(/AI integration and workflow automation in Cameroon/);
   await expect(page.locator('link[rel="alternate"][hreflang="fr"]')).toHaveAttribute(
     "href",
     /\/services\/ia-automatisation$/,
   );
+});
+
+test("HTML initial : H1, cas d'usage, FAQ, canonique et title sans JavaScript", async ({ request }) => {
+  const response = await request.get(PAGE);
+  expect(response.status()).toBe(200);
+  const html = await response.text();
+  expect(html).toMatch(/<h1[^>]*>[\s\S]*Intégrez l’IA aux outils que vos équipes utilisent déjà/);
+  for (const title of USE_CASES) expect(html).toContain(title);
+  for (const question of [
+    "Peut-on garder notre logiciel actuel ?",
+    "Faut-il déjà avoir des données bien organisées ?",
+    "Qui valide les résultats ?",
+    "Comment savoir si le projet vaut l’investissement ?",
+  ])
+    expect(html).toContain(question);
+  expect(html).toContain("<title>Intégration IA et automatisation au Cameroun | ZIIIILO</title>");
+  expect(html).toMatch(/<link rel="canonical" href="https:\/\/ziiiilo\.tech\/services\/ia-automatisation"/);
+  expect(html).toContain("Décrire la tâche que je veux automatiser");
+});
+
+test("cas d'usage : le bouton présélectionne le besoin, la FAQ renvoie vers l'automatisation sans IA", async ({
+  page,
+}) => {
+  await page.goto(PAGE);
+  await page.getByRole("button", { name: "Tout refuser" }).click();
+  const useCases = page.locator("#cas-usage");
+  await expect(useCases.getByRole("heading", { level: 3 })).toHaveText(USE_CASES);
+  await useCases
+    .getByRole("listitem")
+    .filter({ hasText: "L’IA dans votre logiciel métier" })
+    .getByRole("link", { name: "Décrire une tâche de ce type" })
+    .click();
+  const form = page.locator("#projet-ia");
+  await expect(form.getByRole("radio", { name: "Je veux intégrer l’IA à mon logiciel" })).toBeChecked();
+  await expect(form.getByText("Inutile de joindre un document")).toBeVisible();
+
+  const rule = page.locator("#questions").getByRole("link", { name: /Automatisation des processus/ });
+  await expect(rule).toHaveAttribute("href", "/services/automatisation-integration");
+});
+
+test("bouton du hero : mène au formulaire, sujet Projet IA conservé", async ({ page }) => {
+  await page.goto(PAGE);
+  await page.getByRole("button", { name: "Tout refuser" }).click();
+  await page.getByRole("link", { name: "Décrire la tâche que je veux automatiser" }).click();
+  const form = page.locator("#projet-ia");
+  await expect(form).toBeFocused();
+  await expect(form.getByRole("heading", { name: "Votre projet IA" })).toBeInViewport();
+  await expect(page).toHaveURL(/#projet-ia$/);
 });
 
 test("onglets secteur et démonstrations : flèches, Début, Fin", async ({ page }) => {
@@ -191,6 +243,17 @@ test("points d'entrée vers l'offre IA", async ({ page, isMobile }, testInfo) =>
   const chips = page.getByRole("navigation", { name: "Accès rapide aux services" });
   await expect(chips.getByRole("listitem").first().locator(ia)).toHaveText("IA & Automatisation");
   await expect(page.locator(`#data-science-ia ${ia}`).first()).toBeAttached();
+
+  // Services voisins : encart descriptif vers l'offre ; un service sans lien n'en a pas.
+  for (const slug of ["logiciels-sur-mesure", "transformation-digitale", "automatisation-integration"]) {
+    await page.goto(`/services/${slug}`);
+    await expect(page.getByRole("link", { name: "Intégration IA et automatisation" })).toHaveAttribute(
+      "href",
+      "/services/ia-automatisation",
+    );
+  }
+  await page.goto("/services/sites-web");
+  await expect(page.getByRole("link", { name: "Intégration IA et automatisation" })).toHaveCount(0);
 
   // Études liées à l'IA : bandeau en fin de page ; une étude sans lien IA n'en a pas.
   for (const slug of ["scpb-commercial", "golden-beans", "previsions-cacao-robusta"]) {

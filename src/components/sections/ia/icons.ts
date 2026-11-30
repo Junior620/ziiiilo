@@ -37,6 +37,7 @@ import type {
   IA_SOLUTIONS,
   IA_TASKS,
   IA_TECH_FAMILIES,
+  IA_USE_CASES,
 } from "@/data/ia";
 
 /** Icônes de la page IA & Automatisation, reprises des calques Figma (Icon/…). */
@@ -51,6 +52,16 @@ export const TASK_ICONS: Record<(typeof IA_TASKS)[number], LucideIcon> = {
   excel: Layers,
   prospects: Users,
   documents: PenTool,
+};
+
+export const IA_USE_CASE_ICONS: Record<
+  (typeof IA_USE_CASES)[number]["id"],
+  { icon: LucideIcon; tone: IconTone }
+> = {
+  documents: { icon: FileText, tone: "orange" },
+  search: { icon: Search, tone: "blue" },
+  support: { icon: MessageCircle, tone: "blue" },
+  software: { icon: Puzzle, tone: "violet" },
 };
 
 export const PROFILE_ICONS: Record<(typeof IA_PROFILES)[number]["id"], { icon: LucideIcon; tone: IconTone }> =

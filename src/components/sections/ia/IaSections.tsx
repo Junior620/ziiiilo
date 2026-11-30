@@ -5,6 +5,7 @@ import { SectionHeader } from "@/components/layout/SectionHeader";
 import { Reveal } from "@/components/motion/text";
 import { Button } from "@/components/ui/Button";
 import { IconTile } from "@/components/ui/IconTile";
+import { Accordion } from "@/components/ui/Interactive";
 import { site } from "@/config/site";
 import {
   getIaRealisations,
@@ -17,11 +18,20 @@ import {
   IA_SOLUTIONS,
   IA_TASKS,
   IA_TECH_FAMILIES,
+  IA_USE_CASES,
   type IaSector,
 } from "@/data/ia";
+import { getRealisation } from "@/data/realisations";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
-import { PRINCIPLE_ICONS, PROFILE_ICONS, SOLUTION_ICONS, TASK_ICONS, TECH_ICONS } from "./icons";
+import {
+  PRINCIPLE_ICONS,
+  PROFILE_ICONS,
+  SOLUTION_ICONS,
+  TASK_ICONS,
+  TECH_ICONS,
+  IA_USE_CASE_ICONS,
+} from "./icons";
 import { IaDemos } from "./IaDemos";
 import { IaFormLink } from "./IaPreselect";
 import { IaProjectForm, type IaFormTexts } from "./IaProjectForm";
@@ -140,6 +150,92 @@ export async function IaProfiles() {
             );
           })}
         </ul>
+      </div>
+    </section>
+  );
+}
+
+/*
+ * --- Cas d'usage (brief SEO du 30/11/2026, hors Figma), ancre #cas-usage ---
+ * Quatre usages possibles rendus côté serveur (présents dans le HTML initial) : situation,
+ * rôle de l'outil, ce qui reste sous contrôle humain, indicateurs à mesurer. Aucun chiffre.
+ */
+export async function IaUseCases() {
+  const t = await getTranslations("ia.useCases");
+  const labels = ["situation", "tool", "control", "measure"] as const;
+  return (
+    <section
+      id={IA_ANCHORS.useCases}
+      aria-labelledby="ia-use-cases-title"
+      className={cn(SECTION, "scroll-mt-(--header-height)")}
+    >
+      <div className="container flex flex-col gap-32 desktop:gap-48">
+        <SectionHeader
+          id="ia-use-cases-title"
+          align="center"
+          eyebrow={t("eyebrow")}
+          title={t("title")}
+          description={t("description")}
+          descriptionShort={t("descriptionShort")}
+          className="max-tablet:mx-0 max-tablet:items-start max-tablet:text-left"
+        />
+        <ul className="grid gap-16 tablet:grid-cols-2 desktop:gap-24">
+          {IA_USE_CASES.map((useCase, i) => {
+            const { id, need } = useCase;
+            const { icon, tone } = IA_USE_CASE_ICONS[id];
+            const reference =
+              "reference" in useCase && getRealisation(useCase.reference)?.published
+                ? useCase.reference
+                : null;
+            return (
+              <Reveal
+                as="li"
+                key={id}
+                delay={(i % 2) * 80}
+                className="flex flex-col gap-20 rounded-xl border border-border-default bg-surface-default p-24 shadow-xs desktop:p-32"
+              >
+                <div className="flex items-center gap-16">
+                  <IconTile icon={icon} tone={tone} />
+                  <h3 className="text-h4 text-text-primary">{t(`items.${id}.title`)}</h3>
+                </div>
+                <dl className="flex flex-1 flex-col gap-14">
+                  {labels.map((label) => (
+                    <div
+                      key={label}
+                      className={cn(
+                        "flex flex-col gap-4",
+                        label === "control" &&
+                          "rounded-md border-l-4 border-success-default bg-success-subtle px-14 py-10",
+                      )}
+                    >
+                      <dt className="text-text-primary text-label-m">{t(`labels.${label}`)}</dt>
+                      <dd className="text-text-secondary text-body-s">{t(`items.${id}.${label}`)}</dd>
+                    </div>
+                  ))}
+                </dl>
+                {reference && (
+                  <p className="flex flex-col gap-4 border-t border-border-default pt-14 text-body-s">
+                    <span className="text-text-muted text-label-s">{t("labels.reference")}</span>
+                    <Link
+                      href={{ pathname: "/realisations/[slug]", params: { slug: reference } }}
+                      className="inline-flex min-h-touch w-fit items-center gap-8 text-text-link hover:underline"
+                    >
+                      {t(`items.${id}.reference`)}
+                      <ArrowRight aria-hidden size={16} strokeWidth={1.75} className="shrink-0" />
+                    </Link>
+                  </p>
+                )}
+                <IaFormLink preselect={{ need }} variant="secondary" className="w-full tablet:w-fit">
+                  {t("cta")}
+                </IaFormLink>
+              </Reveal>
+            );
+          })}
+        </ul>
+        <p className="flex items-start gap-12 rounded-lg bg-background-subtle px-16 py-14 text-text-secondary text-body-s tablet:mx-auto tablet:max-w-[48rem]">
+          <Info aria-hidden size={18} strokeWidth={1.75} className="mt-2 shrink-0 text-primary-default" />
+          {t("note")}
+        </p>
       </div>
     </section>
   );
@@ -546,6 +642,47 @@ export async function IaTrust() {
             ))}
           </ul>
         </div>
+      </div>
+    </section>
+  );
+}
+
+/*
+ * --- Questions fréquentes (brief SEO du 30/11/2026, hors Figma), ancre #questions ---
+ * Accordéon FAQ (les réponses restent dans le HTML) ; renvoi vers l'automatisation sans IA
+ * quand une simple règle suffit. Pas de JSON-LD FAQPage, comme sur les pages de service.
+ */
+export async function IaFaq() {
+  const t = await getTranslations("ia.faq");
+  const items = (t.raw("items") as { question: string; answer: string }[]).map((f, i) => ({
+    id: `ia-q${i + 1}`,
+    ...f,
+  }));
+  return (
+    <section
+      id={IA_ANCHORS.faq}
+      aria-labelledby="ia-faq-title"
+      className={cn(SECTION, "scroll-mt-(--header-height)")}
+    >
+      <div className="container flex flex-col gap-32 desktop:gap-48">
+        <SectionHeader
+          id="ia-faq-title"
+          align="center"
+          eyebrow={t("eyebrow")}
+          title={t("title")}
+          className="max-tablet:mx-0 max-tablet:items-start max-tablet:text-left"
+        />
+        <Accordion items={items} size="L" className="mx-auto w-full max-w-[50rem]" />
+        <p className="mx-auto flex w-full max-w-[50rem] flex-col gap-4 text-body-m tablet:flex-row tablet:items-center tablet:gap-8">
+          <span className="text-text-secondary">{t("ruleIntro")}</span>
+          <Link
+            href={{ pathname: "/services/[slug]", params: { slug: "automatisation-integration" } }}
+            className="inline-flex min-h-touch w-fit items-center gap-8 text-text-link hover:underline"
+          >
+            {t("ruleLink")}
+            <ArrowRight aria-hidden size={16} strokeWidth={1.75} className="shrink-0" />
+          </Link>
+        </p>
       </div>
     </section>
   );

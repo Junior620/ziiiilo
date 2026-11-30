@@ -78,8 +78,8 @@
       "title": "DocCloud, plateforme des documents perdus et retrouvés | ZIIIILO"
     },
     "service-ia-automatisation": {
-      "title": "IA et automatisation des processus pour entreprises au Cameroun | ZIIIILO",
-      "description": "Assistants IA, automatisation des tâches, traitement de documents et intégration de l’IA dans vos logiciels : ZIIIILO étudie votre besoin, avec un contrôle humain sur les étapes sensibles."
+      "title": "Intégration IA et automatisation au Cameroun | ZIIIILO",
+      "description": "Entreprises camerounaises : décrivez une tâche qui vous prend du temps. Depuis Douala, ZIIIILO intègre l’IA et l’automatisation à vos outils, sous votre contrôle."
     }
   },
   "og": {
@@ -1444,10 +1444,10 @@
     "hero": {
       "badge": "Nouvelle offre · ZIIIILO AI & Automation",
       "badgeShort": "ZIIIILO AI & Automation",
-      "title": "Et si l’intelligence artificielle travaillait aussi pour votre entreprise ?",
-      "lead": "Automatisez vos tâches répétitives, simplifiez vos opérations et gagnez en efficacité grâce à des solutions d’intelligence artificielle conçues autour de vos besoins.",
-      "leadShort": "Automatisez vos tâches répétitives, simplifiez vos opérations et gagnez en efficacité grâce à des solutions d’IA conçues autour de vos besoins.",
-      "primary": "Parler de mon projet IA",
+      "title": "Intégrez l’IA aux outils que vos équipes utilisent déjà",
+      "lead": "Vos équipes recopient des données, cherchent des informations ou traitent les mêmes demandes chaque semaine ? Décrivez-nous la tâche. Depuis Douala, ZIIIILO vous aide à identifier ce qui peut être automatisé et ce qui doit rester sous votre contrôle.",
+      "leadShort": "Données recopiées, informations à chercher, demandes répétitives ? Décrivez-nous la tâche : nous identifions ce qui peut être automatisé et ce qui reste sous votre contrôle.",
+      "primary": "Décrire la tâche que je veux automatiser",
       "secondary": "Découvrir les possibilités",
       "note": "Vous n’avez pas besoin de savoir comment fonctionne l’IA pour commencer. Expliquez-nous vos besoins, nous vous aidons à identifier et construire la solution adaptée.",
       "noteShort": "Pas besoin de savoir comment fonctionne l’IA pour commencer : expliquez-nous vos besoins, nous vous aidons à construire la solution adaptée."
@@ -1953,27 +1953,27 @@
       "steps": {
         "exchange": {
           "title": "Échange initial",
-          "text": "Compréhension de votre activité et de vos difficultés."
+          "text": "Compréhension de la tâche, de ses volumes et des outils déjà en place."
         },
         "diagnosis": {
-          "title": "Diagnostic des processus",
-          "text": "Identification des opérations répétitives et des possibilités d’automatisation."
+          "title": "Choix d’un premier usage",
+          "text": "Un usage ciblé, là où le gain est le plus simple à mesurer."
         },
         "feasibility": {
           "title": "Étude de faisabilité",
-          "text": "Analyse des données, des outils existants, du budget, des risques et de la pertinence de l’IA."
+          "text": "Données, outils, budget et risques : nous vérifions si l’IA est utile ou si une simple règle suffit."
         },
         "prototype": {
-          "title": "Conception et prototype",
-          "text": "Présentation d’une solution adaptée, testable avant développement."
+          "title": "Test sur un échantillon",
+          "text": "Un prototype est testé sur un échantillon représentatif de vos dossiers et comparé à votre pratique actuelle."
         },
         "build": {
-          "title": "Développement et intégration",
-          "text": "Création des fonctionnalités et connexion aux outils concernés."
+          "title": "Décision et intégration",
+          "text": "Si le test est concluant, vous décidez de l’intégration ; nous connectons la solution à vos outils."
         },
         "follow": {
-          "title": "Tests, accompagnement et évolution",
-          "text": "Validation, formation et suivi selon les modalités convenues."
+          "title": "Suivi et évolution",
+          "text": "Formation, suivi des indicateurs et ajustements selon les modalités convenues."
         }
       }
     },
@@ -2132,7 +2132,8 @@
       },
       "description": {
         "label": "Description du processus à améliorer",
-        "placeholder": "Quelle tâche vous prend du temps ? Qui la réalise, à quelle fréquence, avec quels outils ?"
+        "placeholder": "Quelle tâche vous prend du temps aujourd’hui ? Avec quel outil la réalisez-vous et à quelle fréquence ?",
+        "help": "Inutile de joindre un document : décrivez la tâche, sans information confidentielle."
       },
       "budget": {
         "label": "Budget indicatif",
@@ -2182,7 +2183,7 @@
         "eyebrow": "Nouvelle offre",
         "title": "IA & Automatisation",
         "text": "Nous concevons des solutions pour automatiser vos processus, exploiter vos données et intégrer l’intelligence artificielle dans vos activités.",
-        "cta": "Découvrir notre expertise"
+        "cta": "Découvrir l’offre IA et automatisation"
       }
     },
     "etudeLink": {
@@ -2190,10 +2191,94 @@
         "scpb-commercial": "Ce projet associe IA générative et automatisation commerciale.",
         "golden-beans": "Ce projet s’appuie sur des workflows n8n et une rédaction assistée par IA.",
         "previsions-cacao-robusta": "Ce projet relève de la Data Science et du Machine Learning.",
-        "cocoatrack": "Ce projet intègre notamment la lecture OCR et le traitement de données géospatiales."
+        "cocoatrack": "Ce projet intègre notamment la lecture OCR et le traitement de données géospatiales.",
+        "logiciels-sur-mesure": "Votre logiciel existe déjà ? Une fonction d’IA ciblée peut s’y ajouter.",
+        "transformation-digitale": "Des tâches répétitives freinent votre transformation ?",
+        "automatisation-integration": "Votre tâche demande de lire des documents ou de comprendre du texte libre ?"
       },
       "text": "Vous avez un besoin similaire ? Découvrez notre offre IA & Automatisation.",
-      "cta": "Découvrir l’offre IA"
+      "cta": "Découvrir l’offre IA",
+      "serviceText": "Découvrez l’offre Intégration IA et automatisation des processus : décrivez la tâche, nous identifions ce qui peut être automatisé.",
+      "serviceCta": "Intégration IA et automatisation"
+    },
+    "useCases": {
+      "eyebrow": "Cas d’usage",
+      "title": "Quatre usages par lesquels commencer",
+      "description": "Des usages possibles, à vérifier sur vos propres dossiers. Dans chacun, une personne de votre équipe garde la décision.",
+      "descriptionShort": "Des usages possibles, à vérifier sur vos dossiers. Une personne garde la décision.",
+      "labels": {
+        "situation": "Situation de départ",
+        "tool": "Ce que fait l’outil",
+        "control": "Ce que vous gardez sous contrôle",
+        "measure": "À mesurer",
+        "reference": "Réalisation liée"
+      },
+      "note": "Usages possibles, pas des résultats promis : le gain se mesure sur un échantillon de vos dossiers, comparé à votre pratique actuelle.",
+      "cta": "Décrire une tâche de ce type",
+      "items": {
+        "documents": {
+          "title": "Documents et factures",
+          "situation": "Votre équipe reçoit des factures en PDF et ressaisit les mêmes champs dans un tableau ou un logiciel comptable.",
+          "tool": "La solution extrait le fournisseur, la date et le montant, puis présente les valeurs à un collaborateur.",
+          "control": "Le collaborateur vérifie, corrige si besoin et valide avant tout enregistrement.",
+          "measure": "Minutes de saisie par facture, part des champs corrigés.",
+          "reference": "CocoaTrack : lecture OCR des reçus, validée par une personne avant l’enregistrement de l’achat."
+        },
+        "search": {
+          "title": "Recherche documentaire interne",
+          "situation": "Un salarié cherche la bonne procédure parmi des dizaines de documents et de versions.",
+          "tool": "Un assistant retrouve le passage pertinent dans les documents auxquels ce salarié a accès et cite sa source.",
+          "control": "Le salarié lit la source avant d’agir. L’assistant signale quand il ne trouve pas l’information, et les droits d’accès restent ceux de vos outils.",
+          "measure": "Temps pour trouver une réponse, part des réponses dont la source est jugée correcte."
+        },
+        "support": {
+          "title": "Service client",
+          "situation": "Les demandes arrivent par e-mail, formulaire ou messagerie, et quelqu’un les trie à la main avant d’y répondre.",
+          "tool": "Les demandes sont regroupées par sujet ; l’outil prépare une réponse à partir des informations que vous avez approuvées.",
+          "control": "Le conseiller relit, modifie et décide de l’envoi. Les cas sensibles lui reviennent directement.",
+          "measure": "Délai de première réponse, part des réponses validées sans modification.",
+          "reference": "SCPB Commercial : e-mails rédigés par l’IA, validés par une personne avant envoi."
+        },
+        "software": {
+          "title": "L’IA dans votre logiciel métier",
+          "situation": "Votre application contient déjà les dossiers, mais retrouver une information ou résumer un dossier prend du temps.",
+          "tool": "Une première fonction ciblée est ajoutée à votre application : recherche en langage naturel, synthèse d’un dossier ou extraction de données.",
+          "control": "La fonction est d’abord testée par quelques utilisateurs. Vous décidez ensuite de la garder, de l’ajuster ou de l’arrêter.",
+          "measure": "Temps de traitement d’un dossier, usage réel de la fonction, retours des utilisateurs."
+        }
+      }
+    },
+    "faq": {
+      "eyebrow": "Questions fréquentes",
+      "title": "Avant de nous décrire votre tâche",
+      "items": [
+        {
+          "question": "Peut-on garder notre logiciel actuel ?",
+          "answer": "Dans la plupart des cas, oui. Si votre logiciel propose une API, un export ou un accès à sa base de données, la nouvelle fonction s’y connecte et vos équipes continuent de travailler dans leur outil. S’il est fermé, nous vous le disons dès le diagnostic et nous étudions une solution intermédiaire, comme un échange de fichiers, avant de parler de remplacement."
+        },
+        {
+          "question": "Faut-il déjà avoir des données bien organisées ?",
+          "answer": "Non, pas pour commencer. Le test sur un échantillon de vos dossiers montre ce qui est exploitable tel quel et ce qu’il faut d’abord ranger ou compléter. Si les documents sont illisibles ou trop dispersés, nous vous le disons avant tout développement."
+        },
+        {
+          "question": "Qui valide les résultats ?",
+          "answer": "Vos équipes. Les étapes sensibles, comme un enregistrement comptable, l’envoi d’un message à un client ou une décision sur un dossier, passent par une validation humaine. L’outil prépare ; la personne décide."
+        },
+        {
+          "question": "Comment savoir si le projet vaut l’investissement ?",
+          "answer": "Nous relevons d’abord votre pratique actuelle sur quelques indicateurs : minutes de saisie par dossier, délai de traitement, taux de corrections. Les mêmes indicateurs sont mesurés pendant le test. Avec les coûts récurrents (abonnements, hébergement, maintenance), vous décidez sur des chiffres mesurés chez vous, pas sur une promesse."
+        },
+        {
+          "question": "Une simple règle automatique suffit-elle parfois ?",
+          "answer": "Oui, et c’est fréquent. Classer des fichiers selon leur nom, envoyer un rappel à date fixe ou recopier des données d’un outil à un autre ne demande pas d’intelligence artificielle. Dans ce cas, nous vous proposons une automatisation classique, plus simple et moins coûteuse."
+        },
+        {
+          "question": "Dois-je envoyer nos documents pour un premier échange ?",
+          "answer": "Non. Décrivez la tâche, l’outil utilisé et sa fréquence : cela suffit pour un premier échange. Si un échantillon devient nécessaire pour un test, nous convenons ensemble de son contenu et de la manière de protéger les informations confidentielles."
+        }
+      ],
+      "ruleLink": "Automatisation des processus et intégration d’outils, sans IA",
+      "ruleIntro": "Une règle suffit pour votre tâche ?"
     }
   },
   "solutions": {

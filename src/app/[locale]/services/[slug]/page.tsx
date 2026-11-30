@@ -11,10 +11,12 @@ import { PageHeader } from "@/components/layout/PageHeader";
 import { SectionHeader } from "@/components/layout/SectionHeader";
 import { Reveal } from "@/components/motion/text";
 import { SERVICE_VISUAL } from "@/components/sections/services/data";
+import { IaEtudeLink } from "@/components/sections/ia/IaEtudeLink";
 import { DETAIL_ICONS } from "@/components/sections/services/detail-icons";
 import { Button } from "@/components/ui/Button";
 import { Accordion } from "@/components/ui/Interactive";
 import { Breadcrumb } from "@/components/ui/Misc";
+import { IA_LINKED_SERVICES } from "@/data/ia";
 import { getRealisation } from "@/data/realisations";
 import { getService, getServicesWithDetail, SERVICE_REALISATIONS } from "@/data/services";
 import { Link } from "@/i18n/navigation";
@@ -58,6 +60,7 @@ export default async function ServiceDetailPage({ params }: Props) {
   const a11y = await getTranslations("a11y");
   const key = `items.${slug}` as const;
   const icons = DETAIL_ICONS[slug];
+  const iaLinked = IA_LINKED_SERVICES.find((s) => s === slug);
   const needs = t.raw(`${key}.needs`) as Item[];
   const deliver = t.raw(`${key}.deliver`) as Item[];
   const benefits = t.raw(`${key}.benefits`) as string[];
@@ -269,6 +272,9 @@ export default async function ServiceDetailPage({ params }: Props) {
           <Accordion items={faq} className="mx-auto w-full max-w-[50rem]" />
         </div>
       </section>
+
+      {/* Lien vers l'offre IA depuis les services voisins (brief SEO du 30/11/2026). */}
+      {iaLinked && <IaEtudeLink slug={iaLinked} kind="service" />}
 
       <CtaSection
         title={t(`${key}.ctaTitle`)}

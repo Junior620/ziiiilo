@@ -67,8 +67,8 @@
       "description": "Starting a project, development steps, quotes, custom solutions and support after launch: answers from ZIIIILO, a software company in Douala, Cameroon."
     },
     "service-ia-automatisation": {
-      "title": "AI and process automation for businesses in Cameroon | ZIIIILO",
-      "description": "AI assistants, task automation, document processing and AI integration in your software: ZIIIILO studies your need, with human control over sensitive steps."
+      "title": "AI integration and workflow automation in Cameroon | ZIIIILO",
+      "description": "AI integration services in Cameroon: integrate AI into your existing business software and automate workflows, with your team in control of sensitive steps."
     }
   },
   "og": {
@@ -1425,10 +1425,10 @@
     "hero": {
       "badge": "New offer · ZIIIILO AI & Automation",
       "badgeShort": "ZIIIILO AI & Automation",
-      "title": "What if artificial intelligence worked for your business too?",
-      "lead": "Automate repetitive tasks, simplify your operations and work more efficiently with artificial intelligence solutions designed around your needs.",
-      "leadShort": "Automate repetitive tasks, simplify your operations and work more efficiently with AI solutions designed around your needs.",
-      "primary": "Discuss my AI project",
+      "title": "Integrate AI into the tools your teams already use",
+      "lead": "Do your teams copy data by hand, search for information or handle the same requests every week? Describe the task. From Douala, ZIIIILO helps you identify what can be automated and what should stay under your control.",
+      "leadShort": "Data copied by hand, information to find, repetitive requests? Describe the task: we identify what can be automated and what stays under your control.",
+      "primary": "Describe the task I want to automate",
       "secondary": "Explore the possibilities",
       "note": "You do not need to know how AI works to get started. Tell us what you need, and we help you identify and build the right solution.",
       "noteShort": "No need to know how AI works to get started: tell us what you need, and we help you build the right solution."
@@ -1918,27 +1918,27 @@
       "steps": {
         "exchange": {
           "title": "First conversation",
-          "text": "Understanding your business and your difficulties."
+          "text": "Understanding the task, its volume and the tools already in place."
         },
         "diagnosis": {
-          "title": "Process assessment",
-          "text": "Identifying repetitive operations and the opportunities for automation."
+          "title": "Choosing a first use",
+          "text": "One focused use, where the gain is easiest to measure."
         },
         "feasibility": {
           "title": "Feasibility study",
-          "text": "Review of the data, existing tools, budget, risks and relevance of AI."
+          "text": "Data, tools, budget and risks: we check whether AI is useful or whether a simple rule is enough."
         },
         "prototype": {
-          "title": "Design and prototype",
-          "text": "Presentation of a suitable solution, testable before development."
+          "title": "Testing on a sample",
+          "text": "A prototype is tested on a representative sample of your files and compared with how you work today."
         },
         "build": {
-          "title": "Development and integration",
-          "text": "Building the features and connecting them to the tools involved."
+          "title": "Decision and integration",
+          "text": "If the test is conclusive, you decide on integration; we connect the solution to your tools."
         },
         "follow": {
-          "title": "Testing, support and evolution",
-          "text": "Approval, training and follow-up on the terms agreed."
+          "title": "Follow-up and evolution",
+          "text": "Training, tracking of the indicators and adjustments on the terms agreed."
         }
       }
     },
@@ -2097,7 +2097,8 @@
       },
       "description": {
         "label": "Process you want to improve",
-        "placeholder": "Which task takes up your time? Who does it, how often, with which tools?"
+        "placeholder": "Which task takes up your time today? Which tool do you use for it, and how often?",
+        "help": "No need to attach a document: describe the task, without confidential information."
       },
       "budget": {
         "label": "Indicative budget",
@@ -2147,7 +2148,7 @@
         "eyebrow": "New offer",
         "title": "AI & Automation",
         "text": "We design solutions to automate your processes, make use of your data and bring artificial intelligence into your operations.",
-        "cta": "Discover our expertise"
+        "cta": "Discover our AI and automation offer"
       }
     },
     "etudeLink": {
@@ -2155,10 +2156,94 @@
         "scpb-commercial": "This project combines generative AI and sales automation.",
         "golden-beans": "This project relies on n8n workflows and AI-assisted writing.",
         "previsions-cacao-robusta": "This project is a data science and machine learning project.",
-        "cocoatrack": "This project includes OCR reading and geospatial data processing."
+        "cocoatrack": "This project includes OCR reading and geospatial data processing.",
+        "logiciels-sur-mesure": "Already have your software? A focused AI feature can be added to it.",
+        "transformation-digitale": "Are repetitive tasks slowing your transformation?",
+        "automatisation-integration": "Does your task involve reading documents or understanding free text?"
       },
       "text": "Have a similar need? Discover our AI & Automation offer.",
-      "cta": "Discover the AI offer"
+      "cta": "Discover the AI offer",
+      "serviceText": "Discover our AI integration and process automation offer: describe the task, and we identify what can be automated.",
+      "serviceCta": "AI integration and automation"
+    },
+    "useCases": {
+      "eyebrow": "Use cases",
+      "title": "Four places to start",
+      "description": "Possible uses, to be checked against your own files. In each one, someone on your team keeps the final decision.",
+      "descriptionShort": "Possible uses, to be checked against your files. A person keeps the decision.",
+      "labels": {
+        "situation": "Starting point",
+        "tool": "What the tool does",
+        "control": "What stays under your control",
+        "measure": "What to measure",
+        "reference": "Related project"
+      },
+      "note": "Possible uses, not promised results: the gain is measured on a sample of your own files, compared with how you work today.",
+      "cta": "Describe a task like this",
+      "items": {
+        "documents": {
+          "title": "Documents and invoices",
+          "situation": "Your team receives PDF invoices and types the same fields again into a spreadsheet or accounting software.",
+          "tool": "The solution extracts the supplier, date and amount, then shows the values to a team member.",
+          "control": "The team member checks, corrects if needed and approves before anything is saved.",
+          "measure": "Minutes of data entry per invoice, share of fields corrected.",
+          "reference": "CocoaTrack: OCR reading of receipts, approved by a person before the purchase is recorded."
+        },
+        "search": {
+          "title": "Internal document search",
+          "situation": "An employee looks for the right procedure among dozens of documents and versions.",
+          "tool": "An assistant finds the relevant passage in the documents this employee can access and cites its source.",
+          "control": "The employee reads the source before acting. The assistant says when it cannot find the information, and access rights stay those of your tools.",
+          "measure": "Time to find an answer, share of answers whose source is judged correct."
+        },
+        "support": {
+          "title": "Customer service",
+          "situation": "Requests arrive by email, form or messaging, and someone sorts them by hand before replying.",
+          "tool": "Requests are grouped by topic; the tool drafts a reply from information you have approved.",
+          "control": "The agent reviews, edits and decides whether to send. Sensitive cases go straight to them.",
+          "measure": "Time to first reply, share of replies approved without changes.",
+          "reference": "SCPB Commercial: emails drafted by AI, approved by a person before sending."
+        },
+        "software": {
+          "title": "AI inside your business software",
+          "situation": "Your application already holds the files, but finding information or summarising a file takes time.",
+          "tool": "A first, focused feature is added to your application: natural-language search, file summaries or data extraction.",
+          "control": "A few users test the feature first. You then decide whether to keep it, adjust it or stop it.",
+          "measure": "Time to process a file, actual use of the feature, user feedback."
+        }
+      }
+    },
+    "faq": {
+      "eyebrow": "Frequently asked questions",
+      "title": "Before you describe your task",
+      "items": [
+        {
+          "question": "Can we keep our current software?",
+          "answer": "In most cases, yes. If your software offers an API, an export or access to its database, the new feature connects to it and your teams keep working in their usual tool. If it is closed, we tell you during the assessment and look at an intermediate option, such as a file exchange, before discussing a replacement."
+        },
+        {
+          "question": "Do we need well-organised data first?",
+          "answer": "No, not to get started. Testing on a sample of your files shows what can be used as it is and what needs to be sorted or completed first. If documents are unreadable or too scattered, we tell you before any development."
+        },
+        {
+          "question": "Who approves the results?",
+          "answer": "Your teams. Sensitive steps, such as an accounting entry, a message sent to a customer or a decision on a file, go through human approval. The tool prepares; the person decides."
+        },
+        {
+          "question": "How do we know whether the project is worth the investment?",
+          "answer": "We first record how you work today on a few indicators: minutes of data entry per file, processing time, correction rate. The same indicators are measured during the test. Together with the recurring costs (subscriptions, hosting, maintenance), you decide on figures measured in your own business, not on a promise."
+        },
+        {
+          "question": "Is a simple automatic rule sometimes enough?",
+          "answer": "Yes, and often. Sorting files by name, sending a reminder on a fixed date or copying data from one tool to another does not require artificial intelligence. In that case, we suggest standard automation, which is simpler and cheaper."
+        },
+        {
+          "question": "Do we need to send our documents for a first conversation?",
+          "answer": "No. Describe the task, the tool you use and how often: that is enough for a first conversation. If a sample becomes necessary for a test, we agree together on its content and on how to protect confidential information."
+        }
+      ],
+      "ruleLink": "Process automation and tool integration, without AI",
+      "ruleIntro": "Is a rule enough for your task?"
     }
   },
   "about": {

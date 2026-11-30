@@ -8,6 +8,7 @@ import { IaFormLink } from "@/components/sections/ia/IaPreselect";
 import {
   IaConstat,
   IaDemonstrations,
+  IaFaq,
   IaMethod,
   IaProfiles,
   IaProjectCta,
@@ -16,6 +17,7 @@ import {
   IaSolutions,
   IaTechnologies,
   IaTrust,
+  IaUseCases,
 } from "@/components/sections/ia/IaSections";
 import { Button } from "@/components/ui/Button";
 import { Breadcrumb } from "@/components/ui/Misc";
@@ -24,19 +26,22 @@ import { IA_ANCHORS } from "@/data/ia";
 import { buildMetadata } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations("seo.service-ia-automatisation");
+  // Comme les autres pages : titre et chapô affichés pour l'Open Graph ; le title et la
+  // description de recherche viennent de `seo.service-ia-automatisation` (buildMetadata).
+  const t = await getTranslations("ia.hero");
   return buildMetadata({
     title: t("title"),
-    description: t("description"),
+    description: t("lead"),
     href: "/services/ia-automatisation",
   });
 }
 
 /**
  * Offre « IA & Automatisation » (docs/DESIGN.md §7 v3.2) : Figma desktop 508:32074, mobile
- * 523:26110, tablette = mobile élargi. Hero → constat → pour qui → solutions → secteurs →
- * démonstrations (données fictives) → méthode → technologies → réalisations → confiance →
- * CTA et formulaire Projet IA. Aucun chiffre de productivité, aucun agent autonome.
+ * 523:26110, tablette = mobile élargi. Hero (texte du brief SEO du 30/11/2026) → constat →
+ * pour qui → cas d'usage → solutions → secteurs → démonstrations (données fictives) → méthode
+ * → technologies → réalisations → confiance → questions → CTA et formulaire Projet IA.
+ * Aucun chiffre de productivité, aucun agent autonome.
  */
 export default async function IaAutomationPage() {
   const t = await getTranslations("ia");
@@ -98,6 +103,7 @@ export default async function IaAutomationPage() {
       />
       <IaConstat />
       <IaProfiles />
+      <IaUseCases />
       <IaSolutions />
       <IaSectors />
       <IaDemonstrations />
@@ -105,6 +111,7 @@ export default async function IaAutomationPage() {
       <IaTechnologies />
       <IaRealisations />
       <IaTrust />
+      <IaFaq />
       <IaProjectCta />
     </>
   );

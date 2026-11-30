@@ -113,8 +113,31 @@ export const IA_LINKED_ETUDES = [
   "cocoatrack",
 ] as const;
 
+/**
+ * Cas d'usage (brief SEO du 30/11/2026) : usages possibles, pas des réalisations. Une référence
+ * n'est citée que si l'étude documente le même mécanisme (OCR validé, messages validés).
+ */
+export const IA_USE_CASES = [
+  { id: "documents", need: "automate", reference: "cocoatrack" },
+  { id: "search", need: "assistant" },
+  { id: "support", need: "assistant", reference: "scpb-commercial" },
+  { id: "software", need: "integrate" },
+] as const satisfies readonly { id: string; need: IaNeed; reference?: string }[];
+
+/** Pages de service qui renvoient vers l'offre (encart avant l'appel à l'action). */
+export const IA_LINKED_SERVICES = [
+  "logiciels-sur-mesure",
+  "transformation-digitale",
+  "automatisation-integration",
+] as const;
+
 /** Ancres de la page. */
-export const IA_ANCHORS = { form: "projet-ia", solutions: "solutions" } as const;
+export const IA_ANCHORS = {
+  form: "projet-ia",
+  solutions: "solutions",
+  useCases: "cas-usage",
+  faq: "questions",
+} as const;
 /** Événement de présélection du formulaire (bouton d'une solution, d'un profil, d'un secteur). */
 export const IA_PRESELECT_EVENT = "ziiiilo:ia-preselect";
 export type IaPreselect = { need?: IaNeed; sector?: IaSector };

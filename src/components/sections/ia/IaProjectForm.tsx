@@ -49,7 +49,7 @@ export type IaFormTexts = {
   sector: Labeled;
   need: { legend: string; options: Record<IaNeed, string> };
   tools: Labeled;
-  description: Labeled;
+  description: Labeled & { help: string };
   budget: Labeled;
   timeline: Labeled;
   consent: { before: string; link: string; after: string };
@@ -288,6 +288,7 @@ export function IaProjectForm({ texts, sectors }: { texts: IaFormTexts; sectors:
       <TextArea
         label={texts.description.label}
         placeholder={texts.description.placeholder}
+        help={texts.description.help}
         rows={4}
         error={err("description")}
         shakeKey={shake}
