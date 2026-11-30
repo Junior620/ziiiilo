@@ -1836,7 +1836,7 @@ Non appliqué volontairement : onglets des sections « Démonstrations » et « 
 - En-tête : le flou de la capsule est posé sur un pseudo-élément (`before:`). Un élément qui porte `backdrop-filter` devient la racine du fond de ses descendants ; posé sur la capsule, il empêchait le méga-menu (enfant de l’en-tête) de flouter la page derrière lui.
 - Verre sombre explicite sur les éléments flottants (cartes du hero, schéma IA, badge, puces, étiquettes, sélecteur de langue, carrousel) ; les cartes des sections sombres gardent leur fond et reçoivent seulement les contours renforcés (22–25 %), pour ne pas multiplier les flous sur mobile.
 - Barre d’action : `FloatingActions` (`src/components/layout/PageAids.tsx`), masquée en desktop et quand le clavier virtuel est ouvert ; le bouton « Haut de page » monte au-dessus d’elle. Le halo d’attention du bouton d’appel (§8 n° 17) disparaît avec lui.
-- Méga-menu : `src/components/layout/MegaMenu.tsx`, ouverture gérée par `useMegaMenu` dans `SiteHeader.tsx`. Textes (`nav.mega`) repris de Figma, rédigés par l’assistant Figma : **à valider**.
+- Méga-menu : `src/components/layout/MegaMenu.tsx`, ouverture gérée par `useMegaMenu` dans `SiteHeader.tsx`. Textes (`nav.mega`) repris de Figma, rédigés par l’assistant Figma, validés le 30/11/2026.
 - Carrousel : `src/components/ui/CarouselControls.tsx` (position suivie au défilement, boutons désactivés aux extrémités).
 - Tests : `tests/e2e/verre.spec.ts`.
 
