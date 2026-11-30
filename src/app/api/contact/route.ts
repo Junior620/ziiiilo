@@ -8,6 +8,9 @@ import {
   type IaProjectData,
 } from "@/lib/contact";
 import fr from "@/content/fr.json";
+import { buildRequestMail } from "@/lib/email/request-mail";
+
+type Locale = "fr" | "en";
 
 /**
  * POST /api/contact : envoi du formulaire de contact (docs/DESIGN.md §9).
@@ -54,52 +57,48 @@ async function isRateLimited(ip: string): Promise<boolean> {
 }
 
 const labels = fr.contact.form;
-const escape = (s: string) =>
-  s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
-
-type Row = [string, string | undefined];
-
-function mail(rows: Row[], message: string, subject: string) {
-  const filled = rows.filter((r): r is [string, string] => !!r[1]);
-  const text = [...filled.map(([k, v]) => `${k} : ${v}`), "", message].join("\n");
-  const html = `<table cellpadding="6">${filled
-    .map(([k, v]) => `<tr><th align="left">${escape(k)}</th><td>${escape(v)}</td></tr>`)
-    .join("")}</table><p style="white-space:pre-wrap">${escape(message)}</p>`;
-  return { text, html, subject };
-}
 
 /** Langue de la page d'envoi : une demande venue de /en appelle une réponse en anglais. */
-const tagOf = (locale: string) => (locale === "en" ? " [EN]" : "");
+const tagOf = (locale: Locale) => (locale === "en" ? " [EN]" : "");
 
-function render(data: ContactData, locale: string) {
-  const types = data.projectTypes.map((t) => labels.projectTypes.options[t]).join(", ");
-  const rows: Row[] = [
-    [labels.name.label, data.name],
-    [labels.company.label, data.company],
-    [labels.email.label, data.email],
-    [labels.phone.label, data.phone],
-    [labels.projectTypes.legend, types],
-    [labels.budget.label, data.budget],
-    [labels.timeline.label, data.timeline],
-  ];
-  return mail(rows, data.message, `Nouvelle demande de projet${tagOf(locale)} : ${data.name}`);
+function render(data: ContactData, locale: Locale) {
+  return buildRequestMail({
+    kind: "contact",
+    locale,
+    subject: `Nouvelle demande de projet${tagOf(locale)} : ${data.name}`,
+    person: data,
+    labels: { email: labels.email.label, phone: labels.phone.label },
+    chipsLabel: labels.projectTypes.legend,
+    chips: data.projectTypes.map((t) => labels.projectTypes.options[t]),
+    details: [
+      [labels.budget.label, data.budget],
+      [labels.timeline.label, data.timeline],
+    ],
+    messageLabel: labels.message.label,
+    message: data.message,
+  });
 }
 
 const ia = fr.ia;
 
-function renderIa(data: IaProjectData, locale: string) {
-  const rows: Row[] = [
-    [ia.form.name.label, data.name],
-    [ia.form.company.label, data.company],
-    [ia.form.email.label, data.email],
-    [ia.form.phone.label, data.phone],
-    [ia.form.sector.label, ia.sectors.items[data.sector].label],
-    [ia.form.need.legend, ia.form.need.options[data.need]],
-    [ia.form.tools.label, data.tools],
-    [ia.form.budget.label, data.budget],
-    [ia.form.timeline.label, data.timeline],
-  ];
-  return mail(rows, data.description, `Nouvelle demande Projet IA${tagOf(locale)} : ${data.name}`);
+function renderIa(data: IaProjectData, locale: Locale) {
+  return buildRequestMail({
+    kind: "ia",
+    locale,
+    subject: `Nouvelle demande Projet IA${tagOf(locale)} : ${data.name}`,
+    person: data,
+    labels: { email: ia.form.email.label, phone: ia.form.phone.label },
+    chipsLabel: ia.form.need.legend,
+    chips: [ia.form.need.options[data.need]],
+    details: [
+      [ia.form.sector.label, ia.sectors.items[data.sector].label],
+      [ia.form.tools.label, data.tools],
+      [ia.form.budget.label, data.budget],
+      [ia.form.timeline.label, data.timeline],
+    ],
+    messageLabel: ia.form.description.label,
+    message: data.description,
+  });
 }
 
 export async function POST(request: Request) {
@@ -133,7 +132,7 @@ export async function POST(request: Request) {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.CONTACT_FROM_EMAIL;
   const to = process.env.CONTACT_TO_EMAIL || site.contact.email;
-  const locale = (body as { locale?: unknown }).locale === "en" ? "en" : "fr";
+  const locale: Locale = (body as { locale?: unknown }).locale === "en" ? "en" : "fr";
   const message = isIa
     ? renderIa(parsed.data as IaProjectData, locale)
     : render(parsed.data as ContactData, locale);
