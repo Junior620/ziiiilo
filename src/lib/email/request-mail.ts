@@ -1,6 +1,5 @@
 import { site } from "@/config/site";
 import {
-  badge,
   button,
   buttons,
   C,
@@ -29,6 +28,8 @@ export type RequestMail = {
   /** Types de projet ou besoin. */
   chipsLabel: string;
   chips: string[];
+  /** Sujet court pour l'objet (besoin IA abrégé) ; par défaut, les choix du formulaire. */
+  topic?: string;
   /** Autres réponses (secteur, outils, budget, délai) ; les vides sont omises. */
   details: [string, string | undefined][];
   messageLabel: string;
@@ -60,15 +61,17 @@ export function sentAt(date = new Date()) {
 export const firstName = (name: string) => name.trim().split(/\s+/)[0] ?? name;
 
 /**
- * Objet pensé pour retrouver une demande plus tard : nature, langue, entreprise (sinon nom),
- * choix du formulaire, référence. Ex. « [Demande de projet] Coopérative Exemple · Site web,
- * Application mobile · ZL-261130-4RQP ».
+ * Objet court, lisible sur téléphone et utile pour retrouver une demande : nature (et [EN] si
+ * la réponse est attendue en anglais), sujet, entreprise (sinon nom), référence.
+ * Ex. « [Projet IA] Intégration à un logiciel · Coopérative Exemple · ZL-261130-JN4T ».
  */
-export function requestSubject(m: Pick<RequestMail, "kind" | "locale" | "person" | "chips" | "reference">) {
+export function requestSubject(
+  m: Pick<RequestMail, "kind" | "locale" | "person" | "chips" | "topic" | "reference">,
+) {
   const kind = m.kind === "ia" ? "[Projet IA]" : "[Demande de projet]";
-  const lang = m.locale === "en" ? " [EN]" : "";
+  const lang = m.locale === "en" ? "[EN]" : "";
   const who = m.person.company?.trim() || m.person.name;
-  return `${kind}${lang} ${who} · ${m.chips.join(", ")} · ${m.reference}`;
+  return `${kind}${lang} ${m.topic ?? m.chips.join(", ")} · ${who} · ${m.reference}`;
 }
 
 export function buildRequestMail(m: RequestMail) {
@@ -76,10 +79,14 @@ export function buildRequestMail(m: RequestMail) {
   const subject = requestSubject(m);
   const page = `${site.url}${PAGES[m.kind][m.locale]}`;
   const date = sentAt();
-  const origin = m.kind === "ia" ? "Nouvelle demande Projet IA" : "Nouvelle demande de projet";
+  const origin = m.kind === "ia" ? "Nouvelle demande de projet IA" : "Nouvelle demande de projet";
   const replyHref = `mailto:${person.email}?subject=${encodeURIComponent(`Re: ${subject}`)}`;
   const details = m.details.filter((d): d is [string, string] => !!d[1]?.trim());
-  const contact: [string, string][] = [[m.labels.email, link(`mailto:${person.email}`, person.email)]];
+  const language = m.locale === "en" ? "Anglais" : "Français";
+  const contact: [string, string][] = [
+    ["Langue de réponse", language],
+    [m.labels.email, link(`mailto:${person.email}`, person.email)],
+  ];
   if (person.phone) contact.push([m.labels.phone, link(telHref(person.phone), person.phone)]);
 
   // Ordre de lecture : qui, son besoin, le projet, puis comment lui répondre.
@@ -87,9 +94,9 @@ export function buildRequestMail(m: RequestMail) {
   const body = [
     `<tr><td style="font-family:${FONT};font-size:26px;font-weight:700;line-height:32px;color:${C.text}">${escape(person.name)}</td></tr>`,
     person.company
-      ? `<tr><td style="padding-top:4px;font-family:${FONT};font-size:17px;font-weight:600;line-height:23px;color:${C.textSecondary}">${escape(person.company)}</td></tr>`
+      ? `<tr><td class="muted" style="padding-top:4px;font-family:${FONT};font-size:17px;font-weight:600;line-height:23px;color:${C.textSecondary}">${escape(person.company)}</td></tr>`
       : "",
-    `<tr><td style="padding-top:6px;font-family:${FONT};font-size:13px;line-height:18px;color:${C.textMuted}">Reçue le ${escape(date)} · Réf. <span style="font-family:Consolas,Menlo,monospace;font-weight:700;color:${C.text}">${escape(m.reference)}</span></td></tr>`,
+    `<tr><td class="muted" style="padding-top:6px;font-family:${FONT};font-size:13px;line-height:18px;color:${C.textMuted}">Reçue le ${escape(date)} · Réf. <span style="font-family:Consolas,Menlo,monospace;font-weight:700;white-space:nowrap;color:${C.text}">${escape(m.reference)}</span></td></tr>`,
     sectionTitle("Son besoin"),
     messageBox(m.message),
     sectionTitle("Le projet"),
@@ -106,7 +113,7 @@ export function buildRequestMail(m: RequestMail) {
     lang: "fr",
     title: subject,
     preheader: `${m.chips.join(", ")} · ${m.message.trim().slice(0, 90)}`,
-    headerRight: `${escape(origin)}${m.locale === "en" ? badge("EN") : ""}`,
+    headerRight: escape(origin),
     body: body.join(""),
     footer: [
       `Demande envoyée depuis ${link(page, page.replace(/^https:\/\//, ""))}.`,
@@ -116,7 +123,7 @@ export function buildRequestMail(m: RequestMail) {
   });
 
   const lines = [
-    `${origin.toUpperCase()}${m.locale === "en" ? " [EN]" : ""}`,
+    origin.toUpperCase(),
     "",
     person.name,
     ...(person.company ? [person.company] : []),
@@ -130,6 +137,7 @@ export function buildRequestMail(m: RequestMail) {
     ...details.map(([k, v]) => `${k} : ${v}`),
     "",
     `RÉPONDRE À ${firstName(person.name).toUpperCase()}`,
+    `Langue de réponse : ${language}`,
     `${m.labels.email} : ${person.email}`,
     ...(person.phone ? [`${m.labels.phone} : ${person.phone}`] : []),
     "",

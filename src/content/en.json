@@ -2089,6 +2089,15 @@
           "app": "I want to build an AI application",
           "unsure": "I don’t know which solution to choose yet",
           "other": "Other"
+        },
+        "short": {
+          "automate": "Task automation",
+          "integrate": "Integration into software",
+          "assistant": "AI assistant",
+          "data": "Use of data",
+          "app": "AI application",
+          "unsure": "Solution to be defined",
+          "other": "Other need"
         }
       },
       "tools": {

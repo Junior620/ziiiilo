@@ -22,6 +22,7 @@ export const C = {
   text: "#0b1630", // --primitive-gray-900 (--color-text-primary)
   textSecondary: "#4a5670", // --primitive-gray-600
   textMuted: "#5f6c86", // --primitive-gray-500
+  mutedDark: "#b6c1d2", // --primitive-gray-300 (textes secondaires en mode sombre)
   border: "#e7ecf3", // --primitive-gray-100
   subtle: "#f8fafd", // --primitive-gray-25
   white: "#ffffff",
@@ -73,7 +74,7 @@ export function paragraph(html: string, extra = "") {
 /** Liste libellé / valeur sans traits : libellé discret, valeur en gras. `valueHtml` déjà échappé. */
 export function rows(items: [string, string][]) {
   const row = ([label, valueHtml]: [string, string]) =>
-    `<tr><td class="lbl" width="140" valign="top" style="padding:6px 12px 6px 0;font-family:${FONT};font-size:14px;line-height:21px;color:${C.textMuted}">${escape(label)}</td><td valign="top" style="padding:6px 0;font-family:${FONT};font-size:15px;font-weight:600;line-height:21px;color:${C.text}">${valueHtml}</td></tr>`;
+    `<tr><td class="lbl muted" width="140" valign="top" style="padding:6px 12px 6px 0;font-family:${FONT};font-size:14px;line-height:21px;color:${C.textMuted}">${escape(label)}</td><td class="val" valign="top" style="padding:6px 0;word-break:break-word;font-family:${FONT};font-size:15px;font-weight:600;line-height:21px;color:${C.text}">${valueHtml}</td></tr>`;
   return `<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${items.map(row).join("")}</table></td></tr>`;
 }
 
@@ -97,10 +98,6 @@ export function messageBox(text: string) {
   return `<tr><td bgcolor="${C.subtle}" style="background:${C.subtle};border-left:4px solid ${C.orange};border-radius:0 8px 8px 0;padding:18px 20px;font-family:${FONT};font-size:16px;line-height:25px;color:${C.text}">${html}</td></tr>`;
 }
 
-export function badge(label: string) {
-  return `<span style="display:inline-block;margin-left:6px;padding:4px 10px;border-radius:999px;background:${C.orange};color:${C.header};font-family:${FONT};font-size:12px;font-weight:700;line-height:16px">&nbsp;${escape(label)}&nbsp;</span>`;
-}
-
 /**
  * Cadre complet : en-tête bleu nuit (logo blanc publié sur le site, jamais recoloré), filet
  * orange, violet et cyan, carte blanche (`body` : lignes de tableau), pied de page.
@@ -122,13 +119,22 @@ export function frame(o: {
 <meta name="supported-color-schemes" content="light">
 <title>${escape(o.title)}</title>
 <style>
-@media (max-width:480px){.pad{padding-left:20px!important;padding-right:20px!important}.lbl{width:100px!important}}
+/* Téléphone : cadre extérieur réduit, libellé au-dessus de la valeur (une seule colonne). */
+@media (max-width:480px){
+.outer{padding:8px 4px!important}
+.pad{padding-left:18px!important;padding-right:18px!important}
+.lbl,.val{display:block!important;width:auto!important}
+.lbl{padding:10px 0 0!important}
+.val{padding:2px 0 6px!important}
+}
+/* Mode sombre d'Outlook (attribut data-ogsc) : textes secondaires éclaircis pour rester lisibles. */
+[data-ogsc] .muted{color:${C.mutedDark}!important}
 </style>
 </head>
 <body style="margin:0;padding:0;background:${C.page}">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent">${escape(o.preheader)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${C.page}">
-<tr><td align="center" style="padding:32px 12px">
+<tr><td class="outer" align="center" style="padding:32px 12px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px">
 
 <tr><td class="pad" style="background:${C.header};border-radius:16px 16px 0 0;padding:16px 32px">
@@ -148,7 +154,7 @@ ${o.body}
 </table>
 </td></tr>
 
-<tr><td class="pad" style="padding:20px 32px 0;font-family:${FONT};font-size:12px;line-height:18px;color:${C.textMuted};text-align:center">
+<tr><td class="pad muted" style="padding:20px 32px 0;font-family:${FONT};font-size:12px;line-height:18px;color:${C.textMuted};text-align:center">
 ${o.footer}
 </td></tr>
 

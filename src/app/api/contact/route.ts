@@ -105,6 +105,7 @@ function renderIa(data: IaProjectData, locale: Locale, reference: string) {
     labels: { email: ia.form.email.label, phone: ia.form.phone.label },
     chipsLabel: ia.form.need.legend,
     chips: [ia.form.need.options[data.need]],
+    topic: ia.form.need.short[data.need],
     details: [
       [ia.form.sector.label, ia.sectors.items[data.sector].label],
       [ia.form.tools.label, data.tools],

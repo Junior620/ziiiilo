@@ -2124,6 +2124,15 @@
           "app": "Je souhaite développer une application IA",
           "unsure": "Je ne sais pas encore quelle solution choisir",
           "other": "Autre"
+        },
+        "short": {
+          "automate": "Automatisation de tâches",
+          "integrate": "Intégration à un logiciel",
+          "assistant": "Assistant IA",
+          "data": "Exploitation des données",
+          "app": "Application IA",
+          "unsure": "Solution à définir",
+          "other": "Autre besoin"
         }
       },
       "tools": {
