@@ -141,12 +141,11 @@ export function ContactForm() {
         aria-labelledby={`${uid}-title`}
         className="flex flex-col gap-20 tablet:gap-24"
       >
-        <div className="flex flex-col gap-8">
-          <h2 id={`${uid}-title`} className="hidden text-text-primary text-h3 tablet:block">
-            {t("form.title")}
-          </h2>
-          <p className="text-text-secondary text-body-s">{t("form.required")}</p>
-        </div>
+        {/* Pas de mention « tous les champs sont obligatoires » (retirée le 02/12/2026) : les champs
+            facultatifs le disent, et un envoi incomplet met les champs manquants en erreur. */}
+        <h2 id={`${uid}-title`} className="hidden text-text-primary text-h3 tablet:block">
+          {t("form.title")}
+        </h2>
 
         {hasErrors && submitCount > 0 && (
           <div>

@@ -3048,7 +3048,6 @@
     },
     "form": {
       "title": "Your project",
-      "required": "All fields are required unless marked “optional”.",
       "optional": "(optional)",
       "name": {
         "label": "Full name",

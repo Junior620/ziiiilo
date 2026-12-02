@@ -3314,7 +3314,6 @@
     },
     "form": {
       "title": "Votre projet",
-      "required": "Tous les champs sont obligatoires, sauf mention « facultatif ».",
       "optional": "(facultatif)",
       "name": {
         "label": "Nom et prénom",
