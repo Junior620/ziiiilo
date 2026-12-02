@@ -10,6 +10,8 @@ import { cn } from "@/lib/cn";
  * pagination en verre « Carte sur fond sombre ». La liste reste défilable au doigt ; la position
  * est annoncée aux lecteurs d'écran (« Solution 1 sur 8 »). `targetId` = id de la liste.
  * Libellés fournis par la page (rendue côté serveur) : `position` contient {current} et {total}.
+ * Quand plusieurs cartes tiennent à l'écran, seules les positions atteignables sont comptées
+ * (8 cartes, 3 visibles : 6 positions), recalculées au redimensionnement.
  */
 export function CarouselControls({
   targetId,
@@ -24,6 +26,7 @@ export function CarouselControls({
 }) {
   const reduce = useReducedMotion();
   const [index, setIndex] = useState(0);
+  const [stops, setStops] = useState(count);
 
   const list = useCallback(() => document.getElementById(targetId), [targetId]);
 
@@ -35,21 +38,32 @@ export function CarouselControls({
       raf = 0;
       const pad = parseFloat(getComputedStyle(el).paddingLeft) || 0;
       const items = Array.from(el.children) as HTMLElement[];
+      if (!items.length) return;
+      // Positions atteignables : cartes dont le bord gauche peut venir au début de la liste, plus la fin.
+      const max = el.scrollWidth - el.clientWidth;
+      const reachable = Math.min(
+        items.length,
+        items.filter((item) => item.offsetLeft - pad < max - 2).length + 1,
+      );
       let best = 0;
-      items.forEach((item, i) => {
+      items.slice(0, reachable).forEach((item, i) => {
         const d = Math.abs(item.offsetLeft - pad - el.scrollLeft);
         if (d < Math.abs(items[best].offsetLeft - pad - el.scrollLeft)) best = i;
       });
       // En fin de course, la dernière carte peut ne pas atteindre le bord gauche.
-      if (el.scrollLeft + el.clientWidth >= el.scrollWidth - 2) best = items.length - 1;
+      if (el.scrollLeft >= max - 2) best = reachable - 1;
+      setStops(reachable);
       setIndex(best);
     };
     const onScroll = () => {
       if (!raf) raf = requestAnimationFrame(update);
     };
     el.addEventListener("scroll", onScroll, { passive: true });
+    const resize = new ResizeObserver(onScroll);
+    resize.observe(el);
     return () => {
       el.removeEventListener("scroll", onScroll);
+      resize.disconnect();
       cancelAnimationFrame(raf);
     };
   }, [list]);
@@ -79,7 +93,7 @@ export function CarouselControls({
         <ArrowLeft aria-hidden size={20} strokeWidth={1.75} />
       </button>
       <div className="flex items-center gap-6 rounded-full glass-dark px-14 py-12">
-        {Array.from({ length: count }, (_, i) => (
+        {Array.from({ length: stops }, (_, i) => (
           <span
             key={i}
             aria-hidden
@@ -90,13 +104,13 @@ export function CarouselControls({
           />
         ))}
         <span aria-live="polite" className="sr-only">
-          {labels.position.replace("{current}", String(index + 1)).replace("{total}", String(count))}
+          {labels.position.replace("{current}", String(index + 1)).replace("{total}", String(stops))}
         </span>
       </div>
       <button
         type="button"
         onClick={() => go(index + 1)}
-        disabled={index === count - 1}
+        disabled={index >= stops - 1}
         aria-controls={targetId}
         aria-label={labels.next}
         className={button}

@@ -355,6 +355,11 @@
       "description": "Two products developed by ZIIIILO and ten client projects. Four projects are highlighted; the full set is presented in the portfolio.",
       "featured": "Four highlighted projects",
       "others": "Other projects",
+      "carousel": {
+        "previous": "Previous project",
+        "next": "Next project",
+        "position": "Project {current} of {total}"
+      },
       "note": "Concept mock-ups and illustrative data, except STE-SCPB, Golden Beans SA, Agora Film Invest, the African Medicines Institute and the Ninety One Foot Academy website (real screenshots). MatchLab and CocoaTrack screens: mock-ups with fictitious data. SCPB Commercial status to be confirmed.",
       "all": "See our work"
     },

@@ -366,6 +366,11 @@
       "description": "Deux produits développés par ZIIIILO et dix réalisations clients. Quatre projets mis en avant ; l’ensemble est présenté dans le portfolio.",
       "featured": "Quatre réalisations mises en avant",
       "others": "Autres réalisations",
+      "carousel": {
+        "previous": "Réalisation précédente",
+        "next": "Réalisation suivante",
+        "position": "Réalisation {current} sur {total}"
+      },
       "note": "Maquettes conceptuelles et données d’illustration, sauf STE-SCPB, Golden Beans SA, Agora Film Invest, l’Institut Africain du Médicament et le site de Ninety One Foot Academy (captures réelles). Écrans MatchLab et CocoaTrack : maquettes à données fictives. Statut de SCPB Commercial à confirmer.",
       "all": "Voir nos réalisations"
     },
