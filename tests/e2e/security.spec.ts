@@ -53,7 +53,7 @@ test("CSP : aucune violation sur les pages principales", async ({ page }) => {
     await page.goto(path, { waitUntil: "networkidle" });
     violations.push(...(await page.evaluate(() => (window as unknown as { __csp?: string[] }).__csp ?? [])));
   }
-  // Mesure d'audience acceptée : le script Vercel Analytics doit passer la CSP.
+  // Mesure d’audience acceptée : Vercel Analytics et la balise Google doivent passer la CSP.
   await page.goto("/", { waitUntil: "networkidle" });
   await page.getByRole("button", { name: "Tout accepter" }).click();
   await page.goto("/contact", { waitUntil: "networkidle" });

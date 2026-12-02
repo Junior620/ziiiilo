@@ -6,20 +6,28 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 /**
  * Content-Security-Policy (audit de sécurité du 30/11/2026), en production seulement : `next dev`
  * a besoin d'`eval`. Tout vient du domaine lui-même (polices, images, Vercel Web Analytics servi
- * sous /_vercel). `'unsafe-inline'` reste nécessaire aux scripts en ligne de Next (flux RSC), au
- * script de démarrage et au JSON-LD : des nonces rendraient toutes les pages dynamiques.
- * La politique bloque malgré tout tout script ou ressource venant d'un autre site, les iframes,
+ * sous /_vercel), sauf la balise Google, chargée après accord « Mesure d'audience » (domaines
+ * Google Analytics 4 listés par Google pour la CSP). `'unsafe-inline'` reste nécessaire aux
+ * scripts en ligne de Next (flux RSC), au script de démarrage et au JSON-LD : des nonces
+ * rendraient toutes les pages dynamiques. La politique bloque malgré tout tout autre script
+ * ou ressource venant d'un autre site, les iframes,
  * les plugins, et l'envoi de formulaires ailleurs.
  */
+const GOOGLE = {
+  script: "https://*.googletagmanager.com",
+  img: "https://*.google-analytics.com https://*.googletagmanager.com",
+  connect: "https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com",
+};
+
 const CSP =
   process.env.NODE_ENV === "production"
     ? [
         "default-src 'self'",
-        "script-src 'self' 'unsafe-inline'",
+        `script-src 'self' 'unsafe-inline' ${GOOGLE.script}`,
         "style-src 'self' 'unsafe-inline'",
-        "img-src 'self' data: blob:",
+        `img-src 'self' data: blob: ${GOOGLE.img}`,
         "font-src 'self' data:",
-        "connect-src 'self'",
+        `connect-src 'self' ${GOOGLE.connect}`,
         "media-src 'self'",
         "worker-src 'self' blob:",
         "manifest-src 'self'",

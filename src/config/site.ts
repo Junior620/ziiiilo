@@ -49,12 +49,24 @@ export const site = {
     emailService: "Resend (Resend, Inc., États-Unis)",
     /** À configurer avant mise en ligne (texte à valider par un juriste). */
     retention: "",
-    /** Activé le 30/11/2026, chargé seulement avec l'accord du visiteur (ConsentedAnalytics). */
-    analyticsTool: "Vercel Web Analytics (Vercel Inc., États-Unis), sans cookie",
+    /**
+     * Outils de mesure déclarés dans les pages légales, chargés seulement avec l'accord du
+     * visiteur (ConsentedAnalytics) : Vercel Web Analytics (30/11/2026), Google Analytics (02/12/2026).
+     */
+    analyticsTool:
+      "Vercel Web Analytics (Vercel Inc., États-Unis), sans cookie ; Google Analytics (Google LLC, États-Unis), cookies _ga et _ga_*",
     /** Cookie de langue posé au clic sur le sélecteur FR / EN (src/i18n/preference.ts). */
     localeCookie: "ziiiilo-langue : langue choisie avec le sélecteur FR / EN, conservée 12 mois",
     governingLaw: "",
     updatedAt: "",
+  },
+
+  analytics: {
+    /**
+     * Balise Google du flux Web GA4 « ziiiilo.tech » (ajoutée le 02/12/2026). Vide = rien chargé.
+     * Chargée seulement après accord « Mesure d'audience » (src/components/cookies/GoogleTag.tsx).
+     */
+    googleTagId: "GTM-M3ZLFNWL",
   },
 
   features: {
