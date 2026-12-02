@@ -48,6 +48,7 @@ Vérification automatique de toutes les pages Desktop (35 écrans), Mobile (35) 
 ### À corriger ou compléter (non bloquant)
 
 - ✅ Corrigé (v2.7) — Réalisations : 4 blocs à la une (FleetRent, CocoaTrack, STE-SCPB, Ninety One Foot Academy), libellé « Autres réalisations », puis les 7 autres en grille, sans doublon. Même ordre sur mobile. Anciens blocs et cartes rangés dans le cadre « Archive — Réalisations desktop … » (à ne pas coder). Les 5 cartes sans visuel ont reçu la couverture de leur ancien bloc.
+- Décision du propriétaire (02/12/2026) — Accueil, « Autres réalisations » : 4 cartes compactes au plus, le reste est dans le portfolio (bouton « Voir nos réalisations »). Choix : Prévisions Cacao & Robusta, Institut Africain du Médicament, Golden Beans SA, DocCloud (`HOME_OTHERS`, `src/components/sections/home/Realisations.tsx`). Carrousel aimanté sur mobile et tablette (contrôles en verre de la page IA), rangée de 4 sur desktop ; 48 px (mobile) et 80 px (desktop) entre les vedettes et ce titre. Les maquettes Figma (7 en grille) ne sont pas mises à jour.
 - ✅ Corrigé — état vide de la grille masqué et annoté : à n’afficher que si un filtre ne renvoie aucun résultat.
 - ✅ Corrigé — Contact mobile : « 07d — saisie en cours et champs valides » et « 07e — envoi en cours » ; dans le prototype, 07d → 07e → confirmation (07c) après 1,2 s.
 - ✅ Corrigé — parcours « 03 · Découverte FleetRent — Mobile » ajouté.
@@ -1590,7 +1591,7 @@ Les cadres mobile et tablette portent le même nom sur les pages « 03 - Site Mo
 
 ### Liens entre les pages
 
-- **Accueil** → détails des services, FleetRent et DocCloud, les 4 réalisations mises en avant et les 7 tuiles compactes (études), CTA final vers `/contact`.
+- **Accueil** → détails des services, FleetRent et DocCloud, les 4 réalisations mises en avant et 4 tuiles compactes (études ; décision du 02/12/2026), CTA final vers `/contact`.
 - **Services** → « Voir le détail du service » vers chaque `/services/[slug]`. **Détail service** → retour aux services, exemples de réalisations liées, CTA vers `/contact`.
 - **Solutions** → FleetRent et DocCloud. **Réalisations** → chaque étude ; la carte FleetRent pointe vers `/solutions/fleetrent`, la carte DocCloud vers `/solutions/doccloud`.
 - **Étude de réalisation** → retour à `/realisations`, site du client dans un nouvel onglet quand il existe (jamais pour CocoaTrack ni SCPB Survey), CTA vers `/contact`.

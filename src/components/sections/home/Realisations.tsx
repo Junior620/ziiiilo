@@ -15,9 +15,21 @@ export const CARD_IMAGES: Record<string, string> = {
 };
 
 /**
+ * « Autres réalisations » de l'accueil : 4 au plus, le reste est dans le portfolio (bouton
+ * « Voir nos réalisations »), choix du 02/12/2026. Projets en ligne ou en production qui
+ * complètent les vedettes (data et IA, santé, export B2B), plus le second produit ZIIIILO.
+ */
+const HOME_OTHERS = [
+  "previsions-cacao-robusta",
+  "institut-africain-du-medicament",
+  "golden-beans",
+  "doccloud",
+] as const;
+
+/**
  * Section : Nos réalisations (Figma 12:305 desktop, 22:283 mobile) : 4 réalisations mises en avant
- * (cartes vedettes), les autres en carrousel de cartes compactes (1 visible sur mobile, 2 sur
- * tablette, 3 sur desktop), mention des maquettes et lien vers le portfolio.
+ * (cartes vedettes), 4 autres en cartes compactes (carrousel sur mobile et tablette, rangée de 4
+ * sur desktop), mention des maquettes et lien vers le portfolio.
  * Les cartes masquées (`published: false`, ex. CocoaTrack sans accord) disparaissent d'elles-mêmes.
  */
 export async function HomeRealisations() {
@@ -26,7 +38,7 @@ export async function HomeRealisations() {
   const a11y = await getTranslations("a11y");
   const featured = getFeaturedRealisations();
   const all = getRealisations();
-  const others = all.filter((r) => !r.featured);
+  const others = HOME_OTHERS.flatMap((slug) => all.filter((r) => r.slug === slug && !r.featured));
 
   return (
     <section
@@ -74,23 +86,24 @@ export async function HomeRealisations() {
             </ul>
           </div>
 
-          {/* Carrousel aimanté : contrôles à droite du titre (tablette, desktop), sous la liste (mobile) */}
+          {/* Carrousel aimanté sur mobile (contrôles sous la liste) et tablette (à droite du titre) ;
+              rangée de 4 sur desktop, sans contrôles. */}
           <div className="grid gap-y-24 tablet:grid-cols-[minmax(0,1fr)_auto] tablet:items-end tablet:gap-x-24">
             <h3 className="text-overline text-accent-cyan">{t("others")}</h3>
             <CarouselControls
               targetId="realisations-autres"
               count={others.length}
               labels={t.raw("carousel") as { previous: string; next: string; position: string }}
-              className="order-last tablet:order-none"
+              className="order-last tablet:order-none desktop:hidden"
             />
             <ul
               id="realisations-autres"
-              className="scrollbar-none flex min-w-0 snap-x snap-mandatory gap-16 overflow-x-auto max-tablet:-mx-(--container-gutter) max-tablet:scroll-px-(--container-gutter) max-tablet:px-(--container-gutter) tablet:col-span-2 desktop:gap-24"
+              className="scrollbar-none flex min-w-0 snap-x snap-mandatory gap-16 overflow-x-auto max-tablet:-mx-(--container-gutter) max-tablet:scroll-px-(--container-gutter) max-tablet:px-(--container-gutter) tablet:col-span-2 desktop:grid desktop:grid-cols-4 desktop:gap-24 desktop:overflow-visible"
             >
               {others.map((r) => (
                 <li
                   key={r.slug}
-                  className="flex w-[min(20rem,85vw)] shrink-0 snap-start tablet:w-[calc((100%_-_var(--space-16))/2)] desktop:w-[calc((100%_-_2*var(--space-24))/3)]"
+                  className="flex w-[min(20rem,85vw)] shrink-0 snap-start tablet:w-[calc((100%_-_var(--space-16))/2)] desktop:w-auto"
                 >
                   <CompactRealisationCard
                     realisation={r}
