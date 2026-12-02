@@ -1,0 +1,2 @@
+# Racine pnpm propre à video/ : isole ce projet du workspace du site.
+packages: []

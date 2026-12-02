@@ -1,0 +1,30 @@
+{
+  "name": "ziiiilo-video",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Films de motion design ZIIIILO (Remotion). Projet isolé du site.",
+  "scripts": {
+    "tokens": "node scripts/sync-tokens.mjs",
+    "studio": "node scripts/sync-tokens.mjs && remotion studio src/index.ts --port 3100",
+    "render": "node scripts/render.mjs",
+    "render:all": "node scripts/render.mjs all",
+    "check": "node scripts/check.mjs",
+    "srt": "node scripts/srt.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "lucide-react": "^1.78.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "typescript": "^5"
+  },
+  "packageManager": "pnpm@10.33.0"
+}

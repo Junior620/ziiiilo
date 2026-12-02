@@ -17,6 +17,8 @@ const eslintConfig = defineConfig([
     // Copies de travail des sessions parallèles
     ".claude/**",
     "test-results/**",
+    // Projet vidéo Remotion, isolé du site (video/package.json)
+    "video/**",
   ]),
 ]);
 

@@ -1,0 +1,4 @@
+node_modules
+# Rendus (MP4, PNG, planches de contrôle) : reproductibles avec `pnpm render`, trop lourds pour git
+out/
+.env*
