@@ -365,7 +365,7 @@ export function Reveal({
   ...rest
 }: {
   children: ReactNode;
-  as?: "div" | "li" | "section" | "article" | "span";
+  as?: "div" | "li" | "section" | "article" | "span" | "p";
   delay?: number;
   distance?: number;
   duration?: number;

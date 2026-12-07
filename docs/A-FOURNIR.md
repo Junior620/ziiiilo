@@ -21,7 +21,7 @@ Règle du projet : aucune valeur n’est inventée. Tant qu’un champ reste vid
 
 ## 2. Coordonnées et présence en ligne
 
-- **WhatsApp** : numéro, seulement s’il diffère du téléphone (+237 695 607 089). Où : `site.contact.whatsapp`.
+- **WhatsApp** : fait, +237 695 607 089 validé le 07/12/2026 (`site.contact.whatsapp`, §12 ter).
 - **Réseaux sociaux** : URL réelles de LinkedIn, Facebook et Instagram. Où : `site.social`. Le footer n’affiche que les comptes renseignés.
 - **Site officiel de FleetRent** : URL, pour activer le bouton « Visiter le site ». Où : `site.products.fleetrentUrl`.
 - **Limite de débit du formulaire** (recommandé) : base Upstash Redis. Où : variables `UPSTASH_REDIS_REST_URL` et `UPSTASH_REDIS_REST_TOKEN`. Sans elles, une limite en mémoire s’applique.

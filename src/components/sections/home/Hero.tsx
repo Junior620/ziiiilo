@@ -9,6 +9,7 @@ import { TechMarquee } from "@/components/motion/effects";
 import { DecodeText, RevealLines } from "@/components/motion/text";
 import { useSplashDone } from "@/components/splash/useSplashDone";
 import { Button } from "@/components/ui/Button";
+import { FirstCallPill } from "@/components/ui/FirstCallPill";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 
 /**
@@ -19,6 +20,7 @@ import { StatusBadge } from "@/components/ui/StatusBadge";
  */
 export function HomeHero() {
   const t = useTranslations("home.hero");
+  const cta = useTranslations("cta");
   const ready = useSplashDone();
 
   return (
@@ -76,6 +78,12 @@ export function HomeHero() {
               {t("secondary")}
             </Button>
           </div>
+
+          <FirstCallPill
+            text={cta("firstCallPill")}
+            textShort={cta("firstCallPillShort")}
+            className="hero-in hero-in--pill"
+          />
 
           <ul className="hidden flex-wrap gap-x-28 gap-y-12 pt-8 tablet:flex">
             {/* Marqueurs = liens descriptifs vers la prestation correspondante */}

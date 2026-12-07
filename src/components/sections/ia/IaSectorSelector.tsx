@@ -1,9 +1,9 @@
 "use client";
 
 import { Info } from "lucide-react";
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { IconTile } from "@/components/ui/IconTile";
-import { IA_DEFAULT_SECTOR, IA_SECTORS, type IaSector } from "@/data/ia";
+import { IA_DEFAULT_SECTOR, IA_SECTOR_PARAM, IA_SECTORS, type IaSector } from "@/data/ia";
 import { cn } from "@/lib/cn";
 import { SECTOR_ICONS, USE_CASE_ICONS } from "./icons";
 import { IaFormLink } from "./IaPreselect";
@@ -28,10 +28,31 @@ export function IaSectorSelector({ texts }: { texts: SectorTexts }) {
   const { onKeyDown, register } = useTabKeys(IA_SECTORS, active, setActive);
   const sector = texts.items[active];
   const tabId = (id: IaSector) => `${uid}-tab-${id}`;
+  const list = useRef<HTMLDivElement>(null);
+
+  // Présélection depuis l'URL, lue après l'hydratation (image suivante, URL à jour même après
+  // une navigation côté client) pour garder la page statique.
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      const wanted = new URLSearchParams(window.location.search).get(IA_SECTOR_PARAM);
+      const id = IA_SECTORS.find((sector) => sector === wanted);
+      if (!id) return;
+      setActive(id);
+      // Rangée défilante (mobile, tablette) : amène l'onglet choisi en vue sans déplacer la page.
+      const tab = document.getElementById(tabId(id));
+      const row = list.current;
+      if (tab && row && row.scrollWidth > row.clientWidth) {
+        row.scrollLeft = tab.offsetLeft - row.offsetLeft;
+      }
+    });
+    return () => cancelAnimationFrame(frame);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- lecture unique au montage
+  }, []);
 
   return (
     <div className="grid gap-24 desktop:grid-cols-[minmax(0,20rem)_minmax(0,1fr)] desktop:gap-32">
       <div
+        ref={list}
         role="tablist"
         aria-label={texts.listLabel}
         className="scrollbar-none flex gap-8 overflow-x-auto max-desktop:-mx-(--container-gutter) max-desktop:px-(--container-gutter) desktop:flex-col desktop:gap-4"

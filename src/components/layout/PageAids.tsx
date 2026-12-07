@@ -1,12 +1,13 @@
 "use client";
 
-import { ArrowRight, ArrowUp, Phone } from "lucide-react";
+import { ArrowRight, ArrowUp, MessageCircle, Phone } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import { site } from "@/config/site";
 import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
+import { whatsappHref } from "@/lib/whatsapp";
 
 /* --- 02 · Barre de lecture : 3 px, dégradé cyan → bleu, sans transition (rAF) --- */
 export function ReadingProgress() {
@@ -61,6 +62,8 @@ const ACTION_PAGES = ["/", "/services", "/realisations", "/contact", "/services/
 export function FloatingActions() {
   const t = useTranslations("a11y");
   const nav = useTranslations("nav");
+  const cta = useTranslations("cta");
+  const whatsapp = whatsappHref(cta("whatsappMessage"));
   const reduce = useReducedMotion();
   const pathname = usePathname();
   const { screen } = useScrollState();
@@ -97,7 +100,8 @@ export function FloatingActions() {
   // Sur Contact, « Démarrer un projet » fait défiler jusqu'au formulaire.
   const onContact = pathname === "/contact";
   // Barre étroite (requête de conteneur sur la barre) : sous 21rem de contenu (écran < 378 px),
-  // libellés et marges réduits ; sous 18rem (écran < 330 px), « Appeler » ne garde que l'icône.
+  // libellés et marges réduits et, avec le bouton WhatsApp (v3.6, 631:2207), « Appeler » ne garde
+  // que l'icône ; sans WhatsApp, l'icône seule n'arrive que sous 18rem (écran < 330 px).
   const action =
     "flex h-full items-center justify-center gap-8 rounded-lg px-16 whitespace-nowrap text-label-l @max-[21rem]:gap-6 @max-[21rem]:px-12 @max-[21rem]:text-label-m";
 
@@ -163,13 +167,25 @@ export function FloatingActions() {
             transition={{ duration: 0.25, ease: "easeOut" }}
             className="@container fixed inset-x-12 bottom-[calc(var(--space-16)+env(safe-area-inset-bottom))] z-30 mx-auto flex h-64 max-w-[30rem] gap-8 rounded-xl glass-bar p-8 desktop:hidden"
           >
+            {whatsapp && (
+              <a
+                href={whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${t("whatsapp")} ${t("newTab")}`}
+                // Icône foncée sur le vert : le blanc de la maquette n'atteint pas 3:1 (§10).
+                className="flex h-full w-48 shrink-0 items-center justify-center rounded-lg bg-whatsapp text-text-primary"
+              >
+                <MessageCircle aria-hidden size={22} strokeWidth={1.75} />
+              </a>
+            )}
             <a
               href={site.contact.phoneHref}
               aria-label={`${t("call")} : ${site.contact.phone}`}
               className={cn(action, "shrink-0 bg-glass-bar-button text-text-primary")}
             >
               <Phone aria-hidden size={18} strokeWidth={1.75} />
-              <span className="@max-[18rem]:hidden">{nav("call")}</span>
+              <span className={whatsapp ? "@max-[21rem]:hidden" : "@max-[18rem]:hidden"}>{nav("call")}</span>
             </a>
             {onContact ? (
               <a

@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Fragment, type ComponentProps, type ReactNode } from "react";
 import { Logo } from "@/components/brand/Logo";
@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { FOOTER_SERVICES } from "@/config/navigation";
 import { configuredSocials, site } from "@/config/site";
 import { Link } from "@/i18n/navigation";
+import { whatsappHref } from "@/lib/whatsapp";
 
 type Href = ComponentProps<typeof Link>["href"];
 
@@ -18,6 +19,8 @@ export async function SiteFooter() {
   const t = await getTranslations("footer");
   const nav = await getTranslations("nav");
   const a11y = await getTranslations("a11y");
+  const cta = await getTranslations("cta");
+  const whatsapp = whatsappHref(cta("whatsappMessage"));
   const socials = configuredSocials();
 
   const services = FOOTER_SERVICES.map((slug) => ({
@@ -105,6 +108,11 @@ export async function SiteFooter() {
                 <ContactLine icon={Phone} href={site.contact.phoneHref}>
                   {site.contact.phone}
                 </ContactLine>
+                {whatsapp && (
+                  <ContactLine icon={MessageCircle} href={whatsapp} external={a11y("newTab")}>
+                    {t("whatsapp", { phone: site.contact.whatsapp })}
+                  </ContactLine>
+                )}
                 <ContactLine icon={MapPin}>
                   {/* Adresse sur deux lignes, comme dans Figma. */}
                   {site.contact.address.split(", ").map((line, i) => (
@@ -211,16 +219,22 @@ function LegalLink({ href, children }: { href: Href; children: ReactNode }) {
 function ContactLine({
   icon: Icon,
   href,
+  external,
   children,
 }: {
   icon: typeof Mail;
   href?: string;
+  /** Libellé « nouvel onglet » : ouvre le lien dans un nouvel onglet (WhatsApp). */
+  external?: string;
   children: ReactNode;
 }) {
   const inner = (
     <>
       <Icon aria-hidden size={16} strokeWidth={1.75} className="mt-3 shrink-0 text-accent-cyan" />
-      <span>{children}</span>
+      <span>
+        {children}
+        {external && <span className="sr-only"> {external}</span>}
+      </span>
     </>
   );
   const cls =
@@ -228,7 +242,11 @@ function ContactLine({
   return (
     <li>
       {href ? (
-        <a href={href} className={`${cls} hover:underline`}>
+        <a
+          href={href}
+          className={`${cls} hover:underline`}
+          {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+        >
           {inner}
         </a>
       ) : (

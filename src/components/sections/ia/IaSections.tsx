@@ -381,7 +381,11 @@ export async function IaSolutions() {
 export async function IaSectors() {
   const t = await getTranslations("ia.sectors");
   return (
-    <section aria-labelledby="ia-sectors-title" className={cn(SECTION, "bg-background-subtle")}>
+    <section
+      id={IA_ANCHORS.sectors}
+      aria-labelledby="ia-sectors-title"
+      className={cn(SECTION, "scroll-mt-(--header-height) bg-background-subtle")}
+    >
       <div className="container flex flex-col gap-32 desktop:gap-48">
         <SectionHeader
           id="ia-sectors-title"

@@ -4,18 +4,17 @@ import { getTranslations } from "next-intl/server";
 import { Reveal, RevealLines, TypeLine } from "@/components/motion/text";
 import { ContactForm } from "@/components/sections/contact/ContactForm";
 import { Button } from "@/components/ui/Button";
+import { FirstCallPill } from "@/components/ui/FirstCallPill";
 import { BrandMark } from "@/components/ui/Misc";
 import { RingMotif } from "@/components/ui/RingMotif";
 import { site } from "@/config/site";
 import { buildMetadata } from "@/lib/seo";
+import { whatsappHref as buildWhatsappHref } from "@/lib/whatsapp";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("contact.meta");
   return buildMetadata({ title: t("title"), description: t("description"), href: "/contact" });
 }
-
-const whatsapp: string = site.contact.whatsapp;
-const whatsappHref = whatsapp ? `https://wa.me/${whatsapp.replace(/[^0-9]/g, "")}` : null;
 
 function DirectRow({
   icon: Icon,
@@ -67,6 +66,9 @@ function DirectRow({
  */
 export default async function ContactPage() {
   const t = await getTranslations("contact");
+  const cta = await getTranslations("cta");
+  // Lien wa.me avec le message prérempli (v3.6, §12 ter) ; null tant qu'aucun numéro n'est configuré.
+  const whatsappHref = buildWhatsappHref(cta("whatsappMessage"));
   const steps = t.raw("next.steps") as string[];
   const mailto = `mailto:${site.contact.email}`;
 
@@ -152,6 +154,7 @@ export default async function ContactPage() {
                 </Button>
               )}
             </div>
+            <FirstCallPill text={cta("firstCallPill")} textShort={cta("firstCallPillShort")} theme="light" />
             <p className="text-text-secondary text-body-xs">
               {t("direct.note", { email: site.contact.email, phone: site.contact.phone })}
             </p>
@@ -160,6 +163,7 @@ export default async function ContactPage() {
           {/* Desktop : contact direct + étapes */}
           <Reveal trigger="mount" delay={850} className="hidden flex-col gap-32 desktop:flex">
             <div className="flex flex-col gap-20 rounded-xl border border-border-default bg-surface-default p-24">
+              <FirstCallPill text={cta("firstCallPill")} theme="light" />
               <h2 className="text-text-primary text-label-l">{t("direct.title")}</h2>
               <ul className="flex flex-col gap-20">
                 <DirectRow
@@ -180,7 +184,7 @@ export default async function ContactPage() {
                   <DirectRow
                     icon={MessageCircle}
                     label={t("direct.whatsapp")}
-                    value={whatsapp}
+                    value={t("direct.whatsappValue", { phone: site.contact.whatsapp })}
                     action={t("direct.write")}
                     href={whatsappHref}
                   />

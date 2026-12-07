@@ -30,6 +30,7 @@ import {
 import Image from "next/image";
 import { Fragment } from "react";
 import { getTranslations } from "next-intl/server";
+import { MeasuredResults } from "@/components/cards/MeasuredResults";
 import { CtaSection } from "@/components/layout/CtaSection";
 import { ReadingProgress } from "@/components/layout/PageAids";
 import { Reveal } from "@/components/motion/text";
@@ -1021,6 +1022,8 @@ export default async function EtudePage() {
             );
           })}
         </ul>
+        {/* Résultats mesurés (v3.6, 633:13510) : masqué tant qu'aucune mesure n'est validée. */}
+        <MeasuredResults slug="previsions-cacao-robusta" />
       </EtudeSection>
 
       <MentionsBand

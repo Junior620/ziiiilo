@@ -13,8 +13,8 @@ export const site = {
     email: "christian.momo@ziiiilo.tech",
     phone: "+237 695 607 089",
     phoneHref: "tel:+237695607089",
-    /** À configurer : seulement si un numéro WhatsApp distinct est confirmé. */
-    whatsapp: "",
+    /** Numéro WhatsApp validé par ZIIIILO le 07/12/2026 (§12 ter) : boutons, pied de page, barre mobile. */
+    whatsapp: "+237 695 607 089",
     address: "Bonamoussadi – Rond-point Maetur, BP 8283 Douala",
   },
 

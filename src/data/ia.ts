@@ -138,7 +138,11 @@ export const IA_ANCHORS = {
   solutions: "solutions",
   useCases: "cas-usage",
   faq: "questions",
+  /** Section Secteurs : cible de la rangée « Votre secteur » de l'accueil (v3.6, 632:300). */
+  sectors: "secteurs",
 } as const;
+/** Paramètre d'URL qui présélectionne un secteur dans la section Secteurs (?secteur=finance). */
+export const IA_SECTOR_PARAM = "secteur";
 /** Événement de présélection du formulaire (bouton d'une solution, d'un profil, d'un secteur). */
 export const IA_PRESELECT_EVENT = "ziiiilo:ia-preselect";
 export type IaPreselect = { need?: IaNeed; sector?: IaSector };

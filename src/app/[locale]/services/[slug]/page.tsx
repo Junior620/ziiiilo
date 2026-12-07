@@ -11,6 +11,7 @@ import { PageHeader } from "@/components/layout/PageHeader";
 import { SectionHeader } from "@/components/layout/SectionHeader";
 import { Reveal } from "@/components/motion/text";
 import { SERVICE_VISUAL } from "@/components/sections/services/data";
+import { Deliverables, type DeliverablesTexts } from "@/components/sections/services/Deliverables";
 import { IaEtudeLink } from "@/components/sections/ia/IaEtudeLink";
 import { DETAIL_ICONS } from "@/components/sections/services/detail-icons";
 import { Button } from "@/components/ui/Button";
@@ -221,6 +222,9 @@ export default async function ServiceDetailPage({ params }: Props) {
           <StepTimeline steps={steps} />
         </div>
       </section>
+
+      {/* Ce que vous recevez (v3.6, §12 ter) : livrables propres au service, juste après la démarche */}
+      <Deliverables texts={t.raw(`${key}.receive`) as DeliverablesTexts} />
 
       {/* Réalisations associées : la preuve du service, liens vers les études de cas */}
       {related.length > 0 && (

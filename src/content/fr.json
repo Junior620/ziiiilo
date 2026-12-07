@@ -103,7 +103,8 @@
     "home": "ZIIIILO, accueil",
     "readingProgress": "Progression de lecture",
     "newTab": "(nouvel onglet)",
-    "socialNav": "Réseaux sociaux"
+    "socialNav": "Réseaux sociaux",
+    "whatsapp": "Écrire sur WhatsApp"
   },
   "nav": {
     "home": "Accueil",
@@ -218,7 +219,8 @@
       "about": "À propos",
       "faq": "FAQ",
       "contact": "Contact"
-    }
+    },
+    "whatsapp": "WhatsApp : {phone}"
   },
   "dev": {
     "placeholderTitle": "Étape 1 : fondations en place",
@@ -228,7 +230,12 @@
     "title": "Votre prochaine grande idée mérite une solution à la hauteur.",
     "description": "Parlez-nous de votre projet : nous vous aidons à le clarifier, à le cadrer et à lui donner vie.",
     "primary": "Discutons de votre projet",
-    "secondary": "Voir nos services"
+    "secondary": "Voir nos services",
+    "whatsapp": "Écrire sur WhatsApp",
+    "whatsappMessage": "Bonjour ZIIIILO, je souhaite échanger au sujet d’un projet.",
+    "firstCall": "Premier échange gratuit de 30 minutes, sans engagement : nous écoutons votre besoin et vous repartez avec un récapitulatif écrit des pistes possibles et de la suite proposée.",
+    "firstCallPill": "Premier échange gratuit · 30 min · sans engagement",
+    "firstCallPillShort": "Premier échange gratuit · 30 min"
   },
   "cookies": {
     "bannerTitle": "Gestion des cookies",
@@ -896,7 +903,21 @@
             "answer": "Oui. Chaque page est conçue pour s’afficher correctement sur mobile, tablette et ordinateur."
           }
         ],
-        "ctaTitle": "Parlons de votre site web."
+        "ctaTitle": "Parlons de votre site web.",
+        "receive": {
+          "eyebrow": "À la livraison",
+          "title": "Votre site, prêt à vivre sans nous",
+          "description": "Le jour de la mise en ligne, tout est entre vos mains : le site, ses accès et de quoi le faire évoluer.",
+          "items": [
+            "Les maquettes validées ensemble, page par page",
+            "Un site aussi agréable sur téléphone que sur ordinateur",
+            "Un espace pour modifier vous-même vos textes et images",
+            "Les réglages de base pour être trouvé sur Google",
+            "Un hébergement et un nom de domaine à votre nom",
+            "Le code et tous les accès, remis le jour J"
+          ],
+          "note": "Le détail exact est écrit dans votre devis."
+        }
       },
       "applications-mobiles": {
         "crumb": "Applications mobiles",
@@ -981,7 +1002,21 @@
             "answer": "Nous pouvons vous accompagner dans la publication et le suivi des versions sur les stores."
           }
         ],
-        "ctaTitle": "Parlons de votre application."
+        "ctaTitle": "Parlons de votre application.",
+        "receive": {
+          "eyebrow": "Ce que vous obtenez",
+          "title": "Une application publiée, et de quoi la faire grandir",
+          "description": "Nous ne livrons pas seulement une application : nous vous laissons de quoi la gérer et la faire évoluer.",
+          "items": [
+            "Les écrans dessinés et validés avant le développement",
+            "Votre application sur Android, iOS, ou les deux",
+            "Un back-office pour suivre vos utilisateurs et vos contenus",
+            "La publication sur Google Play et l’App Store, avec vos comptes",
+            "Un guide simple pour votre équipe",
+            "Le code source et les accès, à votre nom"
+          ],
+          "note": "Les plateformes et fonctionnalités retenues sont fixées dans le devis."
+        }
       },
       "logiciels-sur-mesure": {
         "crumb": "Logiciels sur mesure",
@@ -1066,7 +1101,21 @@
             "answer": "Nous prévoyons une prise en main accompagnée pour faciliter l’adoption de l’outil."
           }
         ],
-        "ctaTitle": "Parlons de votre outil de gestion."
+        "ctaTitle": "Parlons de votre outil de gestion.",
+        "receive": {
+          "eyebrow": "Livrables",
+          "title": "Un outil taillé pour vos équipes",
+          "description": "À la fin du projet, votre logiciel tourne, vos équipes savent s’en servir et vous en gardez la maîtrise.",
+          "items": [
+            "Vos processus mis à plat avant d’écrire la moindre ligne",
+            "Des accès adaptés au rôle de chacun",
+            "Des tableaux de bord et des exports utiles au quotidien",
+            "Une formation pour les personnes qui l’utiliseront",
+            "Une documentation pour l’utiliser et le maintenir",
+            "Le code et les accès, qui restent les vôtres"
+          ],
+          "note": "Chaque projet est différent : le devis liste précisément ce qui est inclus."
+        }
       },
       "transformation-digitale": {
         "crumb": "Transformation digitale",
@@ -1151,7 +1200,20 @@
             "answer": "Oui. Nous partons de l’existant et ne remplaçons un outil que lorsque c’est utile."
           }
         ],
-        "ctaTitle": "Parlons de votre transformation digitale."
+        "ctaTitle": "Parlons de votre transformation digitale.",
+        "receive": {
+          "eyebrow": "Ce que vous en retirez",
+          "title": "Un plan clair, et quelqu’un pour vous aider à le suivre",
+          "description": "Pas de rapport qui dort dans un tiroir : des décisions concrètes, dans le bon ordre.",
+          "items": [
+            "Un état des lieux de vos façons de travailler",
+            "Une feuille de route, priorité par priorité",
+            "Des outils conseillés selon votre budget, pas selon la mode",
+            "L’accompagnement de vos équipes pendant le changement",
+            "Des points réguliers pour voir où vous en êtes"
+          ],
+          "note": "La durée et le rythme de l’accompagnement sont précisés dans la proposition."
+        }
       },
       "ui-ux-design": {
         "crumb": "UI/UX Design",
@@ -1236,7 +1298,20 @@
             "answer": "Oui. Nous livrons des maquettes organisées, avec les composants et les règles nécessaires."
           }
         ],
-        "ctaTitle": "Parlons de vos interfaces."
+        "ctaTitle": "Parlons de vos interfaces.",
+        "receive": {
+          "eyebrow": "Livrables",
+          "title": "Des écrans prêts à être développés",
+          "description": "Vous repartez avec des maquettes que n’importe quelle équipe technique pourra reprendre.",
+          "items": [
+            "Les parcours de vos utilisateurs, étape par étape",
+            "Les maquettes détaillées des écrans clés",
+            "Un prototype cliquable, pour tester avant de coder",
+            "Un petit guide de style : couleurs, typographies, composants",
+            "Les fichiers Figma, transmis à la fin de la mission"
+          ],
+          "note": "Le nombre d’écrans et de parcours est défini ensemble dans le devis."
+        }
       },
       "automatisation-integration": {
         "crumb": "Automatisation",
@@ -1321,7 +1396,20 @@
             "answer": "Souvent, selon les possibilités d’intégration de chaque outil. Nous le vérifions lors de l’analyse."
           }
         ],
-        "ctaTitle": "Parlons de vos processus."
+        "ctaTitle": "Parlons de vos processus.",
+        "receive": {
+          "eyebrow": "Ce qui est mis en place",
+          "title": "Des tâches qui tournent seules, sous contrôle",
+          "description": "L’automatisation vous est livrée en état de marche, avec de quoi la surveiller et la comprendre.",
+          "items": [
+            "Le schéma du processus, tel qu’il fonctionne vraiment",
+            "Des automatisations en place, testées sur vos cas réels",
+            "Vos outils reliés entre eux, sans double saisie",
+            "Une alerte dès que quelque chose bloque",
+            "Une prise en main de l’équipe, documentation comprise"
+          ],
+          "note": "Les outils reliés et les étapes automatisées sont listés dans le devis."
+        }
       },
       "conseil-architecture": {
         "crumb": "Conseil & architecture",
@@ -1406,7 +1494,20 @@
             "answer": "Oui, selon votre besoin : un avis sur une décision précise ou un accompagnement dans la durée."
           }
         ],
-        "ctaTitle": "Parlons de vos choix techniques."
+        "ctaTitle": "Parlons de vos choix techniques.",
+        "receive": {
+          "eyebrow": "À l’issue de la mission",
+          "title": "Des choix techniques argumentés",
+          "description": "Vous disposez d’une base solide pour décider, que vous développiez avec nous ou avec une autre équipe.",
+          "items": [
+            "Un audit de ce qui existe aujourd’hui",
+            "Une architecture cible expliquée simplement",
+            "Les options comparées, avec leurs coûts et leurs limites",
+            "Des schémas que vos équipes pourront réutiliser",
+            "Un plan de mise en œuvre, étape par étape"
+          ],
+          "note": "Le périmètre de l’audit est précisé avant le démarrage."
+        }
       },
       "maintenance-evolution": {
         "crumb": "Maintenance & évolution",
@@ -1491,7 +1592,20 @@
             "answer": "Souvent, oui. Nous privilégions une modernisation progressive lorsque c’est possible."
           }
         ],
-        "ctaTitle": "Parlons du suivi de votre application."
+        "ctaTitle": "Parlons du suivi de votre application.",
+        "receive": {
+          "eyebrow": "Au quotidien",
+          "title": "Une solution suivie, mois après mois",
+          "description": "Une fois en ligne, votre outil continue d’être surveillé, corrigé et amélioré.",
+          "items": [
+            "Les mises à jour de sécurité",
+            "La correction des anomalies signalées",
+            "Des sauvegardes et une surveillance régulière",
+            "Des évolutions planifiées avec vous",
+            "Un point régulier sur la santé de votre solution"
+          ],
+          "note": "Le rythme et le contenu du suivi sont fixés dans votre contrat de maintenance."
+        }
       }
     }
   },
@@ -2256,7 +2370,8 @@
         "title": "IA & Automatisation",
         "text": "Nous concevons des solutions pour automatiser vos processus, exploiter vos données et intégrer l’intelligence artificielle dans vos activités.",
         "cta": "Découvrir l’offre IA et automatisation"
-      }
+      },
+      "sectorsLabel": "Votre secteur : voyez ce que l’IA peut y changer"
     },
     "etudeLink": {
       "intro": {
@@ -2352,6 +2467,20 @@
       ],
       "ruleLink": "Automatisation des processus et intégration d’outils, sans IA",
       "ruleIntro": "Une règle suffit pour votre tâche ?"
+    },
+    "receive": {
+      "eyebrow": "Concrètement",
+      "title": "Une IA utile, testée sur vos données",
+      "description": "Nous avançons par étapes, et vous gardez la main sur chaque décision importante.",
+      "items": [
+        "Les cas d’usage qui valent vraiment la peine chez vous",
+        "Un prototype testé sur vos propres données",
+        "L’IA branchée sur les outils que vous utilisez déjà",
+        "Une validation humaine sur les étapes sensibles",
+        "Une formation de l’équipe et une documentation claire",
+        "Un suivi et des ajustements après la mise en service"
+      ],
+      "note": "Les étapes et les outils concernés sont détaillés dans la proposition."
     }
   },
   "solutions": {
@@ -3302,7 +3431,8 @@
       "phone": "Téléphone",
       "call": "Appeler",
       "whatsapp": "WhatsApp",
-      "note": "Vous pouvez aussi nous écrire à {email} ou nous appeler au {phone}."
+      "note": "Vous pouvez aussi nous écrire à {email} ou nous appeler au {phone}.",
+      "whatsappValue": "{phone} · message prérempli"
     },
     "next": {
       "title": "Ce qui se passe ensuite",
@@ -3444,6 +3574,14 @@
       {
         "q": "Peut-on faire évoluer une application existante ?",
         "a": "Oui. Nous commençons par analyser l’existant, puis nous proposons des évolutions ou une modernisation progressive, adaptées à vos priorités."
+      },
+      {
+        "q": "À qui appartient le code de mon application ?",
+        "a": "Pour un développement sur mesure, le code source, les comptes et les accès vous sont remis à la livraison, selon les conditions prévues au contrat. Pour nos produits en abonnement (FleetRent, DocCloud), vous utilisez le service : le logiciel reste la propriété de ZIIIILO."
+      },
+      {
+        "q": "Que me remettez-vous à la livraison ?",
+        "a": "La solution en ligne, vos accès d’administration et une documentation d’utilisation. Pour un développement sur mesure, s’y ajoutent le code source et les comptes d’hébergement à votre nom. La liste exacte figure dans le devis."
       }
     ],
     "help": {
@@ -16624,5 +16762,12 @@
       "primary": "Voir nos réalisations",
       "secondary": "Parler de votre projet avec ZIIIILO"
     }
+  },
+  "measuredResults": {
+    "eyebrow": "Résultats mesurés",
+    "title": "Ce que la solution a changé, mesuré chez le client",
+    "period": "Période : {period}",
+    "method": "Méthode : {method}",
+    "source": "Source : données du client · publié avec son accord écrit"
   }
 }

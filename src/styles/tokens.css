@@ -248,6 +248,8 @@
   --color-window-red: #f26b6b;
   --color-window-yellow: #f7c548;
   --color-window-green: #4cc38a;
+  /* Bouton WhatsApp de la barre d'action mobile (v3.6, 631:2207) */
+  --color-whatsapp: #25d366;
 
   /* Rayons (Figma : Rayons) */
   --radius-xs: 6px;

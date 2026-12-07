@@ -539,6 +539,10 @@ html.splash-pending body::after {
   --hero-in-dur: 0.4s;
   --hero-in-delay: 1.82s;
 }
+/* Pastille « Premier échange » (v3.6, 635:5336) : juste après les boutons, avant les repères */
+.hero-in--pill {
+  --hero-in-delay: 1.94s;
+}
 .hero-in--marker-1,
 .hero-in--marker-2,
 .hero-in--marker-3 {

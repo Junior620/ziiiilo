@@ -92,7 +92,8 @@
     "home": "ZIIIILO, home",
     "readingProgress": "Reading progress",
     "newTab": "(opens in a new tab)",
-    "socialNav": "Social networks"
+    "socialNav": "Social networks",
+    "whatsapp": "Message us on WhatsApp"
   },
   "nav": {
     "home": "Home",
@@ -207,7 +208,8 @@
       "about": "About",
       "faq": "FAQ",
       "contact": "Contact"
-    }
+    },
+    "whatsapp": "WhatsApp: {phone}"
   },
   "dev": {
     "placeholderTitle": "Step 1: foundations in place",
@@ -217,7 +219,12 @@
     "title": "Your next big idea deserves a solution that lives up to it.",
     "description": "Tell us about your project: we help you clarify it, scope it and bring it to life.",
     "primary": "Let’s discuss your project",
-    "secondary": "See our services"
+    "secondary": "See our services",
+    "whatsapp": "Message us on WhatsApp",
+    "whatsappMessage": "Hello ZIIIILO, I would like to talk about a project.",
+    "firstCall": "Free 30-minute first call, no commitment: we listen to your needs and you leave with a written summary of the possible options and the proposed next steps.",
+    "firstCallPill": "Free first call · 30 min · no commitment",
+    "firstCallPillShort": "Free first call · 30 min"
   },
   "cookies": {
     "bannerTitle": "Cookie settings",
@@ -877,7 +884,21 @@
             "answer": "Yes. Every page is designed to display properly on mobile, tablet and desktop."
           }
         ],
-        "ctaTitle": "Let’s talk about your website."
+        "ctaTitle": "Let’s talk about your website.",
+        "receive": {
+          "eyebrow": "On delivery",
+          "title": "Your website, ready to run without us",
+          "description": "On launch day, everything is in your hands: the site, its access and what you need to make it evolve.",
+          "items": [
+            "Mock-ups approved together, page by page",
+            "A site that works as well on a phone as on a computer",
+            "A space to edit your own text and images",
+            "The basic settings to be found on Google",
+            "Hosting and a domain name in your name",
+            "The code and all access, handed over on launch day"
+          ],
+          "note": "The exact scope is written in your quote."
+        }
       },
       "applications-mobiles": {
         "crumb": "Mobile apps",
@@ -962,7 +983,21 @@
             "answer": "We can support you with publication and version follow-up on the app stores."
           }
         ],
-        "ctaTitle": "Let’s talk about your app."
+        "ctaTitle": "Let’s talk about your app.",
+        "receive": {
+          "eyebrow": "What you get",
+          "title": "A published app, and what you need to grow it",
+          "description": "We don’t just deliver an app: we leave you what you need to manage it and make it evolve.",
+          "items": [
+            "Screens designed and approved before development",
+            "Your app on Android, iOS, or both",
+            "A back office to follow your users and content",
+            "Publication on Google Play and the App Store, under your accounts",
+            "A simple guide for your team",
+            "The source code and access, in your name"
+          ],
+          "note": "The platforms and features chosen are set out in the quote."
+        }
       },
       "logiciels-sur-mesure": {
         "crumb": "Custom software",
@@ -1047,7 +1082,21 @@
             "answer": "We plan a supported onboarding to make the tool easier to adopt."
           }
         ],
-        "ctaTitle": "Let’s talk about your management tool."
+        "ctaTitle": "Let’s talk about your management tool.",
+        "receive": {
+          "eyebrow": "Deliverables",
+          "title": "A tool built for your teams",
+          "description": "At the end of the project, your software runs, your teams know how to use it and you stay in control of it.",
+          "items": [
+            "Your processes mapped out before a single line is written",
+            "Access tailored to each person’s role",
+            "Dashboards and exports that are useful day to day",
+            "Training for the people who will use it",
+            "Documentation to use and maintain it",
+            "The code and access, which remain yours"
+          ],
+          "note": "Every project is different: the quote lists exactly what is included."
+        }
       },
       "transformation-digitale": {
         "crumb": "Digital transformation",
@@ -1132,7 +1181,20 @@
             "answer": "Yes. We start from what exists and only replace a tool when it is useful."
           }
         ],
-        "ctaTitle": "Let’s talk about your digital transformation."
+        "ctaTitle": "Let’s talk about your digital transformation.",
+        "receive": {
+          "eyebrow": "What you get out of it",
+          "title": "A clear plan, and someone to help you follow it",
+          "description": "No report left to gather dust in a drawer: concrete decisions, in the right order.",
+          "items": [
+            "An assessment of how you work today",
+            "A roadmap, priority by priority",
+            "Tools recommended for your budget, not for the latest trend",
+            "Support for your teams through the change",
+            "Regular check-ins to see where you stand"
+          ],
+          "note": "The length and pace of the support are set out in the proposal."
+        }
       },
       "ui-ux-design": {
         "crumb": "UI/UX Design",
@@ -1217,7 +1279,20 @@
             "answer": "Yes. We deliver organised mock-ups, with the necessary components and rules."
           }
         ],
-        "ctaTitle": "Let’s talk about your interfaces."
+        "ctaTitle": "Let’s talk about your interfaces.",
+        "receive": {
+          "eyebrow": "Deliverables",
+          "title": "Screens ready to be developed",
+          "description": "You leave with mock-ups that any technical team can pick up.",
+          "items": [
+            "Your users’ journeys, step by step",
+            "Detailed mock-ups of the key screens",
+            "A clickable prototype, to test before coding",
+            "A short style guide: colours, typefaces, components",
+            "The Figma files, handed over at the end of the assignment"
+          ],
+          "note": "The number of screens and journeys is agreed together in the quote."
+        }
       },
       "automatisation-integration": {
         "crumb": "Automation",
@@ -1302,7 +1377,20 @@
             "answer": "Often, depending on each tool’s integration options. We check this during the analysis."
           }
         ],
-        "ctaTitle": "Let’s talk about your processes."
+        "ctaTitle": "Let’s talk about your processes.",
+        "receive": {
+          "eyebrow": "What we put in place",
+          "title": "Tasks that run on their own, under control",
+          "description": "The automation is delivered in working order, with what you need to monitor and understand it.",
+          "items": [
+            "A diagram of the process as it really works",
+            "Automations in place, tested on your real cases",
+            "Your tools connected, with no double entry",
+            "An alert as soon as something gets stuck",
+            "Team onboarding, documentation included"
+          ],
+          "note": "The tools connected and the steps automated are listed in the quote."
+        }
       },
       "conseil-architecture": {
         "crumb": "Consulting & architecture",
@@ -1387,7 +1475,20 @@
             "answer": "Yes, depending on your need: an opinion on a specific decision or longer-term support."
           }
         ],
-        "ctaTitle": "Let’s talk about your technical choices."
+        "ctaTitle": "Let’s talk about your technical choices.",
+        "receive": {
+          "eyebrow": "At the end of the assignment",
+          "title": "Technical choices, with the reasons behind them",
+          "description": "You have a solid basis for deciding, whether you build with us or with another team.",
+          "items": [
+            "An audit of what exists today",
+            "A target architecture explained simply",
+            "Options compared, with their costs and limits",
+            "Diagrams your teams can reuse",
+            "An implementation plan, step by step"
+          ],
+          "note": "The scope of the audit is agreed before we start."
+        }
       },
       "maintenance-evolution": {
         "crumb": "Maintenance & evolution",
@@ -1472,7 +1573,20 @@
             "answer": "Often, yes. We favour gradual modernisation whenever possible."
           }
         ],
-        "ctaTitle": "Let’s talk about your application’s follow-up."
+        "ctaTitle": "Let’s talk about your application’s follow-up.",
+        "receive": {
+          "eyebrow": "Day to day",
+          "title": "A solution looked after, month after month",
+          "description": "Once live, your tool keeps being monitored, fixed and improved.",
+          "items": [
+            "Security updates",
+            "Fixes for reported issues",
+            "Backups and regular monitoring",
+            "Improvements planned with you",
+            "A regular review of your solution’s health"
+          ],
+          "note": "The pace and content of the follow-up are set in your maintenance contract."
+        }
       }
     }
   },
@@ -2221,7 +2335,8 @@
         "title": "AI & Automation",
         "text": "We design solutions to automate your processes, make use of your data and bring artificial intelligence into your operations.",
         "cta": "Discover our AI and automation offer"
-      }
+      },
+      "sectorsLabel": "Your sector: see what AI could change for you"
     },
     "etudeLink": {
       "intro": {
@@ -2317,6 +2432,20 @@
       ],
       "ruleLink": "Process automation and tool integration, without AI",
       "ruleIntro": "Is a rule enough for your task?"
+    },
+    "receive": {
+      "eyebrow": "In practice",
+      "title": "Useful AI, tested on your data",
+      "description": "We move step by step, and you stay in charge of every important decision.",
+      "items": [
+        "The use cases that are truly worth it for you",
+        "A prototype tested on your own data",
+        "AI connected to the tools you already use",
+        "Human approval at sensitive steps",
+        "Team training and clear documentation",
+        "Follow-up and adjustments after go-live"
+      ],
+      "note": "The steps and tools involved are detailed in the proposal."
     }
   },
   "about": {
@@ -3036,7 +3165,8 @@
       "phone": "Phone",
       "call": "Call",
       "whatsapp": "WhatsApp",
-      "note": "You can also email us at {email} or call us on {phone} (Cameroon, international dialling code +237)."
+      "note": "You can also email us at {email} or call us on {phone} (Cameroon, international dialling code +237).",
+      "whatsappValue": "{phone} · pre-filled message"
     },
     "next": {
       "title": "What happens next",
@@ -3178,6 +3308,14 @@
       {
         "q": "Can an existing application be improved?",
         "a": "Yes. We start by analysing what exists, then propose improvements or a gradual modernisation, adapted to your priorities."
+      },
+      {
+        "q": "Who owns the code of my application?",
+        "a": "For custom development, the source code, accounts and access are handed over to you on delivery, under the terms set out in the contract. For our subscription products (FleetRent, DocCloud), you use the service: the software remains the property of ZIIIILO."
+      },
+      {
+        "q": "What do you hand over on delivery?",
+        "a": "The live solution, your administration access and user documentation. For custom development, this also includes the source code and the hosting accounts in your name. The exact list is in the quote."
       }
     ],
     "help": {
@@ -3823,5 +3961,12 @@
       "primary": "See our work",
       "secondary": "Talk about your project with ZIIIILO"
     }
+  },
+  "measuredResults": {
+    "eyebrow": "Measured results",
+    "title": "What the solution changed, measured at the client’s",
+    "period": "Period: {period}",
+    "method": "Method: {method}",
+    "source": "Source: client data · published with their written consent"
   }
 }

@@ -39,7 +39,7 @@ Vérification automatique de toutes les pages Desktop (35 écrans), Mobile (35) 
 
 ### À compléter avant la mise en ligne (bloquant)
 
-- **Coordonnées** : ✅ renseignées en v2.7 dans le pied de page, la page Contact (desktop, mobile, tablette, tous les états) et les pages légales : téléphone +237 695 607 089 (lien tel:+237695607089), e-mail christian.momo@ziiiilo.tech (lien mailto:), adresse Bonamoussadi – Rond-point Maetur, BP 8283 Douala, site https://ziiiilo.tech. Le bloc WhatsApp est devenu « Téléphone » (bouton « Appeler »). Reste à confirmer : un numéro WhatsApp, s’il diffère.
+- **Coordonnées** : ✅ renseignées en v2.7 dans le pied de page, la page Contact (desktop, mobile, tablette, tous les états) et les pages légales : téléphone +237 695 607 089 (lien tel:+237695607089), e-mail christian.momo@ziiiilo.tech (lien mailto:), adresse Bonamoussadi – Rond-point Maetur, BP 8283 Douala, site https://ziiiilo.tech. Le bloc WhatsApp est devenu « Téléphone » (bouton « Appeler »). WhatsApp : +237 695 607 089, validé le 07/12/2026 (§12 ter).
 - **Mentions légales et politique de confidentialité** : siège, e-mail et téléphone renseignés en v2.7 ; capital social (900 000 FCFA) et NIU (M012318000983X) renseignés en v3.0 ; directeur de la publication (DJOUNDA NGAPGHO MOMO Christian, fonction à préciser) et hébergeurs (Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis ; Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis) renseignés en v3.0 ; restent à compléter : numéro RCCM complet (préfixe RC/DLA/2023/B/ connu), service d’envoi d’e-mails, durées de conservation, outil de mesure d’audience, droit applicable. Texte à faire valider par un professionnel du droit.
 - **Réseaux sociaux** : LinkedIn, Facebook et Instagram n’ont aucune URL dans le pied de page.
 - **Services 09 (Data Science & IA) et 10 (Tableaux de bord & BI)** : pas de page de détail ; sur desktop, le bouton « Voir le détail du service » ne mène nulle part. Créer les deux pages ou retirer le bouton.
@@ -1422,7 +1422,7 @@ const contactSchema = z.object({
 });
 ```
 
-Contact direct (v2.7) : bloc **Téléphone** (bouton « Appeler », lien `tel:+237695607089`) et bloc **E-mail** (`mailto:christian.momo@ziiiilo.tech`). Un bloc WhatsApp (`https://wa.me/<numéro sans + ni espaces>`) ne sera ajouté que si un numéro WhatsApp est confirmé. Les valeurs viennent de la configuration (§12).
+Contact direct (v2.7) : bloc **Téléphone** (bouton « Appeler », lien `tel:+237695607089`) et bloc **E-mail** (`mailto:christian.momo@ziiiilo.tech`). Ligne WhatsApp (`https://wa.me/237695607089`, message prérempli) depuis v3.6 (§12 ter). Les valeurs viennent de la configuration (§12).
 
 ### Formulaire Projet IA (v3.2, `521:1132`)
 
@@ -1860,6 +1860,32 @@ Non appliqué volontairement : onglets des sections « Démonstrations » et « 
 - Carrousel : `src/components/ui/CarouselControls.tsx` (position suivie au défilement, boutons désactivés aux extrémités).
 - Tests : `tests/e2e/verre.spec.ts`.
 
+## 12 ter. Ajouts issus de la veille Ozirus (v3.6)
+
+Chaque ajout porte une annotation Figma (mode Dev) qui dit ce qui reste à fournir avant la mise en ligne.
+
+| Ajout | Où | Statut |
+| --- | --- | --- |
+| Bouton « Écrire sur WhatsApp » (lien wa.me, message prérempli « Bonjour ZIIIILO, je souhaite échanger au sujet d’un projet. ») | Composant Section CTA (tous les CTA finaux, `631:2181`) ; pieds de page (`631:12278`, `631:12284`) ; barre d’action mobile (`631:2207`, en premier) ; page Contact (ligne WhatsApp `635:5348` sur desktop, bouton existant relié sur mobile) | Validé le 07/12/2026 : +237 695 607 089 |
+| Premier échange : « gratuit, 30 minutes, sans engagement », récapitulatif écrit des pistes et de la suite proposée | Phrase complète dans le composant Section CTA ; pastille courte dans les héros Accueil (`635:5336`, `635:5339`) et IA (`635:5342`, `635:5345`) et sur Contact (`635:5361`, `635:5365`) | Validé le 07/12/2026 |
+| Rangée « Votre secteur » (12 secteurs → page IA, section Secteurs) | Accueil desktop (`632:300`) et mobile (`632:535`), sous l’offre IA | Prête ; aucun micro-indicateur chiffré |
+| FAQ « À qui appartient le code ? » et « Que me remettez-vous à la livraison ? » | FAQ desktop et mobile (`632:727`, `632:735`) | Validé le 07/12/2026 ; les contrats doivent reprendre la même règle |
+| Section « Ce que vous recevez » : 5 à 6 livrables par service, avec un texte rédigé pour chaque service (surtitre, titre, introduction et note de fin différents : « À la livraison », « Au quotidien », « Concrètement »…). Pas de formule commune répétée d’une page à l’autre ; la note renvoie au devis, ou au contrat de maintenance pour la Maintenance. Sur mobile, le titre passe à la ligne (largeur pleine) et une espace insécable évite les mots isolés en fin de ligne. | Les 9 pages de services, desktop (`636:202` à `636:1241`) et mobile (`636:1377` à `636:2248`), avant la FAQ (avant le CTA sur la page IA) | Validé le 07/12/2026 |
+| Composant Encart/Résultats mesurés (`633:10595`) | Design system ; instance masquée dans l’étude Prévisions Cacao & Robusta (`633:13510`) | Affiché seulement avec mesures réelles et accord écrit du client |
+| Bloc dirigeant / équipe | Section Équipe d’À propos (déjà prête, masquée) | Noms, fonctions, photos et accords à fournir |
+| Fourchettes de budget | Champ « Budget estimatif » du formulaire (déjà prêt, masqué en production) | Fourchettes FCFA / EUR à fournir |
+| Prise de rendez-vous, intégrations locales, démo FleetRent | Annotations seulement (Contact, Nos expertises, FleetRent) | Priorité basse ou données à fournir |
+
+Côté code (hors Figma) : renseigner `site.contact.whatsapp` (237695607089) pour afficher les blocs déjà codés ; ajouter `areaServed` au JSON-LD Organisation dès que la liste des pays servis est confirmée (aujourd’hui seul le Cameroun est certain) ; mesurer l’effet de l’écran d’ouverture (environ 8 s à la première visite) sur le taux de rebond une fois la mesure d’audience consentie en place, puis le raccourcir ou le réserver à l’accueil si l’effet est négatif.
+
+### Implémentation (code)
+
+- WhatsApp : `site.contact.whatsapp` renseigné ; lien construit par `whatsappHref()` (`src/lib/whatsapp.ts`, message `cta.whatsappMessage`). Sans numéro, tous les blocs WhatsApp disparaissent. Section CTA : troisième bouton « Inverse contour », puis la phrase `cta.firstCall` sous les boutons. Pied de page : ligne après le téléphone (nouvel onglet). Barre d’action : bouton icône de 48 px en premier, fond `--color-whatsapp` (`#25D366`, Figma) ; l’icône est foncée et non blanche, car le blanc sur ce vert n’atteint pas 3:1 (§10) ; « Appeler » ne garde que son icône sous 21rem de barre (écran < 378 px), pour éviter tout débordement à 360 px.
+- Pastille : `src/components/ui/FirstCallPill.tsx` (verre sombre dans les héros, bleu clair sur Contact ; texte court sous 768 px). Accueil : entrée `hero-in--pill` à 1,94 s, entre les boutons et les repères.
+- Rangée « Votre secteur » : `IaOfferBlock` (variante `home`), liens vers `/services/ia-automatisation?secteur=<id>#secteurs` ; la section Secteurs porte l’ancre `secteurs` et `IaSectorSelector` ouvre le secteur demandé après l’hydratation (la page reste statique).
+- « Ce que vous recevez » : `src/components/sections/services/Deliverables.tsx`, textes `serviceDetail.items.<slug>.receive` et `ia.receive`. Pages de service : juste après « Notre démarche » (donc avant les réalisations associées et la FAQ) ; page IA : après « Confiance et contrôle », avant la FAQ et le CTA.
+- Résultats mesurés : `src/components/cards/MeasuredResults.tsx` lit `src/data/measured-results.ts` (vide) ; ne rend rien sans indicateurs complets (valeur, période, méthode) et `clientConsent: true`. Placé en fin de section 13 de l’étude Prévisions.
+
 ## 13. Journal des modifications
 
 Ce journal est mis à jour à chaque modification du design. Pour Claude Code : comparer la dernière version implémentée avec la plus récente ci-dessous, puis ne retravailler que les écrans et sections cités.
@@ -1912,6 +1938,7 @@ Ce journal est mis à jour à chaque modification du design. Pour Claude Code : 
 | v3.3 | 2026-11-30 | Effet « liquid glass » : 3 styles d’effet (Barre flottante, Panneau clair, Carte sur fond sombre) appliqués aux en-têtes, bouton « Haut de page », bandeau et modales cookies, modale de confirmation, éléments sur fond sombre (hero, schéma IA, badge, sélecteur de langue du menu mobile). | §12 bis |
 | v3.4 | 2026-11-30 | Verre, deuxième passe : barre de filtres Réalisations collée sous l’en-tête, contrôles du carrousel mobile « Nos solutions IA », barre d’action mobile à la place du bouton flottant « Appeler », méga-menu Services desktop, étiquettes des captures en navy 55 %. | §3, §8, §12 bis |
 | v3.5 | 2026-11-30 | Nouvelle réalisation « Institut Africain du Médicament » : étude desktop et mobile (12 sections, `612:87` / `612:992`), carte de grille après Agora, blocs « à la une » mobile et tablette, 3 captures réelles desktop, lien vers l’offre IA en fin d’étude. Écarts du code : l’état vide de la grille desktop (`17:4225`) est retiré, comme dans Figma (avec 8 cartes, il resterait seul sur une 4e rangée) ; textes de l’aperçu de l’accueil et version anglaise des cartes rédigés d’après l’étude (absents de Figma) ; « Ziiiilo » écrit « ZIIIILO » ; tirets cadratins remplacés par « : ». Statut passé à « En ligne » à la demande (le brief indiquait « Version 1 développée et testée »). Mention « Schéma conceptuel : ce n’est pas une capture du back-office Sanity » retirée des schémas (IAM, STE-SCPB, Golden Beans). À recevoir : capture mobile. | §3, §7, §8 |
+| v3.6 | 2026-12-07 | Ajouts issus de la veille Ozirus (§12 ter) : bouton « Écrire sur WhatsApp » (Section CTA, pieds de page, barre d’action mobile, Contact), premier échange gratuit (phrase dans la Section CTA, pastilles dans les héros Accueil et IA et sur Contact), rangée « Votre secteur » sous l’offre IA de l’accueil, 2 questions de FAQ, section « Ce que vous recevez » sur les 9 pages de services (desktop et mobile), composant Encart/Résultats mesurés (instance masquée dans l’étude Prévisions). Annotations seulement : équipe, budgets, prise de rendez-vous, intégrations locales, démo FleetRent. Écart du code : icône foncée sur le bouton WhatsApp vert de la barre d’action mobile (contraste). | §9, §12, §12 ter |
 
 Limites connues : dans le prototype mobile, seul le bouton « Voir le détail » du premier accordéon est relié (Figma ne conserve pas un lien posé sur un calque qui n’existe que dans la variante ouverte) ; l’écran « envoi en cours » n’existe qu’en desktop ; la tablette ne couvre que l’Accueil et le Contact ; les textes des 7 nouvelles pages de détail service restent à valider.
 

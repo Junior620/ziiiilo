@@ -19,7 +19,9 @@ import {
   IaTrust,
   IaUseCases,
 } from "@/components/sections/ia/IaSections";
+import { Deliverables, type DeliverablesTexts } from "@/components/sections/services/Deliverables";
 import { Button } from "@/components/ui/Button";
+import { FirstCallPill } from "@/components/ui/FirstCallPill";
 import { Breadcrumb } from "@/components/ui/Misc";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 import { IA_ANCHORS } from "@/data/ia";
@@ -47,6 +49,7 @@ export default async function IaAutomationPage() {
   const t = await getTranslations("ia");
   const nav = await getTranslations("nav");
   const a11y = await getTranslations("a11y");
+  const cta = await getTranslations("cta");
 
   return (
     <>
@@ -87,6 +90,7 @@ export default async function IaAutomationPage() {
                 {t("hero.secondary")}
               </Button>
             </div>
+            <FirstCallPill text={cta("firstCallPill")} textShort={cta("firstCallPillShort")} />
             <p className="flex max-w-[36rem] items-start gap-12 rounded-lg border border-glass-inverse-border bg-glass-inverse px-16 py-14 text-text-inverse text-body-s">
               <Lightbulb
                 aria-hidden
@@ -111,6 +115,8 @@ export default async function IaAutomationPage() {
       <IaTechnologies />
       <IaRealisations />
       <IaTrust />
+      {/* Ce que vous recevez (v3.6, 636:1241) : entre la confiance et la FAQ, donc avant le CTA */}
+      <Deliverables texts={t.raw("receive") as DeliverablesTexts} />
       <IaFaq />
       <IaProjectCta />
     </>

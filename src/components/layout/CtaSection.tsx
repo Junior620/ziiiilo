@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/Button";
 import { RingMotif } from "@/components/ui/RingMotif";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
+import { whatsappHref } from "@/lib/whatsapp";
 
 type Href = ComponentProps<typeof Link>["href"];
 
@@ -16,6 +17,8 @@ type Href = ComponentProps<typeof Link>["href"];
  * Section CTA : Figma 6:265 (Desktop 6:221 / Mobile 6:243). Fond `--gradient-cta`, anneau,
  * halo qui dérive (§8 n° 20). Animations : titre mot par mot dès 0,2 s, description 0,95 s,
  * boutons 1,2 → 1,6 s, balayage 1,9 s.
+ * v3.6 (§12 ter, validé le 07/12/2026) : bouton « Écrire sur WhatsApp » (message prérempli) quand
+ * un numéro est configuré, puis la phrase du premier échange gratuit sous les boutons.
  */
 export function CtaSection({
   title,
@@ -40,6 +43,8 @@ export function CtaSection({
   const p = primary ?? { label: t("primary"), href: "/contact" as Href };
   const s = secondary === null ? null : (secondary ?? { label: t("secondary"), href: "/services" as Href });
   const heading = title ?? t("title");
+  const a11y = useTranslations("a11y");
+  const whatsapp = whatsappHref(t("whatsappMessage"));
 
   return (
     <section aria-label={heading} className="py-64 desktop:py-120">
@@ -99,6 +104,27 @@ export function CtaSection({
                   {s.label}
                 </Button>
               )}
+              {whatsapp && (
+                <Button
+                  externalHref={whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  variant="inverse-outline"
+                  icon={null}
+                  className="w-full tablet:w-auto"
+                >
+                  {t("whatsapp")}
+                  <span className="sr-only"> {a11y("newTab")}</span>
+                </Button>
+              )}
+            </Reveal>
+            <Reveal
+              as="p"
+              trigger={inView}
+              delay={1400}
+              className="max-w-[34rem] text-text-inverse-muted text-body-s"
+            >
+              {t("firstCall")}
             </Reveal>
           </div>
         </div>
