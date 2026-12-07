@@ -1656,7 +1656,7 @@ Le logo a été vectorisé à partir du fichier fourni, sans modifier typographi
 | --- | --- | --- |
 | `ziiiilo-logo-couleur.svg` | Header, footer clair, documents | Logo/Couleur `4:7` |
 | `ziiiilo-logo-blanc.svg` | Footer (retenu en v3.1) ; autres fonds sombres (hero, CTA) si besoin | Logo/Monochrome blanc `39:3944` |
-| `ziiiilo-symbole.svg` | Favicon, icône d’application, avatar réseaux | Logo/Symbole `39:3915` |
+| `ziiiilo-symbole.svg` | Favicon, icône d’application, avatar réseaux (`src/app/icon.svg` ; versions raster tirées de `ziiiilo-symbole-1024px.png` le 07/12/2026 : `favicon.ico` 16/32/48 px, `icon1.png` 192 px, `apple-icon.png` 180 px sur fond blanc) | Logo/Symbole `39:3915` |
 | `ziiiilo-logo-couleur-2536px.png`, `ziiiilo-logo-blanc-2536px.png`, `ziiiilo-symbole-1024px.png` | Partage social (`og:image`), e-mails, usages hors web | — |
 
 Règles : ratio 2:1 (viewBox `-1 0 634 317`), toujours inséré en SVG inline ou `<img>` avec `alt="ZIIIILO"`, jamais recoloré en CSS, jamais étiré. Hauteur du logo dans le header : 56 px desktop (112 × 56), 48 px mobile (96 × 48). Le monochrome blanc est validé pour le footer (v3.1).
