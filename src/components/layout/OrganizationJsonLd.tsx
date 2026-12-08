@@ -1,16 +1,19 @@
 import { site } from "@/config/site";
 import type { Locale } from "@/i18n/routing";
 import { siteUrl } from "@/lib/seo";
+import { whatsappHref } from "@/lib/whatsapp";
 
 /**
  * JSON-LD de l'accueil : l'entreprise (Organization + ProfessionalService, bureau réel à Douala)
  * et le site (WebSite). Uniquement des faits publiés dans `site.ts` et les mentions légales :
  * pas d'horaires, d'avis, de note ni de zone desservie non confirmée.
+ * WhatsApp (validé le 07/12/2026, §12 ter) : point de contact, seulement si un numéro est configuré.
  */
 export function OrganizationJsonLd({ locale }: { locale: Locale }) {
   const sameAs = Object.values(site.social as Record<string, string>).filter(Boolean);
   const home = new URL("/", siteUrl).toString();
   const orgId = `${home}#organisation`;
+  const whatsapp = whatsappHref();
   const logo = new URL("/brand/ziiiilo-logo-couleur-2536px.png", siteUrl).toString();
   const data = {
     "@context": "https://schema.org",
@@ -33,6 +36,17 @@ export function OrganizationJsonLd({ locale }: { locale: Locale }) {
           addressLocality: "Douala",
           addressCountry: "CM",
         },
+        ...(whatsapp
+          ? {
+              contactPoint: {
+                "@type": "ContactPoint",
+                contactType: "customer service",
+                name: "WhatsApp",
+                telephone: site.contact.whatsapp.replace(/\s/g, ""),
+                url: whatsapp,
+              },
+            }
+          : {}),
         ...(sameAs.length ? { sameAs } : {}),
       },
       {
