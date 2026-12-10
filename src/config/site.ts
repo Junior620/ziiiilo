@@ -29,8 +29,8 @@ export const site = {
     companyName: "ZIIIILO SARL",
     capital: "900 000 FCFA",
     niu: "M012318000983X",
-    /** À configurer : numéro complet (préfixe connu : RC/DLA/2023/B/). */
-    rccm: "",
+    /** Numéro d'immatriculation au RCCM, fourni par ZIIIILO le 10/12/2026. */
+    rccm: "RC/DLA/2023/B/800",
     headOffice: "Bonamoussadi – Rond-point Maetur, BP 8283 Douala",
     publisher: "DJOUNDA NGAPGHO MOMO Christian",
     /** Fonction du directeur de la publication, confirmée le 10/12/2026. */

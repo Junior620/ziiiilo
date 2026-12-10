@@ -8,7 +8,7 @@ Règle du projet : aucune valeur n’est inventée. Tant qu’un champ reste vid
 
 | # | Élément | Où | État |
 | --- | --- | --- | --- |
-| 1 | Numéro RCCM complet (préfixe connu : RC/DLA/2023/B/) | `site.legal.rccm` | Vide |
+| 1 | Numéro RCCM complet | `site.legal.rccm` | Fait : RC/DLA/2023/B/800 (10/12/2026) |
 | 2 | Fonction du directeur de la publication (DJOUNDA NGAPGHO MOMO Christian) | `site.legal.publisherRole` | Fait : Gérant (10/12/2026) |
 | 3 | Droit applicable | `site.legal.governingLaw`, `site.legal.dataProtectionLaw` | Proposé le 10/12/2026 : droit camerounais, juridictions de Douala ; loi n° 2024/017, loi n° 2010/012, RGPD. À valider (relecture juridique) |
 | 4 | Durées de conservation des données (demandes de contact, cookie de consentement…) | `site.legal.retention`, `site.legal.consentDuration` | Proposé le 10/12/2026 : demandes sans suite 3 ans après le dernier échange ; consentement 6 mois. À valider (relecture juridique) |

@@ -64,7 +64,7 @@ function rich(text: string): ReactNode {
 /**
  * Gabarit des pages juridiques : Figma 71:8677 (mentions légales), 71:8970 (confidentialité),
  * 405:87 (cookies), 405:682 (CGU) ; mobile 71:15945, 71:16198, 405:1270, 405:1803.
- * En-tête, sommaire (fixe en desktop), alerte « Modèle à compléter », articles numérotés.
+ * En-tête, sommaire (fixe en desktop), alerte « En attente de relecture juridique », articles numérotés.
  * Les valeurs viennent de `site.ts` ; une valeur absente s'affiche « À configurer ».
  */
 export async function LegalPage({ ns }: { ns: LegalNamespace }) {

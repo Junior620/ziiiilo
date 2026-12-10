@@ -3601,8 +3601,8 @@
     "toc": "Sur cette page",
     "toConfigure": "À configurer",
     "alert": {
-      "title": "Modèle à compléter",
-      "text": "Ce texte doit être relu et validé par un professionnel du droit avant publication. Les champs « À configurer » sont à renseigner par ZIIIILO."
+      "title": "En attente de relecture juridique",
+      "text": "Ce texte doit être relu et validé par un professionnel du droit avant publication."
     },
     "cookieButton": "Gestion des cookies"
   },
@@ -3614,7 +3614,7 @@
     "header": {
       "eyebrow": "Informations légales",
       "title": "Mentions légales",
-      "lead": "Les informations relatives à l’éditeur et à l’hébergeur du site. Les éléments signalés « À configurer » doivent être complétés par ZIIIILO avant la mise en ligne."
+      "lead": "Les informations relatives à l’éditeur et à l’hébergeur du site."
     },
     "sections": [
       {
