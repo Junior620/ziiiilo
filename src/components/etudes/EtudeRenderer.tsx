@@ -172,7 +172,11 @@ function Card({ item, ctx, style }: { item: CardItem; ctx: Ctx; style: "card" | 
               </span>
             )}
           </span>
-          {item.badge && <StatusBadge tone={item.badge.tone}>{item.badge.label}</StatusBadge>}
+          {item.badge && (
+            <StatusBadge tone={item.badge.tone} dark={dark}>
+              {item.badge.label}
+            </StatusBadge>
+          )}
         </div>
       )}
       <div className="flex flex-col gap-8">
@@ -245,7 +249,9 @@ function Compare({ columns, ctx }: { columns: Extract<Block, { type: "compare" }
                   : "border-border-default bg-background-muted",
             )}
           >
-            <StatusBadge tone={col.positive ? "product" : "neutral"}>{col.label}</StatusBadge>
+            <StatusBadge tone={col.positive ? "product" : "neutral"} dark={ctx.dark}>
+              {col.label}
+            </StatusBadge>
             <h3 className={cn("text-h4", ctx.dark ? "text-text-inverse" : "text-text-primary")}>
               {col.title}
             </h3>
@@ -366,7 +372,11 @@ function Steps({
                   {item.text}
                 </p>
               )}
-              {item.badge && <StatusBadge tone={item.badge.tone}>{item.badge.label}</StatusBadge>}
+              {item.badge && (
+                <StatusBadge tone={item.badge.tone} dark={ctx.dark}>
+                  {item.badge.label}
+                </StatusBadge>
+              )}
             </div>
           </Reveal>
         );

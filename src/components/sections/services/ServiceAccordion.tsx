@@ -82,7 +82,7 @@ export function ServiceAccordion({
         >
           {icon}
           <span className="flex min-w-0 flex-1 flex-col gap-2">
-            <span className="text-overline text-primary-default">{overline}</span>
+            <span className="text-text-secondary text-overline">{overline}</span>
             <span className="text-h4 text-text-primary">{title}</span>
           </span>
           <ChevronDown

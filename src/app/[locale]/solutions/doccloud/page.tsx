@@ -23,7 +23,6 @@ import { Reveal, RevealLines } from "@/components/motion/text";
 import {
   BuilderBand,
   CheckList,
-  Eyebrowed,
   IconCard,
   ProductHero,
   Short,
@@ -402,7 +401,6 @@ export default async function DocCloudPage() {
       <section aria-labelledby="vision-title" className="py-64 desktop:py-120">
         <div className="container grid gap-16 tablet:gap-32 desktop:grid-cols-[minmax(0,31.25rem)_minmax(0,1fr)] desktop:gap-96">
           <div className="flex flex-col gap-16">
-            <Eyebrowed eyebrow={t("vision.eyebrow")} />
             <h2 id="vision-title" className="text-h2 text-text-primary">
               <RevealLines as="span" text={t("vision.title")} preset="h2" />
             </h2>

@@ -168,13 +168,11 @@ export default async function EtudePage() {
         }
         badges={
           <>
-            <StatusBadge tone="dark" className="border-primary-brand">
+            <StatusBadge tone="dark">
               <T {...hero.badges[0]} />
             </StatusBadge>
             <StatusBadge tone="available">{hero.badges[1].text}</StatusBadge>
-            <StatusBadge tone="neutral" className="bg-surface-default text-text-primary">
-              {hero.badges[2].text}
-            </StatusBadge>
+            <StatusBadge tone="neutral">{hero.badges[2].text}</StatusBadge>
           </>
         }
         title={hero.title}
@@ -459,7 +457,7 @@ export default async function EtudePage() {
           {/* Côté employé : deux téléphones */}
           <div className="grid gap-32 tablet:rounded-2xl tablet:border tablet:border-glass-card-border tablet:bg-glass-card tablet:p-40 desktop:grid-cols-[minmax(0,1fr)_minmax(0,36rem)] desktop:items-center desktop:gap-56">
             <Reveal className="flex flex-col gap-16 max-tablet:hidden">
-              <p className="text-overline text-text-accent-on-dark">{apercu.employee.label}</p>
+              <p className="text-text-accent-on-dark text-overline">{apercu.employee.label}</p>
               <h3 className="text-text-inverse text-h3">{apercu.employee.title}</h3>
               {apercu.employee.items.map((it) => (
                 <p key={it} className="text-body-l text-text-inverse-muted">
@@ -545,7 +543,7 @@ export default async function EtudePage() {
               className="desktop:px-32"
             />
             <Reveal className="flex flex-col items-start gap-16 rounded-lg border border-glass-card-border bg-glass-card p-20 tablet:p-24">
-              <p className="text-overline text-text-accent-on-dark">{espace.addressLabel}</p>
+              <p className="text-text-accent-on-dark text-overline">{espace.addressLabel}</p>
               <p className="rounded-full border border-inverse-line bg-secondary-dark px-12 py-6 font-medium text-text-inverse text-body-s">
                 {espace.address}
               </p>

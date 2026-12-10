@@ -58,7 +58,7 @@ export async function HomeRealisations() {
 
         <div className="flex flex-col gap-48 desktop:gap-80">
           <div className="flex flex-col gap-16 desktop:gap-24">
-            <h3 className="text-overline text-accent-cyan">{t("featured")}</h3>
+            <h3 className="text-text-inverse-muted text-label-l">{t("featured")}</h3>
             <ul className="grid gap-24 desktop:grid-cols-2">
               {featured.map((r, i) => {
                 const key = `items.${r.slug}` as const;
@@ -89,7 +89,7 @@ export async function HomeRealisations() {
           {/* Carrousel aimanté sur mobile (contrôles sous la liste) et tablette (à droite du titre) ;
               rangée de 4 sur desktop, sans contrôles. */}
           <div className="grid gap-y-24 tablet:grid-cols-[minmax(0,1fr)_auto] tablet:items-end tablet:gap-x-24">
-            <h3 className="text-overline text-accent-cyan">{t("others")}</h3>
+            <h3 className="text-text-inverse-muted text-label-l">{t("others")}</h3>
             <CarouselControls
               targetId="realisations-autres"
               count={others.length}

@@ -112,18 +112,14 @@ export default async function EtudePage() {
         identity={null}
         badges={
           <>
-            <StatusBadge tone="dark" className="border-primary-brand">
-              {hero.badges[0]}
-            </StatusBadge>
+            <StatusBadge tone="dark">{hero.badges[0]}</StatusBadge>
             <StatusBadge
               tone="available"
               pulse={!!realisation && STATUTS_ACTIFS.includes(realisation.statut)}
             >
               {realisation ? statuts(realisation.statut) : hero.badges[1]}
             </StatusBadge>
-            <StatusBadge tone="neutral" className="bg-surface-default text-text-primary">
-              {hero.badges[2]}
-            </StatusBadge>
+            <StatusBadge tone="neutral">{hero.badges[2]}</StatusBadge>
           </>
         }
         title={hero.title}

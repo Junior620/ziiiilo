@@ -168,22 +168,18 @@ export default async function EtudePage() {
         }
         badges={
           <>
-            <StatusBadge tone="dark" className="border-primary-brand max-tablet:hidden">
+            <StatusBadge tone="dark" className="max-tablet:hidden">
               {hero.badges[0]}
             </StatusBadge>
             {/* Mobile (157:17634) : le premier badge est scindé en deux pour tenir à 360 px. */}
             {badge0.map((part) => (
-              <StatusBadge key={part} tone="dark" className="border-primary-brand tablet:hidden">
+              <StatusBadge key={part} tone="dark" className="tablet:hidden">
                 {part}
               </StatusBadge>
             ))}
             <StatusBadge tone="available">{hero.badges[1]}</StatusBadge>
-            <StatusBadge tone="neutral" className="bg-surface-default text-text-primary">
-              {hero.badges[2]}
-            </StatusBadge>
-            <StatusBadge tone="neutral" className="bg-surface-default text-text-primary">
-              {hero.badges[3]}
-            </StatusBadge>
+            <StatusBadge tone="neutral">{hero.badges[2]}</StatusBadge>
+            <StatusBadge tone="neutral">{hero.badges[3]}</StatusBadge>
           </>
         }
         title={hero.title}
@@ -239,7 +235,7 @@ export default async function EtudePage() {
             ))}
           </ul>
           <Reveal className="flex flex-col gap-16 rounded-xl bg-background-inverse p-20 tablet:p-24">
-            <p className="text-overline text-text-accent-on-dark">{defi.illustration.label}</p>
+            <p className="text-text-accent-on-dark text-overline">{defi.illustration.label}</p>
             <p className="text-text-inverse-muted text-body-s">{defi.illustration.text}</p>
             <Image
               src={`${MEDIA}/volatilite-courbe.webp`}
@@ -519,7 +515,7 @@ export default async function EtudePage() {
             ))}
           </ul>
           <Reveal className="flex flex-col gap-24 rounded-xl bg-background-inverse p-20 text-text-inverse tablet:p-32">
-            <p className="text-overline text-text-accent-on-dark">{ml.chainLabel}</p>
+            <p className="text-text-accent-on-dark text-overline">{ml.chainLabel}</p>
             <ol className="flex flex-col items-stretch gap-8 desktop:flex-row desktop:items-center">
               {ml.chain.map((step, i) => {
                 const Icon = CHAIN_ICONS[i];
@@ -784,7 +780,7 @@ export default async function EtudePage() {
         <div className="flex flex-col gap-24">
           <div className="grid gap-16 desktop:grid-cols-[minmax(0,21.25rem)_minmax(0,1fr)] desktop:gap-24">
             <Reveal className="flex flex-col gap-16 rounded-xl bg-background-inverse p-20 text-text-inverse tablet:p-24">
-              <p className="text-overline text-text-accent-on-dark">{auto.calendarLabel}</p>
+              <p className="text-text-accent-on-dark text-overline">{auto.calendarLabel}</p>
               <p className="sr-only">{auto.daysLabel}</p>
               <ul aria-hidden className="flex flex-wrap gap-4">
                 {auto.days.map((d, i) => (
@@ -879,7 +875,7 @@ export default async function EtudePage() {
                 </Reveal>
               ))}
               <Reveal className="flex flex-col gap-8 rounded-xl border border-border-default bg-background-subtle p-20">
-                <p className="text-overline text-primary-default">{auto.rolesLabel}</p>
+                <p className="text-primary-default text-overline">{auto.rolesLabel}</p>
                 <p className="text-text-secondary text-body-s">{auto.roles}</p>
               </Reveal>
             </div>

@@ -148,12 +148,8 @@ export default async function EtudePage() {
         }
         badges={
           <>
-            <StatusBadge tone="dark" className="border-primary-brand">
-              {hero.badges[0]}
-            </StatusBadge>
-            <StatusBadge tone="neutral" className="bg-surface-default text-text-primary">
-              {hero.badges[1]}
-            </StatusBadge>
+            <StatusBadge tone="dark">{hero.badges[0]}</StatusBadge>
+            <StatusBadge tone="neutral">{hero.badges[1]}</StatusBadge>
           </>
         }
         title={hero.title}
@@ -601,7 +597,7 @@ export default async function EtudePage() {
               className="desktop:px-32"
             />
             <Reveal className="flex flex-col gap-16 rounded-lg border border-glass-card-border bg-glass-card p-20 tablet:p-24">
-              <p className="text-overline text-text-accent-on-dark">{adapt.needLabel}</p>
+              <p className="text-text-accent-on-dark text-overline">{adapt.needLabel}</p>
               <ul className="flex flex-wrap gap-8">
                 {adapt.needs.map((n) => (
                   <li

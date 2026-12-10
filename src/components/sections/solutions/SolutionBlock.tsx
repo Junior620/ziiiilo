@@ -96,7 +96,7 @@ export function SolutionBlock({
       </div>
 
       <div className="flex min-w-0 flex-1 flex-col gap-16 desktop:gap-24 desktop:p-56">
-        <ul className="flex flex-wrap gap-8">
+        <ul className="status-meta-list flex flex-wrap gap-8">
           {badges.map((badge) => (
             <li key={badge.label}>
               <StatusBadge tone={badge.tone} pulse={badge.pulse}>

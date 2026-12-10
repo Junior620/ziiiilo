@@ -22,7 +22,6 @@ export function MeasuredResults({ slug, className }: { slug: string; className?:
         className,
       )}
     >
-      <p className="text-overline text-primary-default">{t("eyebrow")}</p>
       <h3 id={titleId} className="text-text-primary text-h3">
         {t("title")}
       </h3>

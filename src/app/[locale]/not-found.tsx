@@ -1,9 +1,8 @@
 import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { Reveal, RevealLines, TypeLine } from "@/components/motion/text";
+import { Reveal, RevealLines } from "@/components/motion/text";
 import { Button } from "@/components/ui/Button";
-import { BrandMark } from "@/components/ui/Misc";
 import { RingMotif } from "@/components/ui/RingMotif";
 import { Link } from "@/i18n/navigation";
 
@@ -48,10 +47,8 @@ export default async function NotFound() {
             <span className="code-404-cursor" />
           </p>
           <div className="flex max-w-[36rem] flex-col items-start gap-20 desktop:max-w-[42rem] desktop:gap-24">
-            <p className="inline-flex items-center gap-10">
-              <BrandMark />
-              <TypeLine text={t("eyebrow")} inViewRef className="text-overline text-primary-default" />
-            </p>
+            {/* « Erreur 404 » reste lisible : le grand 404 est décoratif (aria-hidden). */}
+            <p className="text-text-secondary text-overline">{t("eyebrow")}</p>
             <RevealLines
               as="h1"
               id="not-found-title"
@@ -89,7 +86,7 @@ export default async function NotFound() {
         className="pt-32 pb-64 tablet:pt-56 desktop:pt-80 desktop:pb-96"
       >
         <div className="container flex flex-col gap-20 desktop:gap-24">
-          <h2 id="useful-title" className="text-overline text-text-secondary">
+          <h2 id="useful-title" className="text-text-secondary text-overline">
             {t("usefulTitle")}
           </h2>
           <ul className="grid gap-12 tablet:grid-cols-2 tablet:gap-16 desktop:grid-cols-4 desktop:gap-24">

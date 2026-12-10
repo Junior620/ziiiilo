@@ -1886,6 +1886,20 @@ Côté code (hors Figma) : renseigner `site.contact.whatsapp` (237695607089) pou
 - « Ce que vous recevez » : `src/components/sections/services/Deliverables.tsx`, textes `serviceDetail.items.<slug>.receive` et `ia.receive`. Pages de service : juste après « Notre démarche » (donc avant les réalisations associées et la FAQ) ; page IA : après « Confiance et contrôle », avant la FAQ et le CTA.
 - Résultats mesurés : `src/components/cards/MeasuredResults.tsx` lit `src/data/measured-results.ts` (vide) ; ne rend rien sans indicateurs complets (valeur, période, méthode) et `clientConsent: true`. Placé en fin de section 13 de l’étude Prévisions.
 
+## 12 quater. Sobriété : surtitres et pastilles retirés (v3.7, code)
+
+Décision du 10/12/2026, appliquée dans le code avant Figma : les surtitres bleus en capitales espacées au-dessus de chaque titre et les pastilles à point coloré faisaient « site généré ». Option retenue : **ligne de méta** (titre d’abord, puis une ligne de texte gris).
+
+| Élément | Avant | Depuis v3.7 |
+| --- | --- | --- |
+| Surtitre d’en-tête de section et de page (`6:220`, `6:185`) | Marque tricolore + texte bleu en capitales, tapé | Retiré : le titre porte la section. `eyebrow` reste dans les props et le contenu, sans rendu (`SectionHeader`, `PageHeader`). Conservé seulement comme libellé quand il est le seul repère d’un bloc (Mission, Vision, Ambitions : `Eyebrow`, sans marque ni capitales) et pour « Erreur 404 ». |
+| Badge (`4:565`) | Pastille arrondie, fond teinté, point (pulsant pour les statuts actifs) | Texte gris (`text-body-s`), sans fond ni point ; statuts voisins séparés par « · » placé en fin d’élément (`.status-meta`, `.status-meta-list`). Gris clair sur fond sombre (`tone="dark"`, prop `dark` ou parent `data-surface="dark"`). |
+| Carte/Réalisation | Pastilles, puis domaines en capitales cyan, puis titre | Titre, puis une ligne « type · statut · domaines » (ex. « Produit ZIIIILO · En développement · MobilityTech · SaaS »). Carte compacte : titre puis domaines. |
+| Style `text-overline` | 12 px, capitales, interlettrage 0,12 em | 13 px semi-gras, casse normale ; les libellés au-dessus d’un titre de carte passent en gris. |
+| Mention « Premier échange » (§12 ter) | Pastille avec point cyan | Ligne de texte gris. |
+
+À reporter dans Figma : composants `En-tête de section` (6:220, surtitre masqué par défaut), `Badge` (4:565, variante texte seul), style Overline, cartes Réalisation. La marque tricolore (`BrandMark`) n’est plus utilisée dans le code.
+
 ## 13. Journal des modifications
 
 Ce journal est mis à jour à chaque modification du design. Pour Claude Code : comparer la dernière version implémentée avec la plus récente ci-dessous, puis ne retravailler que les écrans et sections cités.
@@ -1939,6 +1953,7 @@ Ce journal est mis à jour à chaque modification du design. Pour Claude Code : 
 | v3.4 | 2026-11-30 | Verre, deuxième passe : barre de filtres Réalisations collée sous l’en-tête, contrôles du carrousel mobile « Nos solutions IA », barre d’action mobile à la place du bouton flottant « Appeler », méga-menu Services desktop, étiquettes des captures en navy 55 %. | §3, §8, §12 bis |
 | v3.5 | 2026-11-30 | Nouvelle réalisation « Institut Africain du Médicament » : étude desktop et mobile (12 sections, `612:87` / `612:992`), carte de grille après Agora, blocs « à la une » mobile et tablette, 3 captures réelles desktop, lien vers l’offre IA en fin d’étude. Écarts du code : l’état vide de la grille desktop (`17:4225`) est retiré, comme dans Figma (avec 8 cartes, il resterait seul sur une 4e rangée) ; textes de l’aperçu de l’accueil et version anglaise des cartes rédigés d’après l’étude (absents de Figma) ; « Ziiiilo » écrit « ZIIIILO » ; tirets cadratins remplacés par « : ». Statut passé à « En ligne » à la demande (le brief indiquait « Version 1 développée et testée »). Mention « Schéma conceptuel : ce n’est pas une capture du back-office Sanity » retirée des schémas (IAM, STE-SCPB, Golden Beans). À recevoir : capture mobile. | §3, §7, §8 |
 | v3.6 | 2026-12-07 | Ajouts issus de la veille Ozirus (§12 ter) : bouton « Écrire sur WhatsApp » (Section CTA, pieds de page, barre d’action mobile, Contact), premier échange gratuit (phrase dans la Section CTA, pastilles dans les héros Accueil et IA et sur Contact), rangée « Votre secteur » sous l’offre IA de l’accueil, 2 questions de FAQ, section « Ce que vous recevez » sur les 9 pages de services (desktop et mobile), composant Encart/Résultats mesurés (instance masquée dans l’étude Prévisions). Annotations seulement : équipe, budgets, prise de rendez-vous, intégrations locales, démo FleetRent. Écart du code : icône foncée sur le bouton WhatsApp vert de la barre d’action mobile (contraste). | §9, §12, §12 ter |
+| v3.7 (code) | 2026-12-10 | Sobriété (§12 quater) : surtitres des en-têtes de section et de page retirés ; badges rendus en ligne de méta (texte gris, « · », sans pastille ni point) ; cartes Réalisation en « titre puis méta » ; style Overline en casse normale ; mention « Premier échange » sans pastille. Appliqué dans le code, à reporter dans Figma. | §4, §6, §12 ter, §12 quater |
 
 Limites connues : dans le prototype mobile, seul le bouton « Voir le détail » du premier accordéon est relié (Figma ne conserve pas un lien posé sur un calque qui n’existe que dans la variante ouverte) ; l’écran « envoi en cours » n’existe qu’en desktop ; la tablette ne couvre que l’Accueil et le Contact ; les textes des 7 nouvelles pages de détail service restent à valider.
 

@@ -154,10 +154,9 @@
 @utility text-label-s {
   font: 500 0.75rem / 1rem var(--font-body);
 }
+/* v3.7 (10/12/2026) : libellé en minuscules, sans capitales espacées (§12 quater) */
 @utility text-overline {
-  font: 600 0.75rem / 1.33 var(--font-body);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font: 600 0.8125rem / 1.25rem var(--font-body);
 }
 @utility text-stat {
   font: 600 2rem / 2.5rem var(--font-display);
@@ -418,6 +417,13 @@
     background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.7), transparent);
     animation: shimmer 1.4s ease-in-out infinite;
   }
+}
+/* Ligne de méta (v3.7) : point médian après chaque statut suivi d'un autre ; placé en fin
+   d'élément pour qu'un retour à la ligne ne commence jamais par « · ». */
+.status-meta:has(+ .status-meta)::after,
+.status-meta-list > li:has(+ li) > .status-meta::after {
+  content: "·";
+  margin-inline-start: var(--space-8);
 }
 .status-dot--pulse {
   animation: pulse-dot 2s ease-out infinite;

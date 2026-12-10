@@ -2,17 +2,17 @@
 
 import { useInView } from "motion/react";
 import { useRef } from "react";
-import { BrandMark } from "@/components/ui/Misc";
-import { CircuitUnderline, RevealLines, RevealScan, TypeLine } from "@/components/motion/text";
+import { CircuitUnderline, RevealLines, RevealScan } from "@/components/motion/text";
 import { cn } from "@/lib/cn";
 
 /**
  * En-tête de section : Figma 6:220 (Alignement Gauche / Centré × Thème Clair / Sombre).
  * Animations (§8 v1.3) : surtitre tapé 0,5 s ; titre ligne par ligne dès 0,35 s ;
  * description à 0,8 s ; balayage lumineux du titre sur fond sombre (1,3 s).
+ * v3.7 (10/12/2026, §12 quater) : le surtitre n'est plus affiché, le titre porte la section.
+ * `eyebrow` reste accepté (textes conservés dans le contenu) mais n'est pas rendu.
  */
 export function SectionHeader({
-  eyebrow,
   title,
   titleShort,
   description,
@@ -27,6 +27,7 @@ export function SectionHeader({
   id,
   children,
 }: {
+  /** Non rendu depuis v3.7. */
   eyebrow?: string;
   title: string;
   /** Titre raccourci de la maquette mobile (sous 768 px). */
@@ -65,16 +66,6 @@ export function SectionHeader({
         className,
       )}
     >
-      {eyebrow && (
-        <p className="inline-flex items-center gap-10">
-          <BrandMark />
-          <TypeLine
-            text={eyebrow}
-            inViewRef={inView}
-            className={cn("text-overline", dark ? "text-text-accent-on-dark" : "text-primary-default")}
-          />
-        </p>
-      )}
       <Heading
         id={id}
         className={cn(

@@ -24,7 +24,6 @@ import { Reveal, RevealLines } from "@/components/motion/text";
 import {
   BuilderBand,
   CheckList,
-  Eyebrowed,
   IconCard,
   ProductHero,
   Short,
@@ -149,7 +148,6 @@ export default async function FleetRentPage() {
       <section aria-labelledby="presentation-title" className="py-64 desktop:py-120">
         <div className="container grid gap-16 tablet:gap-32 desktop:grid-cols-[minmax(0,31.25rem)_minmax(0,1fr)] desktop:gap-96">
           <div className="flex flex-col gap-16">
-            <Eyebrowed eyebrow={t("presentation.eyebrow")} />
             <h2 id="presentation-title" className="text-h2 text-text-primary">
               <RevealLines as="span" text={t("presentation.title")} preset="h2" />
             </h2>

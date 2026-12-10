@@ -1,18 +1,17 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { Reveal, RevealLines, TypeLine } from "@/components/motion/text";
-import { BrandMark } from "@/components/ui/Misc";
+import { Reveal, RevealLines } from "@/components/motion/text";
 import { RingMotif } from "@/components/ui/RingMotif";
 import { cn } from "@/lib/cn";
 
 /**
  * En-tête de page intérieure (Services, Solutions, À propos, Réalisations, FAQ, Contact,
- * pages juridiques) : fond `--gradient-page-header`, surtitre tapé, H1 Display L
- * révélé ligne par ligne au montage, chapô. Seul H1 de la page.
+ * pages juridiques) : fond `--gradient-page-header`, H1 Display L révélé ligne par ligne au
+ * montage, chapô. Seul H1 de la page. Surtitre retiré en v3.7 (§12 quater) : `eyebrow` reste
+ * accepté mais n'est pas rendu.
  */
 export function PageHeader({
-  eyebrow,
   title,
   titleShort,
   lead,
@@ -24,6 +23,7 @@ export function PageHeader({
   ring = true,
   className,
 }: {
+  /** Non rendu depuis v3.7. */
   eyebrow?: string;
   title: string;
   /** Titre raccourci des maquettes mobile (affiché sous 768 px, un seul H1 visible). */
@@ -67,12 +67,6 @@ export function PageHeader({
           )}
         >
           {breadcrumb}
-          {eyebrow && (
-            <p className="inline-flex items-center gap-10">
-              <BrandMark />
-              <TypeLine text={eyebrow} inViewRef className="text-overline text-primary-default" />
-            </p>
-          )}
           <RevealLines
             as="h1"
             text={title}

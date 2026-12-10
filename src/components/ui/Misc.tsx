@@ -80,7 +80,12 @@ export function Breadcrumb({
       position: i + 1,
       name: item.label,
       ...(item.href && i < items.length - 1
-        ? { item: new URL(getPathname({ href: item.href as Parameters<typeof getPathname>[0]["href"], locale }), origin).toString() }
+        ? {
+            item: new URL(
+              getPathname({ href: item.href as Parameters<typeof getPathname>[0]["href"], locale }),
+              origin,
+            ).toString(),
+          }
         : {}),
     })),
   };
@@ -155,7 +160,7 @@ export function Alert({
   );
 }
 
-/* --- Surtitre avec marque tricolore (6:185) --- */
+/* --- Libellé de bloc (ex-surtitre 6:185) : sans marque tricolore ni capitales depuis v3.7 --- */
 export function Eyebrow({
   children,
   theme = "light",
@@ -166,16 +171,14 @@ export function Eyebrow({
   className?: string;
 }) {
   return (
-    <span className={cn("inline-flex items-center gap-10", className)}>
-      <BrandMark />
-      <span
-        className={cn(
-          "text-overline",
-          theme === "dark" ? "text-text-accent-on-dark" : "text-primary-default",
-        )}
-      >
-        {children}
-      </span>
+    <span
+      className={cn(
+        "text-label-l",
+        theme === "dark" ? "text-text-inverse-muted" : "text-text-secondary",
+        className,
+      )}
+    >
+      {children}
     </span>
   );
 }

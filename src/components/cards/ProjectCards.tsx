@@ -12,7 +12,7 @@ type Visit = { href: string; label: string; newTabLabel: string } | null;
 
 function Badges({ badges, className }: { badges: readonly ProjectBadge[]; className?: string }) {
   return (
-    <ul className={cn("flex flex-wrap gap-6 tablet:gap-8", className)}>
+    <ul className={cn("status-meta-list flex flex-wrap gap-6 tablet:gap-8", className)}>
       {badges.map((badge) => (
         <li key={badge.label}>
           <StatusBadge tone={badge.tone}>{badge.label}</StatusBadge>

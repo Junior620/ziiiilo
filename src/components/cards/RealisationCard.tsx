@@ -2,8 +2,8 @@ import { ArrowRight, ExternalLink } from "lucide-react";
 import Image from "next/image";
 import type { ComponentProps } from "react";
 import { Button } from "@/components/ui/Button";
-import { StatusBadge, type BadgeTone } from "@/components/ui/StatusBadge";
-import { STATUTS_ACTIFS, type Realisation, type Statut } from "@/data/realisations";
+import type { BadgeTone } from "@/components/ui/StatusBadge";
+import type { Realisation, Statut } from "@/data/realisations";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
 
@@ -28,7 +28,8 @@ export function statutTone(statut: Statut): BadgeTone {
 /**
  * Carte/Réalisation vedette : Figma 101:2087 (FleetRent 101:2088, CocoaTrack 317:1237,
  * STE-SCPB 243:87, Ninety One Foot Academy 283:87). Verre sur fond sombre (4 %, bordure 10 %),
- * visuel 588 × 300 exporté de Figma, badges, domaines, titre, description, actions.
+ * visuel 588 × 300 exporté de Figma, titre, ligne de méta (type · statut · domaines, v3.7),
+ * description, actions.
  * Survol : léger zoom du visuel (pointeur fin).
  */
 export function RealisationCard({
@@ -63,7 +64,8 @@ export function RealisationCard({
   className?: string;
 }) {
   const href = realisation.route as Href;
-  const pulse = STATUTS_ACTIFS.includes(realisation.statut);
+  // Ligne de méta (v3.7, §12 quater) : type, statut et domaines en une phrase, sous le titre.
+  const meta = [typeBadge, statutLabel, extraBadge, domains].filter(Boolean).join(" · ");
   return (
     <article
       className={cn(
@@ -83,15 +85,10 @@ export function RealisationCard({
         />
       </div>
       <div className="flex flex-1 flex-col gap-14 p-20 tablet:p-24">
-        <div className="flex flex-wrap gap-8">
-          <StatusBadge tone="dark">{typeBadge}</StatusBadge>
-          <StatusBadge tone={statutTone(realisation.statut)} pulse={pulse}>
-            {statutLabel}
-          </StatusBadge>
-          {extraBadge && <StatusBadge tone="neutral">{extraBadge}</StatusBadge>}
+        <div className="flex flex-col gap-6">
+          <Heading className="text-h4 text-text-inverse">{realisation.nom}</Heading>
+          <p className="font-medium text-text-inverse-muted text-body-s">{meta}</p>
         </div>
-        <p className="text-overline text-accent-cyan">{domains}</p>
-        <Heading className="text-h4 text-text-inverse">{realisation.nom}</Heading>
         <p className="text-text-inverse-muted text-body-s">{description}</p>
         <div className="mt-auto flex flex-col gap-12 pt-4 tablet:flex-row">
           <Button
@@ -151,8 +148,8 @@ export function CompactRealisationCard({
         className,
       )}
     >
-      <p className="text-overline text-accent-cyan">{domains}</p>
       <Heading className="text-text-inverse text-h5">{realisation.nom}</Heading>
+      <p className="font-medium text-text-inverse-muted text-body-s">{domains}</p>
       <p className="text-text-inverse-muted text-body-s">{description}</p>
       <Link
         href={realisation.route as Href}

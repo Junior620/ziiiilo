@@ -85,7 +85,9 @@ export async function EtudeHero({
             className="flex flex-col items-start gap-24 max-tablet:gap-16"
           >
             {identity}
-            <div className="flex flex-wrap gap-8">{badges}</div>
+            <div data-surface="dark" className="flex flex-wrap gap-8">
+              {badges}
+            </div>
           </Reveal>
           <h1 className="max-w-[36.25rem] text-display-l text-text-inverse">
             <RevealScan text={title} preset="h2" trigger="mount" scanAt={1300} />

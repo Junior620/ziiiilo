@@ -1,10 +1,9 @@
 import { Check, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import { Logo } from "@/components/brand/Logo";
-import { Reveal, RevealLines, TypeLine } from "@/components/motion/text";
+import { Reveal, RevealLines } from "@/components/motion/text";
 import { Button } from "@/components/ui/Button";
 import { IconTile, type IconTone } from "@/components/ui/IconTile";
-import { BrandMark } from "@/components/ui/Misc";
 import { StatusBadge, type BadgeTone } from "@/components/ui/StatusBadge";
 import { cn } from "@/lib/cn";
 
@@ -67,7 +66,10 @@ export function ProductHero({
         <div className="flex flex-col items-start gap-20 desktop:gap-24">
           {breadcrumb}
           <Reveal trigger="mount" delay={100} className="flex flex-wrap gap-8">
-            {badges}
+            {/* Fond sombre : les statuts en texte passent en gris clair (StatusBadge). */}
+            <span data-surface="dark" className="contents">
+              {badges}
+            </span>
           </Reveal>
           <RevealLines
             as="h1"
@@ -107,20 +109,6 @@ export function ProductHero({
         </Reveal>
       </div>
     </section>
-  );
-}
-
-/** Surtitre + titre H2 + description, sans animation de titre (sections à deux colonnes). */
-export function Eyebrowed({ eyebrow, dark = false }: { eyebrow: string; dark?: boolean }) {
-  return (
-    <p className="inline-flex items-center gap-10">
-      <BrandMark />
-      <TypeLine
-        text={eyebrow}
-        inViewRef
-        className={cn("text-overline", dark ? "text-text-accent-on-dark" : "text-primary-default")}
-      />
-    </p>
   );
 }
 
@@ -227,7 +215,7 @@ export function StatusFeatureCard({
     <div className="flex h-full min-h-60 min-w-0 items-center gap-12 rounded-md border border-glass-card-border bg-glass-card px-12 py-8 tablet:flex-col tablet:items-stretch tablet:gap-16 tablet:rounded-lg tablet:p-24">
       <div className="flex items-center gap-12 tablet:justify-between">
         <IconTile icon={icon} tone="glass" size="M" />
-        <StatusBadge tone={status.tone} className="max-tablet:hidden">
+        <StatusBadge tone={status.tone} dark className="max-tablet:hidden">
           {status.label}
         </StatusBadge>
       </div>
@@ -235,7 +223,7 @@ export function StatusFeatureCard({
         <h3 className="text-text-inverse text-label-m tablet:text-h5">{title}</h3>
         <p className="text-text-inverse-muted text-body-s max-tablet:sr-only">{text}</p>
       </div>
-      <StatusBadge tone={status.tone} className="tablet:hidden">
+      <StatusBadge tone={status.tone} dark className="tablet:hidden">
         {status.label}
       </StatusBadge>
     </div>

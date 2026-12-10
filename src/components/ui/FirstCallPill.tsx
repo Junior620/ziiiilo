@@ -1,9 +1,10 @@
 import { cn } from "@/lib/cn";
 
 /**
- * Pastille « Premier échange » (§12 ter, v3.6 ; héros Accueil 635:5336 / 635:5339, héros IA
- * 635:5342 / 635:5345, Contact 635:5361 / 635:5365). Point cyan, texte court sous 768 px
- * (« … · 30 min »), complet au-delà (« … · sans engagement »). Validé par ZIIIILO le 07/12/2026.
+ * Mention « Premier échange » (§12 ter, v3.6 ; héros Accueil 635:5336 / 635:5339, héros IA
+ * 635:5342 / 635:5345, Contact 635:5361 / 635:5365). Depuis v3.7 (§12 quater) : simple ligne de
+ * texte gris, sans pastille ni point. Texte court sous 768 px (« … · 30 min »), complet au-delà
+ * (« … · sans engagement »). Validé par ZIIIILO le 07/12/2026.
  */
 export function FirstCallPill({
   text,
@@ -20,14 +21,11 @@ export function FirstCallPill({
   return (
     <p
       className={cn(
-        "inline-flex w-fit items-center gap-8 rounded-full border px-14 py-8 font-medium text-body-s",
-        theme === "dark"
-          ? "border-glass-inverse-border bg-glass-inverse text-text-inverse"
-          : "border-primary-default/25 bg-primary-default/8 text-text-primary",
+        "font-medium text-body-s",
+        theme === "dark" ? "text-text-inverse-muted" : "text-text-secondary",
         className,
       )}
     >
-      <span aria-hidden className="size-8 shrink-0 rounded-full bg-accent-cyan" />
       {textShort ? (
         <>
           <span className="tablet:hidden">{textShort}</span>

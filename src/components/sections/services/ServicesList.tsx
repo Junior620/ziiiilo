@@ -65,7 +65,7 @@ function ServiceSection({ service, index, t }: { service: Service; index: number
         >
           <div className="flex w-560 shrink-0 flex-col gap-24">
             <div className="flex flex-col gap-10">
-              <p className="text-overline text-primary-default">{overline}</p>
+              <p className="text-text-secondary text-overline">{overline}</p>
               <RevealLines
                 as="h2"
                 text={title}
@@ -241,7 +241,7 @@ function ServiceExample({
         )}
       </figure>
       <div className="flex min-w-0 flex-col gap-12">
-        <p className="text-overline text-primary-default">{t("labels.example")}</p>
+        <p className="text-text-secondary text-overline">{t("labels.example")}</p>
         <h3 className="text-h4 text-text-primary">{title}</h3>
         <p className="text-text-secondary text-body-s tablet:text-body-m">
           {hasShort ? (

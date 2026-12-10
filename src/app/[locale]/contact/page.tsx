@@ -1,11 +1,10 @@
 import { ArrowRight, Mail, MessageCircle, Phone, type LucideIcon } from "lucide-react";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { Reveal, RevealLines, TypeLine } from "@/components/motion/text";
+import { Reveal, RevealLines } from "@/components/motion/text";
 import { ContactForm } from "@/components/sections/contact/ContactForm";
 import { Button } from "@/components/ui/Button";
 import { FirstCallPill } from "@/components/ui/FirstCallPill";
-import { BrandMark } from "@/components/ui/Misc";
 import { RingMotif } from "@/components/ui/RingMotif";
 import { site } from "@/config/site";
 import { buildMetadata } from "@/lib/seo";
@@ -86,10 +85,6 @@ export default async function ContactPage() {
         {/* Introduction */}
         <div className="flex flex-col gap-24 desktop:w-[27.5rem] desktop:shrink-0 desktop:gap-32">
           <div className="flex flex-col gap-20">
-            <p className="inline-flex items-center gap-10">
-              <BrandMark />
-              <TypeLine text={t("header.eyebrow")} inViewRef className="text-overline text-primary-default" />
-            </p>
             <RevealLines
               as="h1"
               id="contact-title"
