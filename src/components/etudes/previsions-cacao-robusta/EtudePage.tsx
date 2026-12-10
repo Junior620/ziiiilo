@@ -590,9 +590,7 @@ export default async function EtudePage() {
       >
         <div className="flex flex-col gap-32 desktop:gap-48">
           <Reveal>
-            <blockquote className="border-l-4 border-accent-cyan pl-16 text-text-inverse text-h3">
-              {valid.quote}
-            </blockquote>
+            <blockquote className="text-text-inverse text-h3">{valid.quote}</blockquote>
           </Reveal>
           <div className="grid gap-32 desktop:grid-cols-[minmax(0,27.5rem)_minmax(0,1fr)] desktop:gap-24">
             <Reveal className="flex flex-col gap-16">

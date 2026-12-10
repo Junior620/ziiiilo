@@ -564,10 +564,8 @@ function BlockView({ block, ctx }: { block: Block; ctx: Ctx }): ReactNode {
       return (
         <div
           role="note"
-          className={cn(
-            "flex items-start gap-12 rounded-lg border-l-4 p-16 tablet:p-20",
-            warning ? "border-warning-default bg-warning-subtle" : "border-primary-brand bg-primary-subtle",
-          )}
+          // v3.7 : encadré neutre, sans barre latérale colorée ; l'icône porte le ton
+          className="flex items-start gap-12 rounded-lg border border-border-default bg-background-muted p-16 tablet:p-20"
         >
           <AlertIcon
             aria-hidden
@@ -595,16 +593,7 @@ function BlockView({ block, ctx }: { block: Block; ctx: Ctx }): ReactNode {
         </p>
       );
     case "quote":
-      return (
-        <p
-          className={cn(
-            "border-l-4 border-primary-brand pl-20 text-h4",
-            dark ? "text-text-inverse" : "text-text-primary",
-          )}
-        >
-          {block.text}
-        </p>
-      );
+      return <p className={cn("text-h4", dark ? "text-text-inverse" : "text-text-primary")}>{block.text}</p>;
     case "rows":
       return <Rows block={block} ctx={ctx} />;
     case "text":

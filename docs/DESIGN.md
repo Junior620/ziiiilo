@@ -1897,6 +1897,7 @@ Décision du 10/12/2026, appliquée dans le code avant Figma : les surtitres ble
 | Carte/Réalisation | Pastilles, puis domaines en capitales cyan, puis titre | Titre, puis une ligne « type · statut · domaines » (ex. « Produit ZIIIILO · En développement · MobilityTech · SaaS »). Carte compacte : titre puis domaines. |
 | Style `text-overline` | 12 px, capitales, interlettrage 0,12 em | 13 px semi-gras, casse normale ; les libellés au-dessus d’un titre de carte passent en gris. |
 | Mention « Premier échange » (§12 ter) | Pastille avec point cyan | Ligne de texte gris. |
+| Encadrés (contrôle humain des cas d’usage IA, alertes d’étude, note EUDR et modules CocoaTrack) | Fond teinté et barre latérale colorée de 4 px | Pas de barre latérale. Le bloc « Ce que vous gardez sous contrôle » est une ligne comme les autres ; les alertes ont un fond neutre et une bordure fine, et c’est l’icône qui porte le ton. Les citations (constat IA, Prévisions, bloc « quote » des études) perdent aussi leur filet vertical : texte seul. Seule la hiérarchie CocoaTrack garde sa barre, car la couleur y code un niveau. |
 
 À reporter dans Figma : composants `En-tête de section` (6:220, surtitre masqué par défaut), `Badge` (4:565, variante texte seul), style Overline, cartes Réalisation. La marque tricolore (`BrandMark`) n’est plus utilisée dans le code.
 

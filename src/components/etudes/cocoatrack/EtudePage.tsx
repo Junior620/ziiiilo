@@ -792,7 +792,7 @@ export default async function EtudePage() {
         <div role="note">
           <Reveal
             as="div"
-            className="flex items-start gap-14 rounded-md border border-l-4 border-warning-subtle border-l-accent-orange bg-warning-subtle p-20 tablet:p-24"
+            className="flex items-start gap-14 rounded-md border border-border-default bg-background-muted p-20 tablet:p-24"
           >
             <TriangleAlert
               aria-hidden
@@ -878,7 +878,7 @@ export default async function EtudePage() {
               as="li"
               key={m.title}
               delay={(i % 3) * 60}
-              className="flex items-start gap-14 rounded-md border border-l-4 border-border-default border-l-accent-violet bg-surface-default p-20"
+              className="flex items-start gap-14 rounded-md border border-border-default bg-surface-default p-20"
             >
               <Tile
                 icon={MODULE_ICONS[i]}

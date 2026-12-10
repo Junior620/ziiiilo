@@ -63,9 +63,7 @@ export async function IaConstat() {
             descriptionShort={t("descriptionShort")}
           />
           <Reveal as="div" delay={300}>
-            <p className="border-l-3 border-accent-orange pl-20 text-text-primary text-h5 tablet:text-h4">
-              {t("quote")}
-            </p>
+            <p className="text-text-primary text-h5 tablet:text-h4">{t("quote")}</p>
           </Reveal>
         </div>
         <ul
@@ -201,14 +199,7 @@ export async function IaUseCases() {
                 </div>
                 <dl className="flex flex-1 flex-col gap-14">
                   {labels.map((label) => (
-                    <div
-                      key={label}
-                      className={cn(
-                        "flex flex-col gap-4",
-                        label === "control" &&
-                          "rounded-md border-l-4 border-success-default bg-success-subtle px-14 py-10",
-                      )}
-                    >
+                    <div key={label} className="flex flex-col gap-4">
                       <dt className="text-text-primary text-label-m">{t(`labels.${label}`)}</dt>
                       <dd className="text-text-secondary text-body-s">{t(`items.${id}.${label}`)}</dd>
                     </div>
@@ -298,7 +289,7 @@ export async function IaSolutions() {
                     <h3 className="text-text-inverse text-h5">{t(`items.${id}.title`)}</h3>
                     <p className="text-text-inverse-muted text-body-s">{t(`items.${id}.text`)}</p>
                     <div className="flex flex-1 flex-col gap-10 border-t border-glass-card-border pt-14">
-                      <p className="text-overline text-text-inverse-muted">{t("examples")}</p>
+                      <p className="text-text-inverse-muted text-overline">{t("examples")}</p>
                       <ul className="flex flex-col gap-8">
                         {(t.raw(`items.${id}.examples`) as string[]).map((example) => (
                           <li key={example} className="flex gap-8 text-text-inverse text-body-s">
@@ -346,7 +337,7 @@ export async function IaSolutions() {
         {/* Bandeau « Intégration dans l'existant » (515:99) */}
         <div className="grid items-center gap-32 rounded-2xl border border-glass-card-border bg-(image:--gradient-cta) p-24 tablet:p-40 desktop:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] desktop:gap-56 desktop:p-56">
           <div className="flex flex-col items-start gap-16">
-            <p className="text-overline text-text-accent-on-dark">{t("integration.eyebrow")}</p>
+            <p className="text-text-accent-on-dark text-overline">{t("integration.eyebrow")}</p>
             <h3 className="text-text-inverse text-h3">{t("integration.title")}</h3>
             <p className="text-text-inverse-muted text-body-m">
               <span className="tablet:hidden">{t("integration.textShort")}</span>
@@ -642,7 +633,7 @@ export async function IaTrust() {
         </ul>
         <div className="grid gap-24 rounded-xl border border-accent-orange/40 bg-glass-card p-24 tablet:p-32 desktop:grid-cols-[minmax(0,16rem)_minmax(0,1fr)] desktop:items-center desktop:gap-48 desktop:p-40">
           <div className="flex flex-col gap-10">
-            <p className="text-overline text-accent-orange">{t("notPromised.eyebrow")}</p>
+            <p className="text-accent-orange text-overline">{t("notPromised.eyebrow")}</p>
             <h3 className="text-h4 text-text-inverse">{t("notPromised.title")}</h3>
           </div>
           <ul className="flex flex-wrap gap-10">
@@ -723,7 +714,7 @@ export async function IaProjectCta() {
       />
       <div className="container grid gap-40 desktop:grid-cols-[minmax(0,1fr)_minmax(0,32rem)] desktop:items-start desktop:gap-80">
         <div className="flex flex-col items-start gap-20 desktop:sticky desktop:top-[calc(var(--header-height)+var(--space-24))]">
-          <p className="text-overline text-text-accent-on-dark">{t("eyebrow")}</p>
+          <p className="text-text-accent-on-dark text-overline">{t("eyebrow")}</p>
           <h2 id="ia-cta-title" className="text-h1 text-text-inverse">
             {t("title")}
           </h2>
@@ -748,7 +739,7 @@ export async function IaProjectCta() {
             « {t("quote")} »
           </blockquote>
           <div className="flex flex-col gap-8">
-            <p className="text-overline text-text-inverse-muted">{t("contact")}</p>
+            <p className="text-text-inverse-muted text-overline">{t("contact")}</p>
             <a
               href={site.contact.phoneHref}
               className="flex min-h-touch items-center gap-10 text-text-inverse text-body-m hover:underline"
