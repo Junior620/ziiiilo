@@ -9,13 +9,13 @@ Règle du projet : aucune valeur n’est inventée. Tant qu’un champ reste vid
 | # | Élément | Où | État |
 | --- | --- | --- | --- |
 | 1 | Numéro RCCM complet (préfixe connu : RC/DLA/2023/B/) | `site.legal.rccm` | Vide |
-| 2 | Fonction du directeur de la publication (DJOUNDA NGAPGHO MOMO Christian) | `site.legal.publisherRole` | Vide |
-| 3 | Droit applicable | `site.legal.governingLaw` | Vide |
-| 4 | Durées de conservation des données (demandes de contact, cookie de consentement…) | `site.legal.retention` | Vide |
+| 2 | Fonction du directeur de la publication (DJOUNDA NGAPGHO MOMO Christian) | `site.legal.publisherRole` | Fait : Gérant (10/12/2026) |
+| 3 | Droit applicable | `site.legal.governingLaw`, `site.legal.dataProtectionLaw` | Proposé le 10/12/2026 : droit camerounais, juridictions de Douala ; loi n° 2024/017, loi n° 2010/012, RGPD. À valider (relecture juridique) |
+| 4 | Durées de conservation des données (demandes de contact, cookie de consentement…) | `site.legal.retention`, `site.legal.consentDuration` | Proposé le 10/12/2026 : demandes sans suite 3 ans après le dernier échange ; consentement 6 mois. À valider (relecture juridique) |
 | 5 | Service d’envoi d’e-mails retenu (Resend proposé) | `site.legal.emailService` | Fait : Resend (30/11/2026) |
 | 6 | Outil de mesure d’audience, s’il y en a un : il conditionne le bandeau cookies | `site.legal.analyticsTool` | Fait : Vercel Web Analytics, après consentement (30/11/2026) |
-| 7 | Date de mise à jour des pages légales | `site.legal.updatedAt` | Vide |
-| 8 | Relecture juridique : mentions légales, confidentialité, politique de cookies, CGU | Pages légales | Non faite |
+| 7 | Date de mise à jour des pages légales | `site.legal.updatedAt` | Fait : 10/12/2026 (à changer à chaque modification) |
+| 8 | Relecture juridique : mentions légales, confidentialité, politique de cookies, CGU ; vérifier en particulier les transferts hors du Cameroun (France, États-Unis) au regard de la loi n° 2024/017 et une éventuelle formalité auprès de l’autorité de protection des données | Pages légales | Non faite |
 | 9 | Formulaire de contact : clé Resend et adresse d’expédition sur un domaine vérifié (DNS dans Cloudflare) | Variables Vercel `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` | À vérifier sur Vercel |
 | 10 | Accord de STE-SCPB pour publier CocoaTrack (page et cartes) | `site.publication.cocoatrack` (`false` masque tout) | Publié en attendant l’accord |
 

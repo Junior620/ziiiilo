@@ -1,5 +1,5 @@
 import { Fragment, type ReactNode } from "react";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { CookieSettingsLink } from "@/components/cookies/CookieSettingsLink";
 import { ReadingProgress } from "@/components/layout/PageAids";
 import { PageHeader } from "@/components/layout/PageHeader";
@@ -70,6 +70,7 @@ function rich(text: string): ReactNode {
 export async function LegalPage({ ns }: { ns: LegalNamespace }) {
   const t = await getTranslations(ns as "privacy");
   const common = await getTranslations("legal");
+  const locale = await getLocale();
   const sections = t.raw("sections") as Section[];
 
   const toConfigure = (
@@ -121,7 +122,7 @@ export async function LegalPage({ ns }: { ns: LegalNamespace }) {
                     const resolved = row.value
                       ? { text: row.value }
                       : row.from
-                        ? resolveLegal(row.from)
+                        ? resolveLegal(row.from, locale)
                         : null;
                     return (
                       <div

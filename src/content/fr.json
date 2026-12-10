@@ -3702,7 +3702,7 @@
       {
         "id": "droit",
         "title": "7. Droit applicable",
-        "text": "Le droit applicable et la juridiction compétente sont à préciser.",
+        "text": "Le site et les présentes mentions sont régis par le droit camerounais.",
         "rows": [
           {
             "label": "Droit applicable et juridiction",
@@ -3725,7 +3725,7 @@
     "header": {
       "eyebrow": "Données personnelles",
       "title": "Politique de confidentialité",
-      "lead": "Comment ZIIIILO collecte et utilise les informations transmises via ce site. Les éléments signalés « À configurer » doivent être complétés avant la mise en ligne."
+      "lead": "Comment ZIIIILO collecte et utilise les informations transmises via ce site."
     },
     "sections": [
       {
@@ -3774,7 +3774,7 @@
         "rows": [
           {
             "label": "Réglementation de référence",
-            "from": "governingLaw"
+            "from": "dataProtectionLaw"
           }
         ]
       },
@@ -3853,7 +3853,7 @@
     "header": {
       "eyebrow": "Données personnelles",
       "title": "Politique de cookies",
-      "lead": "Comment ZIIIILO utilise les cookies sur ce site et comment gérer vos choix. Les éléments signalés « À configurer » doivent être complétés avant la mise en ligne."
+      "lead": "Comment ZIIIILO utilise les cookies sur ce site et comment gérer vos choix."
     },
     "sections": [
       {
@@ -3937,7 +3937,7 @@
     "header": {
       "eyebrow": "Données personnelles",
       "title": "Conditions générales d’utilisation",
-      "lead": "Règles d’accès et d’utilisation du site ziiiilo.tech. Les éléments signalés « À configurer » doivent être complétés avant la mise en ligne."
+      "lead": "Règles d’accès et d’utilisation du site ziiiilo.tech."
     },
     "sections": [
       {
